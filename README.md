@@ -160,8 +160,14 @@ releases that load recipes from plugins. With an older release, point
 
 ## The catalog page
 
-`site/` is a static page with no build step and no third-party requests (fonts are
-vendored). `npm run serve` builds the data and serves it on http://localhost:8080.
+`site/` is a static page with no build step and no third-party requests. It uses the
+Xailon design language: Core Black ground, Signal Green for key actions, Lustra for the
+display heading and Satoshi for text. Lustra and Satoshi are licensed, so they are not in
+git: put the woff2 files in `site/fonts/brand/` before deploying (`scripts/deploy.sh` warns
+when they are missing, and the page falls back to the open Space Grotesk and Inter).
+The header lockup `site/assets/xailon-marketplace.svg` is the Xailon logo with
+"marketplace" in Lustra, as outlines; `scripts/brand-lockup.py` regenerates it.
+`npm run serve` builds the data and serves it on http://localhost:8080.
 To publish, copy `site/` to any static host after `npm run build`, or run
 `scripts/deploy.sh` to publish to Cloudflare Pages. It reads `CLOUDFLARE_API_TOKEN` and
 `CLOUDFLARE_ACCOUNT_ID` from `.env` and creates the project, custom domain and DNS record

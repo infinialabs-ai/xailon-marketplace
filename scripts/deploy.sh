@@ -17,6 +17,11 @@ api() {
 }
 base="https://api.cloudflare.com/client/v4"
 
+# The brand fonts are licensed and not in git; without them the page falls back to open fonts.
+if [ ! -f site/fonts/brand/satoshi-400.woff2 ] || [ ! -f site/fonts/brand/lustra-500.woff2 ]; then
+  echo "warning: site/fonts/brand/ is missing the Lustra and Satoshi files; the site will use fallback fonts" >&2
+fi
+
 npm run --silent build
 node scripts/catalog.mjs check
 
