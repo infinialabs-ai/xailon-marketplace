@@ -1,0 +1,18 @@
+name: decision-quality-analyzer
+kind: plugin
+title: /decision-quality-analyzer
+summary: Analyze team decision quality with bias detection, scenario testing, and process
+  improvement recommendations
+category: team
+tags:
+  - command
+  - team
+source: ./plugins/decision-quality-analyzer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/team/decision-quality-analyzer.md
+rank: 728
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

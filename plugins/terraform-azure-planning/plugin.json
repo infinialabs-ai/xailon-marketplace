@@ -1,0 +1,5 @@
+{
+  "name": "terraform-azure-planning",
+  "version": "1.0.0",
+  "description": "Act as implementation planner for your Azure Terraform Infrastructure as Code task"
+}

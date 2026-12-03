@@ -1,0 +1,17 @@
+name: recipe-search-and-export-emails
+kind: plugin
+title: /recipe-search-and-export-emails
+summary: Find Gmail messages matching a query and export them for review.
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/recipe-search-and-export-emails
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/recipes/recipe-search-and-export-emails.md
+rank: 596
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

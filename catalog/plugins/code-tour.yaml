@@ -1,0 +1,18 @@
+name: code-tour
+kind: plugin
+title: Code Tour
+summary: Expert agent for creating and maintaining VSCode CodeTour files with comprehensive schema
+  support and best practices
+category: ai
+tags:
+  - agent
+  - data-ai
+source: ./plugins/code-tour
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/data-ai/code-tour.md
+rank: 55
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,18 @@
+name: design-database-schema
+kind: plugin
+title: /design-database-schema
+summary: Design optimized database schemas with proper relationships, constraints, and performance
+  considerations
+category: dev-tools
+tags:
+  - command
+  - setup
+source: ./plugins/design-database-schema
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/setup/design-database-schema.md
+rank: 673
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

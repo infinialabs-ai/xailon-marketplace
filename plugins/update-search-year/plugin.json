@@ -1,0 +1,5 @@
+{
+  "name": "update-search-year",
+  "version": "1.0.0",
+  "description": "Automatically adds current year to WebSearch queries when no year is specified"
+}

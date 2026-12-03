@@ -1,0 +1,21 @@
+name: emerging-techniques-long-context
+kind: skill
+title: Emerging Techniques Long Context
+summary: Extend context windows of transformer models using RoPE, YaRN, ALiBi, and position
+  interpolation techniques.
+category: ai
+tags:
+  - ai-research
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/emerging-techniques-long-context
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/emerging-techniques-long-context
+rank: 71
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

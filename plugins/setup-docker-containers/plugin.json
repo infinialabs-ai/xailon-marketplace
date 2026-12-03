@@ -1,0 +1,5 @@
+{
+  "name": "setup-docker-containers",
+  "version": "1.0.0",
+  "description": "Setup Docker containerization with multi-stage builds and development workflows"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "nosql-specialist",
+  "version": "1.0.0",
+  "description": "NoSQL database specialist for MongoDB, Redis, Cassandra, and document/key-value stores"
+}

@@ -1,0 +1,18 @@
+name: microsoft-agent-framework-dotnet
+kind: plugin
+title: Microsoft Agent Framework Dotnet
+summary: Create, update, refactor, explain or work with code using the .NET version of Microsoft
+  Agent Framework.
+category: ai
+tags:
+  - agent
+  - data-ai
+source: ./plugins/microsoft-agent-framework-dotnet
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/data-ai/microsoft-agent-framework-dotnet.md
+rank: 64
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

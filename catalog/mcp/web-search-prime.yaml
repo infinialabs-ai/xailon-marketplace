@@ -1,0 +1,22 @@
+name: web-search-prime
+kind: mcp
+title: Web Search Prime
+summary: Web Search MCP Server - Z.AI search capability implementation based on the Model Context
+  Protocol (MCP), providing powerful Z.AI search capabilities for…
+category: web
+tags:
+  - mcp
+  - web
+source: ./plugins/web-search-prime
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/web/web-search-prime.json
+rank: 181
+featured: false
+env:
+  WEB_SEARCH_PRIME_API_KEY: Credential sent in the Authorization header to web-search-prime.
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

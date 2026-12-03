@@ -1,0 +1,5 @@
+{
+  "name": "android-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for interacting with Android devices. Control, inspect, and automate Android devices via ADB through Claude"
+}

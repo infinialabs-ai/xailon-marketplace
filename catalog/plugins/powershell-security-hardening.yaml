@@ -1,0 +1,18 @@
+name: powershell-security-hardening
+kind: plugin
+title: Powershell Security Hardening
+summary: Use this agent when you need to harden PowerShell automation, secure remoting
+  configuration, enforce least-privilege design, or align scripts with…
+category: security
+tags:
+  - agent
+  - security
+source: ./plugins/powershell-security-hardening
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/security/powershell-security-hardening.md
+rank: 399
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

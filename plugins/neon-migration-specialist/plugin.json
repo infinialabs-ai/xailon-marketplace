@@ -1,0 +1,5 @@
+{
+  "name": "neon-migration-specialist",
+  "version": "1.0.0",
+  "description": "Safe Postgres migrations with zero-downtime using Neon's branching workflow"
+}

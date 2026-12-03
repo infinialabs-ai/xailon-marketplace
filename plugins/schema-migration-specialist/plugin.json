@@ -1,0 +1,5 @@
+{
+  "name": "schema-migration-specialist",
+  "version": "1.0.0",
+  "description": "Database schema migration safety expert. Use when you need to write, review, or execute schema changes without downtime or data loss"
+}

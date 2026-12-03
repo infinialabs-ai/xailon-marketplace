@@ -1,0 +1,5 @@
+{
+  "name": "incident-responder-security-agent",
+  "version": "1.0.0",
+  "description": "Handles production incidents with urgency and precision"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "scope-guard",
+  "version": "1.0.0",
+  "description": "Scope guard that detects files modified outside the declared scope of a specification"
+}

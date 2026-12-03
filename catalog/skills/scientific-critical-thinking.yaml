@@ -1,0 +1,21 @@
+name: scientific-critical-thinking
+kind: skill
+title: Scientific Critical Thinking
+summary: Evaluate research rigor. Assess methodology, experimental design, statistical validity,
+  biases, confounding, evidence quality (GRADE, Cochrane ROB), for…
+category: research
+tags:
+  - scientific
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/scientific/scientific-critical-thinking
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/scientific-critical-thinking
+rank: 781
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

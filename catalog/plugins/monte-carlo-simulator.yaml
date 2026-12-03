@@ -1,0 +1,18 @@
+name: monte-carlo-simulator
+kind: plugin
+title: /monte-carlo-simulator
+summary: Run Monte Carlo simulations with probability distributions, confidence intervals, and
+  statistical analysis
+category: business
+tags:
+  - command
+  - simulation
+source: ./plugins/monte-carlo-simulator
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/simulation/monte-carlo-simulator.md
+rank: 693
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

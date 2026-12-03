@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "guardlink": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "guardlink@2.7.1",
+        "mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "release-command",
+  "version": "1.0.0",
+  "description": "Prepare and execute project release with version management and changelog updates"
+}

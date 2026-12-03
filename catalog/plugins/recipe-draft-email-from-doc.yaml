@@ -1,0 +1,17 @@
+name: recipe-draft-email-from-doc
+kind: plugin
+title: /recipe-draft-email-from-doc
+summary: Read content from a Google Doc and use it as the body of a Gmail message.
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/recipe-draft-email-from-doc
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/recipes/recipe-draft-email-from-doc.md
+rank: 579
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,5 @@
+{
+  "name": "edit-audit-log",
+  "version": "1.0.0",
+  "description": "Log all file edits to a project-local audit file with timestamps"
+}

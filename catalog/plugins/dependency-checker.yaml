@@ -1,0 +1,19 @@
+name: dependency-checker
+kind: plugin
+title: Dependency Checker
+summary: Advanced dependency analysis and security checking. Monitors for outdated packages,
+  security vulnerabilities, and license compatibility.
+category: operations
+tags:
+  - hook
+  - automation
+  - posttooluse
+source: ./plugins/dependency-checker
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/automation/dependency-checker.json
+rank: 782
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

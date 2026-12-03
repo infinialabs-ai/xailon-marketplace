@@ -1,0 +1,5 @@
+{
+  "name": "azure-iac-exporter",
+  "version": "1.0.0",
+  "description": "Export existing Azure resources to Infrastructure as Code templates via Azure Resource Graph analysis, Azure Resource Manager API calls, and"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "kotlin-mcp-expert",
+  "version": "1.0.0",
+  "description": "Expert assistant for building Model Context Protocol (MCP) servers in Kotlin using the official SDK"
+}

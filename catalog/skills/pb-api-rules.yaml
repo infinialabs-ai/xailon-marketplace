@@ -1,0 +1,20 @@
+name: pb-api-rules
+kind: skill
+title: Pb API Rules
+summary: API rules and filter expressions for PocketBase access control.
+category: data
+tags:
+  - pocketbase
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/pocketbase/pb-api-rules
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/pocketbase/pb-api-rules
+rank: 594
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

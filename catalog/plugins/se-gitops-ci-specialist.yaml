@@ -1,0 +1,18 @@
+name: se-gitops-ci-specialist
+kind: plugin
+title: Se Gitops CI Specialist
+summary: DevOps specialist for CI/CD pipelines, deployment debugging, and GitOps workflows focused
+  on making deployments boring and reliable
+category: infra
+tags:
+  - agent
+  - devops-infrastructure
+source: ./plugins/se-gitops-ci-specialist
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/devops-infrastructure/se-gitops-ci-specialist.md
+rank: 198
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

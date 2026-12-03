@@ -1,0 +1,17 @@
+name: implement-graphql-api
+kind: plugin
+title: /implement-graphql-api
+summary: Implement GraphQL API with comprehensive schema, resolvers, and real-time subscriptions
+category: dev-tools
+tags:
+  - command
+  - setup
+source: ./plugins/implement-graphql-api
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/setup/implement-graphql-api.md
+rank: 675
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

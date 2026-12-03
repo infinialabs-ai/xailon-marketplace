@@ -1,0 +1,20 @@
+name: pdf-fill-studio
+kind: skill
+title: PDF Fill Studio
+summary: Fill any PDF locally and place each value precisely in a visual editor.
+category: docs
+tags:
+  - document-processing
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/document-processing/pdf-fill-studio
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/document-processing/pdf-fill-studio
+rank: 535
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

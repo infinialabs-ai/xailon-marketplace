@@ -1,0 +1,5 @@
+{
+  "name": "postgresql-dba",
+  "version": "1.0.0",
+  "description": "Work with PostgreSQL databases using the PostgreSQL extension"
+}

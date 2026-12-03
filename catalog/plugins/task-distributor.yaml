@@ -1,0 +1,18 @@
+name: task-distributor
+kind: plugin
+title: Task Distributor
+summary: Use when distributing tasks across multiple agents or workers, managing queues, and
+  balancing workloads to maximize throughput while respecting priorities…
+category: business
+tags:
+  - agent
+  - expert-advisors
+source: ./plugins/task-distributor
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/expert-advisors/task-distributor.md
+rank: 266
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

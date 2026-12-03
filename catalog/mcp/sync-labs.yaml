@@ -1,0 +1,20 @@
+name: sync-labs
+kind: mcp
+title: Sync Labs
+summary: "Official sync. labs MCP: lipsync a video to new audio or a typed script, translate and dub
+  videos into other languages with matching lips, generate speech…"
+category: content
+tags:
+  - mcp
+  - audio
+source: ./plugins/sync-labs
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/audio/sync-labs.json
+rank: 59
+featured: false
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

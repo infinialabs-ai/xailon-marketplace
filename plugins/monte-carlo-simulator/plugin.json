@@ -1,0 +1,5 @@
+{
+  "name": "monte-carlo-simulator",
+  "version": "1.0.0",
+  "description": "Run Monte Carlo simulations with probability distributions, confidence intervals, and statistical analysis"
+}

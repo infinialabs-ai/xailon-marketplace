@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "livetennisapi": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "livetennisapi-mcp@1.6.5"
+      ],
+      "env": {
+        "LIVETENNISAPI_KEY": "${LIVETENNISAPI_KEY}"
+      }
+    }
+  }
+}

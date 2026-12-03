@@ -1,0 +1,17 @@
+name: graphql-performance-optimizer
+kind: plugin
+title: GRAPHQL Performance Optimizer
+summary: GraphQL performance analysis and optimization specialist.
+category: dev-tools
+tags:
+  - agent
+  - api-graphql
+source: ./plugins/graphql-performance-optimizer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/api-graphql/graphql-performance-optimizer.md
+rank: 21
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,5 @@
+{
+  "name": "system-dynamics-modeler",
+  "version": "1.0.0",
+  "description": "Model complex system dynamics with feedback loops, delays, and emergent behavior analysis"
+}

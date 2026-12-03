@@ -1,0 +1,17 @@
+name: mcp-server-architect
+kind: plugin
+title: MCP Server Architect
+summary: MCP server architecture and implementation specialist.
+category: dev-tools
+tags:
+  - agent
+  - mcp-dev-team
+source: ./plugins/mcp-server-architect
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/mcp-dev-team/mcp-server-architect.md
+rank: 299
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

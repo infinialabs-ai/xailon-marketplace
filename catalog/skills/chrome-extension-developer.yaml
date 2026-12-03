@@ -1,0 +1,21 @@
+name: chrome-extension-developer
+kind: skill
+title: Chrome Extension Developer
+summary: Expert in building Chrome Extensions using Manifest V3. Covers background scripts, service
+  workers, content scripts, and cross-context communication.
+category: web
+tags:
+  - web-development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/web-development/chrome-extension-developer
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/web-development/chrome-extension-developer
+rank: 889
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

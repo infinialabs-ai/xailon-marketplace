@@ -1,0 +1,21 @@
+name: uspto-database
+kind: skill
+title: Uspto Database
+summary: Access USPTO APIs for patent/trademark searches, examination history (PEDS), assignments,
+  citations, office actions, TSDR, for IP analysis and prior art…
+category: research
+tags:
+  - scientific
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/scientific/uspto-database
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/uspto-database
+rank: 804
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

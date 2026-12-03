@@ -1,0 +1,5 @@
+{
+  "name": "shell-wrapper-guard",
+  "version": "1.0.0",
+  "description": "Detects destructive commands hidden inside shell wrappers (sh -c, bash -c, python3 -c, node -e, perl -e, ruby -e)"
+}

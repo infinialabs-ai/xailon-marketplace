@@ -1,0 +1,21 @@
+name: scientific-schematics
+kind: skill
+title: Scientific Schematics
+summary: Create publication-quality scientific diagrams using Nano Banana Pro AI with smart
+  iterative refinement.
+category: research
+tags:
+  - scientific
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/scientific/scientific-schematics
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/scientific-schematics
+rank: 782
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

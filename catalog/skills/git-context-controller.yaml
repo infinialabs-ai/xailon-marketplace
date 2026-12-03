@@ -1,0 +1,20 @@
+name: git-context-controller
+kind: skill
+title: Git Context Controller
+summary: Git Context Controller (GCC) - Manages agent memory as a versioned file system under .GCC/.
+category: dev-tools
+tags:
+  - git
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/git/git-context-controller
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/git/git-context-controller
+rank: 577
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

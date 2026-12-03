@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "^(?:[A-Za-z0-9_-]+__)?(?:edit|apply_patch)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/scripts/cc-hook-shim.mjs\" 'if [[ -f package.json ]] && npm run test:quick --silent >/dev/null 2>&1; then echo '\\''✅ Tests passed'\\''; else echo '\\''⚠️ Tests may need attention'\\''; fi'"
+          }
+        ]
+      }
+    ]
+  }
+}

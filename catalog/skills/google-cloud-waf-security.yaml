@@ -1,0 +1,21 @@
+name: google-cloud-waf-security
+kind: skill
+title: Google Cloud Waf Security
+summary: Generates security-focused guidance for Google Cloud workloads based on the Google Cloud
+  Well-Architected Framework (WAF).
+category: security
+tags:
+  - security
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/security/google-cloud-waf-security
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/security/google-cloud-waf-security
+rank: 821
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

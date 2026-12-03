@@ -1,0 +1,5 @@
+{
+  "name": "secret-scanner",
+  "version": "1.0.0",
+  "description": "Automatically detects hardcoded secrets before git commits"
+}

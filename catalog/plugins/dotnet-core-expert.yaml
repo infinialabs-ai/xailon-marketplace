@@ -1,0 +1,18 @@
+name: dotnet-core-expert
+kind: plugin
+title: Dotnet Core Expert
+summary: Use when building .NET Core applications requiring cloud-native architecture,
+  high-performance microservices, modern C# patterns, or cross-platform…
+category: dev-tools
+tags:
+  - agent
+  - programming-languages
+source: ./plugins/dotnet-core-expert
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/programming-languages/dotnet-core-expert.md
+rank: 344
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

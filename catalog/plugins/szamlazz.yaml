@@ -1,0 +1,18 @@
+name: szamlazz
+kind: plugin
+title: /szamlazz
+summary: Issue, cancel, and fetch Hungarian invoices via the szamlazz.hu Agent API — with NAV
+  taxpayer lookup and automatic partner cache
+category: operations
+tags:
+  - command
+  - automation
+source: ./plugins/szamlazz
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/automation/szamlazz.md
+rank: 435
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,18 @@
+name: iot-engineer
+kind: plugin
+title: Iot Engineer
+summary: Use when designing and deploying IoT solutions requiring expertise in device management,
+  edge computing, cloud integration, and handling challenges like…
+category: dev-tools
+tags:
+  - agent
+  - programming-languages
+source: ./plugins/iot-engineer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/programming-languages/iot-engineer.md
+rank: 352
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

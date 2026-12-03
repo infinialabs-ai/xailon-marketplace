@@ -1,0 +1,21 @@
+name: bullmq-specialist
+kind: skill
+title: Bullmq Specialist
+summary: BullMQ expert for Redis-backed job queues, background processing, and reliable async
+  execution in Node.js/TypeScript applications.
+category: dev-tools
+tags:
+  - development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/bullmq-specialist
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/bullmq-specialist
+rank: 327
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,18 @@
+name: validate-branch-name
+kind: plugin
+title: Validate Branch Name
+summary: Validate Git Flow branch naming conventions before checkout.
+category: dev-tools
+tags:
+  - hook
+  - git
+  - pretooluse
+source: ./plugins/validate-branch-name
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/git/validate-branch-name.json
+rank: 812
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

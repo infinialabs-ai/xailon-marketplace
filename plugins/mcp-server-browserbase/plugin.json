@@ -1,0 +1,5 @@
+{
+  "name": "mcp-server-browserbase",
+  "version": "1.0.0",
+  "description": "This server provides cloud browser automation capabilities using Browserbase and Stagehand"
+}

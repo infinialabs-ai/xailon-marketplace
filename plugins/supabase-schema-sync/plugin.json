@@ -1,0 +1,5 @@
+{
+  "name": "supabase-schema-sync",
+  "version": "1.0.0",
+  "description": "Synchronize database schema with Supabase using MCP integration"
+}

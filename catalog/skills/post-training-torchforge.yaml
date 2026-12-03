@@ -1,0 +1,21 @@
+name: post-training-torchforge
+kind: skill
+title: Post Training Torchforge
+summary: Provides guidance for PyTorch-native agentic RL using torchforge, Meta's library separating
+  infra from algorithms.
+category: ai
+tags:
+  - ai-research
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/post-training-torchforge
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/post-training-torchforge
+rank: 137
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

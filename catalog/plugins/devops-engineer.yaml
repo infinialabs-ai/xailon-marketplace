@@ -1,0 +1,17 @@
+name: devops-engineer
+kind: plugin
+title: DEVOPS Engineer
+summary: DevOps and infrastructure specialist for CI/CD, deployment automation, and cloud operations.
+category: dev-tools
+tags:
+  - agent
+  - development-team
+source: ./plugins/devops-engineer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/development-team/devops-engineer.md
+rank: 121
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

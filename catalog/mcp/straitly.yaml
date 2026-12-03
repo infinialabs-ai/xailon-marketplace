@@ -1,0 +1,20 @@
+name: straitly
+kind: mcp
+title: Straitly
+summary: "Official Straitly MCP server. Straitly is an AI gateway for startups: one
+  OpenAI-compatible API key for 100+ models including Claude, GPT, Gemini, Grok and…"
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/straitly
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/straitly.json
+rank: 116
+featured: false
+env:
+  STRAITLY_API_KEY: Straitly API Key for straitly.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

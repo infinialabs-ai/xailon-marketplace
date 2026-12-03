@@ -1,0 +1,7 @@
+ticket-to-pr-loop: a Xailon skill from the Xailon Marketplace.
+
+Derived from "cli-tool/components/loops/engineering/ticket-to-pr-loop.md" in davila7/claude-code-templates
+(https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/loops/engineering/ticket-to-pr-loop.md),
+licensed under the MIT License (see LICENSE).
+
+Changes: the Claude Code loop was turned into a skill; its interval and stop condition moved into the description and a section on running it in Xailon was added.

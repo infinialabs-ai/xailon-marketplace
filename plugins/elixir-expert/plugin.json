@@ -1,0 +1,5 @@
+{
+  "name": "elixir-expert",
+  "version": "1.0.0",
+  "description": "Use this agent when you need to build fault-tolerant, concurrent systems leveraging OTP patterns, GenServer architectures, and Phoenix framework for"
+}

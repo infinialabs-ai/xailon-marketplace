@@ -1,0 +1,5 @@
+{
+  "name": "plan-mode-game",
+  "version": "1.0.0",
+  "description": "Play games while Claude plans. Launches a browser game (Dino Runner, Snake, or Flappy Bird) automatically when Claude enters Plan Mode via EnterPlanMode or"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "worktree-cleanup",
+  "version": "1.0.0",
+  "description": "Clean up merged worktrees and their branches"
+}

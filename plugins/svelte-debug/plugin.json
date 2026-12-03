@@ -1,0 +1,5 @@
+{
+  "name": "svelte-debug",
+  "version": "1.0.0",
+  "description": "Help debug Svelte and SvelteKit issues by analyzing error messages, stack traces, and common problems"
+}

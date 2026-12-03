@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "deepgraph-next.js-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-code-graph@1.1.2",
+        "vercel/next.js"
+      ]
+    }
+  }
+}

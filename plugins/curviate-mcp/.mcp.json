@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "curviate": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@curviate/mcp@0.2.0"
+      ],
+      "env": {
+        "CURVIATE_API_KEY": "${CURVIATE_API_KEY}"
+      }
+    }
+  }
+}

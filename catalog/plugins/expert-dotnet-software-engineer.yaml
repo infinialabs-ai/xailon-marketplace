@@ -1,0 +1,17 @@
+name: expert-dotnet-software-engineer
+kind: plugin
+title: Expert Dotnet Software Engineer
+summary: Provide expert .NET software engineering guidance using modern software design patterns.
+category: business
+tags:
+  - agent
+  - expert-advisors
+source: ./plugins/expert-dotnet-software-engineer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/expert-advisors/expert-dotnet-software-engineer.md
+rank: 238
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,19 @@
+name: build-on-change
+kind: plugin
+title: Build On Change
+summary: Automatically trigger build processes when source files change. Detects common build tools
+  and runs appropriate build commands.
+category: operations
+tags:
+  - hook
+  - automation
+  - posttooluse
+source: ./plugins/build-on-change
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/automation/build-on-change.json
+rank: 780
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,21 @@
+name: playwright-e2e-builder
+kind: skill
+title: Playwright E2E Builder
+summary: Plan and build comprehensive Playwright E2E test suites with Page Object Model,
+  authentication state persistence, custom fixtures, visual regression, and CI…
+category: dev-tools
+tags:
+  - development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/playwright-e2e-builder
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/playwright-e2e-builder
+rank: 448
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

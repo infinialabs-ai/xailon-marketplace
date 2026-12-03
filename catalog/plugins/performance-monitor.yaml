@@ -1,0 +1,18 @@
+name: performance-monitor
+kind: plugin
+title: Performance Monitor
+summary: Use when establishing observability infrastructure to track system metrics, detect
+  performance anomalies, and optimize resource usage across multi-agent…
+category: business
+tags:
+  - agent
+  - expert-advisors
+source: ./plugins/performance-monitor
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/expert-advisors/performance-monitor.md
+rank: 252
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

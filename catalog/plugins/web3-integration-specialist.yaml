@@ -1,0 +1,17 @@
+name: web3-integration-specialist
+kind: plugin
+title: Web3 Integration Specialist
+summary: Use this agent when building Web3 frontend applications and wallet integrations.
+category: dev-tools
+tags:
+  - agent
+  - blockchain-web3
+source: ./plugins/web3-integration-specialist
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/blockchain-web3/web3-integration-specialist.md
+rank: 27
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

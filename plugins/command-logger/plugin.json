@@ -1,0 +1,5 @@
+{
+  "name": "command-logger",
+  "version": "1.0.0",
+  "description": "Log all Claude Code commands to a file for audit and debugging purposes. Simple logging that records tool usage with timestamps"
+}

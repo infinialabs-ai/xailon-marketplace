@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "lamatok": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "lamatok-mcp@1.1.2"
+      ],
+      "env": {
+        "LAMATOK_KEY": "${LAMATOK_KEY}"
+      }
+    }
+  }
+}

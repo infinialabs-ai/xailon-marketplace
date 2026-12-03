@@ -1,0 +1,5 @@
+{
+  "name": "dbhub",
+  "version": "1.0.0",
+  "description": "Zero-dependency, token-efficient database MCP server supporting PostgreSQL, MySQL, MariaDB, SQL Server, and SQLite connections"
+}

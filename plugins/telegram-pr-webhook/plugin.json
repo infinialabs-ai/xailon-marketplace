@@ -1,0 +1,5 @@
+{
+  "name": "telegram-pr-webhook",
+  "version": "1.0.0",
+  "description": "Send Telegram notification when a new PR is created via gh pr create"
+}

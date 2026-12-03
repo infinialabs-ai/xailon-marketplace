@@ -1,0 +1,25 @@
+name: remotion
+kind: skill
+title: Remotion
+summary: Best practices and comprehensive guide for Remotion - programmatic video creation in React
+  with animations, compositions, and media handling
+category: content
+tags:
+  - video
+  - react
+  - animation
+  - remotion
+  - composition
+  - media
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/video/remotion
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/video/remotion
+rank: 876
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

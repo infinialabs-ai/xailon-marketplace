@@ -1,0 +1,5 @@
+{
+  "name": "initref",
+  "version": "1.0.0",
+  "description": "Build reference docs in /ref summarizing the implementation details of this project"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "lamatok",
+  "version": "1.0.0",
+  "description": "LamaTok MCP — TikTok data API tools auto-generated from the OpenAPI spec: users, videos, hashtags, comments, followers/following, playlists, search, plus"
+}

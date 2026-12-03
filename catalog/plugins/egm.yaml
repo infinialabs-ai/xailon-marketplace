@@ -1,0 +1,21 @@
+name: egm
+kind: plugin
+title: Egm
+summary: Egm plugin by Google.
+category: docs
+tags:
+  - plugin
+  - documentation
+  - google
+source:
+  url: https://github.com/google/elephant-goldfish-model.git
+  path: distributions/claude
+  sha: b3a35956759bf7f024af2ff061b2e0b44b438e4c
+license: Apache-2.0
+upstream: https://github.com/google/elephant-goldfish-model/tree/b3a35956759bf7f024af2ff061b2e0b44b438e4c/distributions/claude
+rank: 4
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,5 @@
+{
+  "name": "microservices-architect",
+  "version": "1.0.0",
+  "description": "Use when designing distributed system architecture, decomposing monolithic applications into independent microservices, or establishing communication"
+}

@@ -1,0 +1,17 @@
+name: test-quality-analyzer
+kind: plugin
+title: /test-quality-analyzer
+summary: Analyze test suite quality with comprehensive metrics and improvement recommendations
+category: testing
+tags:
+  - command
+  - testing
+source: ./plugins/test-quality-analyzer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/testing/test-quality-analyzer.md
+rank: 754
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

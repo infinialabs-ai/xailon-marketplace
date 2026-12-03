@@ -1,0 +1,5 @@
+{
+  "name": "azure-verified-modules-bicep",
+  "version": "1.0.0",
+  "description": "Create, update, or review Azure IaC in Bicep using Azure Verified Modules (AVM)"
+}

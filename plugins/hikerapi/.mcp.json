@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "hikerapi": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "hikerapi-mcp@1.1.2"
+      ],
+      "env": {
+        "HIKERAPI_KEY": "${HIKERAPI_KEY}"
+      }
+    }
+  }
+}

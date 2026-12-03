@@ -1,0 +1,22 @@
+name: datalikers
+kind: mcp
+title: Datalikers
+summary: "DataLikers hosted MCP — 50+ Instagram & TikTok data tools: user search by demographics
+  (gender, age, country, city), engagement analytics, posts, comments…"
+category: web
+tags:
+  - mcp
+  - web-data
+source: ./plugins/datalikers
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/web-data/datalikers.json
+rank: 186
+featured: false
+env:
+  DATALIKERS_API_KEY: Credential sent in the Authorization header to datalikers.
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

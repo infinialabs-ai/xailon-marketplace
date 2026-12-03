@@ -19,6 +19,8 @@ const INDEX_FILE = ".xailon-plugin/marketplace.json";
 const SITE_DATA_FILE = "site/catalog.json";
 // Loaded only when a recipe is opened, so the catalog itself stays small.
 const SITE_WORKFLOWS_FILE = "site/workflows.json";
+// Verdicts written by scripts/scan.mjs; an item shows as scanned only while its digest matches.
+const SCANS_FILE = "catalog/scans/skillspector.json";
 
 const KINDS = { mcp: "mcp", skill: "skills", recipe: "recipes", mod: "mods", plugin: "plugins" };
 const LICENSES = new Set([
@@ -151,7 +153,9 @@ function localTree(dir) {
       if (item.isDirectory()) walk(full);
       else {
         const mode = fs.statSync(full).mode;
-        files.push({ path: path.relative(dir, full).split(path.sep).join("/"), executable: (mode & 0o111) !== 0 });
+        const content = fs.readFileSync(full);
+        const oid = createHash("sha1").update(`blob ${content.length}\0`).update(content).digest("hex");
+        files.push({ path: path.relative(dir, full).split(path.sep).join("/"), executable: (mode & 0o111) !== 0, oid });
       }
     }
   };
@@ -162,13 +166,20 @@ function localTree(dir) {
       const full = path.join(dir, file);
       return fs.existsSync(full) ? fs.readFileSync(full, "utf8") : null;
     },
+    readBuffer: (file) => {
+      const full = path.join(dir, file);
+      return fs.existsSync(full) ? fs.readFileSync(full) : null;
+    },
   };
 }
 
 function git(cwd, ...args) {
+  return gitRaw(cwd, ...args).toString("utf8");
+}
+
+function gitRaw(cwd, ...args) {
   return execFileSync("git", args, {
     cwd,
-    encoding: "utf8",
     maxBuffer: 64 * 1024 * 1024,
     stdio: ["ignore", "pipe", "pipe"],
     env: { ...process.env, GIT_TERMINAL_PROMPT: "0" },
@@ -194,8 +205,8 @@ function gitTree({ url, path: subdir, sha }) {
     .filter(Boolean)
     .map((line) => {
       const [meta, file] = line.split("\t");
-      const [mode, type] = meta.split(" ");
-      return { path: file.slice(prefix.length), executable: mode === "100755", submodule: type === "commit" };
+      const [mode, type, oid] = meta.split(" ");
+      return { path: file.slice(prefix.length), executable: mode === "100755", submodule: type === "commit", oid };
     });
   return {
     files,
@@ -206,7 +217,33 @@ function gitTree({ url, path: subdir, sha }) {
         return null;
       }
     },
+    readBuffer: (file) => {
+      try {
+        return gitRaw(repo, "show", `${sha}:${prefix}${file}`);
+      } catch {
+        return null;
+      }
+    },
   };
+}
+
+// The files an item installs, as Xailon reads them: a local folder or a pinned upstream tree.
+export function sourceTree(source) {
+  return typeof source === "string" ? localTree(path.join(ROOT, source.replace(/^\.\//, ""))) : gitTree(source);
+}
+
+// A digest of exactly what an item installs: each file's path, executable bit and git blob id.
+export function contentDigest(tree) {
+  const lines = tree.files
+    .filter((file) => !file.submodule)
+    .map((file) => `${file.executable ? "x" : "-"} ${file.oid} ${file.path}`)
+    .sort();
+  return createHash("sha256").update(lines.join("\n")).digest("hex");
+}
+
+// Every catalog entry, parsed but not validated, for tools that work on the whole catalog.
+export function loadCatalogEntries() {
+  return loadEntries([]).map((record) => record.entry).filter((entry) => entry && typeof entry === "object");
 }
 
 function readJson(tree, file, fail) {
@@ -280,10 +317,7 @@ function hooksOf(tree, fail) {
 function inspect(entry, fail) {
   let tree;
   try {
-    tree =
-      typeof entry.source === "string"
-        ? localTree(path.join(ROOT, entry.source.replace(/^\.\//, "")))
-        : gitTree(entry.source);
+    tree = sourceTree(entry.source);
   } catch (error) {
     fail(`could not read source: ${error.message.split("\n")[0]}`);
     return null;
@@ -367,7 +401,28 @@ function inspect(entry, fail) {
   if (declaredEnv.join() !== usedEnv.join()) {
     fail(`env must describe exactly the variables its MCP servers read: ${usedEnv.join(", ") || "none"}`);
   }
-  return { contents, workflows };
+  return { contents, workflows, digest: contentDigest(tree) };
+}
+
+// The SkillSpector verdict for an item, if one was recorded for its current contents.
+function scanOf(name, digest, scans) {
+  const result = scans[name];
+  if (!result) return null;
+  if (result.digest !== digest) return { tool: "NVIDIA SkillSpector", status: "stale", version: result.version, at: result.at };
+  const clear = result.recommendation === "SAFE";
+  return {
+    tool: "NVIDIA SkillSpector",
+    status: clear ? "clear" : result.recommendation === "ERROR" ? "error" : "flagged",
+    recommendation: result.recommendation,
+    score: result.score,
+    maxSeverity: result.max_issue_severity,
+    issues: result.issues,
+    rules: result.rules,
+    findings: result.findings ?? [],
+    version: result.version,
+    mode: result.mode,
+    at: result.at,
+  };
 }
 
 // Shown on the page for MCP items while Xailon does not start plugin MCP servers.
@@ -410,6 +465,13 @@ function configSnippet(contents) {
     },
   });
   return doc.toString({ flowCollectionPadding: false, lineWidth: 0 }).trimEnd();
+}
+
+// What `xailon plugin` and the desktop catalog show: a flagged scan is announced up front.
+function indexDescription(item) {
+  if (item.scan?.status !== "flagged") return item.summary;
+  const label = item.scan.recommendation === "DO_NOT_INSTALL" ? "High risk, read before installing" : "Review before installing";
+  return `[SkillSpector: ${label}] ${item.summary}`;
 }
 
 function indexSource(source) {
@@ -456,6 +518,9 @@ function generate() {
   const seen = new Map();
   const items = [];
   const workflows = {};
+  const scansPath = path.join(ROOT, SCANS_FILE);
+  const scans = fs.existsSync(scansPath) ? JSON.parse(fs.readFileSync(scansPath, "utf8")) : {};
+  const scanned = { clear: 0, flagged: 0, stale: 0, error: 0, none: 0 };
 
   for (const record of loaded) {
     const before = errors.length;
@@ -469,8 +534,11 @@ function generate() {
     if (!inspected) continue;
     const { contents } = inspected;
     if (Object.keys(inspected.workflows).length) workflows[entry.name] = inspected.workflows;
+    const scan = scanOf(entry.name, inspected.digest, scans);
+    scanned[scan?.status ?? "none"]++;
     items.push({
       ...entry,
+      ...(scan ? { scan } : {}),
       install: `${entry.name}@${hub.name}`,
       contents,
       runsCode: contents.hooks.length + contents.mcpServers.length + contents.executables.length > 0,
@@ -490,7 +558,7 @@ function generate() {
     description: hub.description,
     plugins: items.map((item) => ({
       name: item.name,
-      description: item.summary,
+      description: indexDescription(item),
       source: indexSource(item.source),
       category: item.category,
       tags: item.tags,
@@ -509,6 +577,7 @@ function generate() {
       [SITE_WORKFLOWS_FILE]: `${JSON.stringify(Object.fromEntries(items.filter((item) => workflows[item.name]).map((item) => [item.name, workflows[item.name]])))}\n`,
     },
     count: items.length,
+    scanned,
   };
 }
 
@@ -518,7 +587,7 @@ function main() {
     console.error("usage: catalog.mjs build|check");
     process.exit(2);
   }
-  const { errors, files, count } = generate();
+  const { errors, files, count, scanned } = generate();
   if (errors.length) {
     for (const error of errors) console.error(`error: ${error}`);
     process.exit(1);
@@ -529,6 +598,7 @@ function main() {
       fs.writeFileSync(path.join(ROOT, file), text);
     }
     console.log(`Wrote ${Object.keys(files).join(" and ")} with ${count} items`);
+    console.log(`SkillSpector: ${JSON.stringify(scanned)}`);
     return;
   }
   const stale = Object.entries(files).filter(([file, text]) => {
@@ -542,4 +612,4 @@ function main() {
   console.log(`Catalog OK: ${count} items`);
 }
 
-main();
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();

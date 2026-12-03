@@ -1,0 +1,21 @@
+name: gh-fix-ci-development
+kind: skill
+title: Gh Fix CI
+summary: Inspect GitHub PR checks with gh, pull failing GitHub Actions logs, summarize failure
+  context, then create a fix plan and implement after user approval.
+category: dev-tools
+tags:
+  - development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/gh-fix-ci
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/gh-fix-ci
+rank: 389
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

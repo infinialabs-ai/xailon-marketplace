@@ -1,0 +1,5 @@
+{
+  "name": "unused-code-cleaner",
+  "version": "1.0.0",
+  "description": "Detects and removes unused code (imports, functions, classes) across multiple languages"
+}

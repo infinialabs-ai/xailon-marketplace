@@ -1,0 +1,5 @@
+{
+  "name": "svelte-test-coverage",
+  "version": "1.0.0",
+  "description": "Analyze test coverage, identify testing gaps, and provide recommendations for improving test coverage in Svelte/SvelteKit projects"
+}

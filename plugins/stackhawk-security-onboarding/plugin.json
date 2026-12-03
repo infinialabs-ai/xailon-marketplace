@@ -1,0 +1,5 @@
+{
+  "name": "stackhawk-security-onboarding",
+  "version": "1.0.0",
+  "description": "Automatically set up StackHawk security testing for your repository with generated configuration and GitHub Actions workflow"
+}

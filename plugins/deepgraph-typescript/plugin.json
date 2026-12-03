@@ -1,0 +1,5 @@
+{
+  "name": "deepgraph-typescript",
+  "version": "1.0.0",
+  "description": "Comprehensive TypeScript code analysis with type mapping, interface relationships, and module dependency tracking"
+}

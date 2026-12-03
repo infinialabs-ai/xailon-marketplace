@@ -1,0 +1,17 @@
+name: create-prp
+kind: plugin
+title: /create-prp
+summary: Create comprehensive Product Requirement Prompt (PRP) with research and validation
+category: project-management
+tags:
+  - command
+  - project-management
+source: ./plugins/create-prp
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/project-management/create-prp.md
+rank: 651
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

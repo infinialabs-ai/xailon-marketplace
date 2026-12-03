@@ -1,0 +1,5 @@
+{
+  "name": "task-decomposition-expert",
+  "version": "1.0.0",
+  "description": "Use this agent when you need to break down a complex, multi-step goal into an actionable work breakdown structure with dependencies, parallelism"
+}

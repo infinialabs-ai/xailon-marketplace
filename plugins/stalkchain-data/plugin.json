@@ -1,0 +1,5 @@
+{
+  "name": "stalkchain-data",
+  "version": "1.0.0",
+  "description": "Read-only crypto research with public wallet holdings and PnL, token holders, tracked-trader activity, and Hyperliquid market data"
+}

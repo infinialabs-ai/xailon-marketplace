@@ -1,0 +1,5 @@
+{
+  "name": "project-health-check",
+  "version": "1.0.0",
+  "description": "Analyze overall project health and generate comprehensive metrics report"
+}

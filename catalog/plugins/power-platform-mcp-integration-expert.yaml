@@ -1,0 +1,18 @@
+name: power-platform-mcp-integration-expert
+kind: plugin
+title: Power Platform MCP Integration Expert
+summary: Expert in Power Platform custom connector development with MCP integration for Copilot
+  Studio - comprehensive knowledge of schemas, protocols, and…
+category: business
+tags:
+  - agent
+  - expert-advisors
+source: ./plugins/power-platform-mcp-integration-expert
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/expert-advisors/power-platform-mcp-integration-expert.md
+rank: 259
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

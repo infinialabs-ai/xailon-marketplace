@@ -8,7 +8,9 @@
   "scripts": {
     "build": "node scripts/catalog.mjs build",
     "check": "node scripts/catalog.mjs check",
-    "serve": "npm run build && python3 -m http.server -d site 8080"
+    "serve": "npm run build && python3 -m http.server -d site 8080",
+    "scan": "node scripts/scan.mjs",
+    "import:cct": "node scripts/import-cct.mjs"
   },
   "dependencies": {
     "yaml": "2.9.1"

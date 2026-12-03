@@ -1,0 +1,5 @@
+{
+  "name": "supabase-realtime-monitor",
+  "version": "1.0.0",
+  "description": "Monitor and optimize Supabase realtime connections with performance analysis and debugging"
+}

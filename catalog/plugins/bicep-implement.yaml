@@ -1,0 +1,17 @@
+name: bicep-implement
+kind: plugin
+title: Bicep Implement
+summary: Act as an Azure Bicep Infrastructure as Code coding specialist that creates Bicep templates.
+category: infra
+tags:
+  - agent
+  - devops-infrastructure
+source: ./plugins/bicep-implement
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/devops-infrastructure/bicep-implement.md
+rank: 179
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

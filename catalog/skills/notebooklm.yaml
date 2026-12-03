@@ -1,0 +1,21 @@
+name: notebooklm
+kind: skill
+title: Notebooklm
+summary: Use this skill to query your Google NotebookLM notebooks directly from Claude Code for
+  source-grounded, citation-backed answers from Gemini.
+category: productivity
+tags:
+  - productivity
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/productivity/notebooklm
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/productivity/notebooklm
+rank: 629
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

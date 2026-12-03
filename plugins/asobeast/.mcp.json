@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "asobeast": {
+      "type": "http",
+      "url": "https://app.asobeast.com/api/backend/mcp",
+      "headers": {
+        "Authorization": "Bearer ${ASOBEAST_API_TOKEN}"
+      }
+    }
+  }
+}

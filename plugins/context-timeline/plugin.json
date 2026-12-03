@@ -1,0 +1,5 @@
+{
+  "name": "context-timeline",
+  "version": "1.0.0",
+  "description": "Real-time browser visualization of Claude Code's context window and subagent/tool execution as a git-graph timeline"
+}

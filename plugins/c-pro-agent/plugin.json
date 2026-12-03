@@ -1,0 +1,5 @@
+{
+  "name": "c-pro-agent",
+  "version": "1.0.0",
+  "description": "Write efficient C code with proper memory management, pointer arithmetic, and system calls"
+}

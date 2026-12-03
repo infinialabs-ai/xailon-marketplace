@@ -1,0 +1,18 @@
+name: se-ux-ui-designer
+kind: plugin
+title: Se UX UI Designer
+summary: Jobs-to-be-Done analysis, user journey mapping, and UX research artifacts for Figma and
+  design workflows
+category: business
+tags:
+  - agent
+  - expert-advisors
+source: ./plugins/se-ux-ui-designer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/expert-advisors/se-ux-ui-designer.md
+rank: 263
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

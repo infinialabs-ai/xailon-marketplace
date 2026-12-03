@@ -1,0 +1,5 @@
+{
+  "name": "smart-contract-auditor",
+  "version": "1.0.0",
+  "description": "Use this agent when conducting security audits of EVM/Solidity smart contracts — finding and reporting vulnerabilities in existing code, not designing"
+}

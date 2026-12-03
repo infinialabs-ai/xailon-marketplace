@@ -1,0 +1,20 @@
+name: codacy
+kind: mcp
+title: Codacy
+summary: MCP Server for the Codacy API, enabling access to repositories, files, quality, coverage,
+  security and more.
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/codacy
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/codacy.json
+rank: 84
+featured: false
+env:
+  CODACY_ACCOUNT_TOKEN: Codacy Account Token for codacy.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

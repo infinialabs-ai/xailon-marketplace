@@ -1,0 +1,5 @@
+{
+  "name": "doordash-playbook",
+  "version": "1.0.0",
+  "description": "Manage saved DoorDash order playbooks (list, add from order history, remove, inspect) stored in ~/.claude/dd-cli/playbooks.json"
+}

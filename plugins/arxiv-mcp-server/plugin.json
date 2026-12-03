@@ -1,0 +1,5 @@
+{
+  "name": "arxiv-mcp-server",
+  "version": "1.0.0",
+  "description": "Search, download, and analyze academic papers from arXiv. Supports full-text search, paper retrieval, and local storage for research workflows"
+}

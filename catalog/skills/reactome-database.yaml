@@ -1,0 +1,21 @@
+name: reactome-database
+kind: skill
+title: Reactome Database
+summary: Query Reactome REST API for pathway analysis, enrichment, gene-pathway mapping, disease
+  pathways, molecular interactions, expression analysis, for systems…
+category: research
+tags:
+  - scientific
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/scientific/reactome-database
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/reactome-database
+rank: 775
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

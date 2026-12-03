@@ -1,0 +1,21 @@
+name: arboreto
+kind: skill
+title: Arboreto
+summary: Infer gene regulatory networks (GRNs) from gene expression data using scalable algorithms
+  (GRNBoost2, GENIE3).
+category: research
+tags:
+  - scientific
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/scientific/arboreto
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/arboreto
+rank: 678
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

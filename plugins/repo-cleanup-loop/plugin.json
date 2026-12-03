@@ -1,0 +1,5 @@
+{
+  "name": "repo-cleanup-loop",
+  "version": "1.0.0",
+  "description": "Recovers valuable unmerged work and prunes stale branches and PRs until the repository is tidy"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "adversarial-review-loop",
+  "version": "1.0.0",
+  "description": "Has a second, independent model review every change before merge so two different reviewers must agree — code only lands when both clear the bar"
+}

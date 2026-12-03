@@ -1,0 +1,5 @@
+{
+  "name": "switch-docs",
+  "version": "1.0.0",
+  "description": "Official search MCP server of the Switch docs (docs.switchagents.ai, hosted by Mintlify): lets Claude Code search and read how to self-host Switch, a server"
+}

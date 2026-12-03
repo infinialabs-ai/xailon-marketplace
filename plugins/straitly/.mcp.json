@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "straitly": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "straitly-mcp@0.2.0"
+      ],
+      "env": {
+        "STRAITLY_API_KEY": "${STRAITLY_API_KEY}"
+      }
+    }
+  }
+}

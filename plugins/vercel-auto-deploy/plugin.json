@@ -1,0 +1,5 @@
+{
+  "name": "vercel-auto-deploy",
+  "version": "1.0.0",
+  "description": "Automatically trigger Vercel deployments when code changes are committed, with environment-specific deployment strategies and rollback on failure"
+}

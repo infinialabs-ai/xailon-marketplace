@@ -1,0 +1,5 @@
+{
+  "name": "swift-mcp-expert",
+  "version": "1.0.0",
+  "description": "Expert assistance for building Model Context Protocol servers in Swift using modern concurrency features and the official MCP Swift SDK"
+}

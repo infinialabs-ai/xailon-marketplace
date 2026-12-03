@@ -1,0 +1,17 @@
+name: webapp-testing-command
+kind: plugin
+title: /webapp-testing
+summary: Toolkit for interacting with and testing local web applications using Playwright.
+category: testing
+tags:
+  - command
+  - testing
+source: ./plugins/webapp-testing-command
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/testing/webapp-testing.md
+rank: 756
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

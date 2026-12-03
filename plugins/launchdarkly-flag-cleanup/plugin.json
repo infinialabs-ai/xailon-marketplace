@@ -1,0 +1,5 @@
+{
+  "name": "launchdarkly-flag-cleanup",
+  "version": "1.0.0",
+  "description": "A specialized GitHub Copilot agent that uses the LaunchDarkly MCP server to safely automate feature flag cleanup workflows"
+}

@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/scripts/cc-hook-shim.mjs\" 'if command -v osascript >/dev/null 2>&1; then osascript -e '\\''display notification \"Claude has finished working\" with title \"Claude Code\"'\\''; elif command -v notify-send >/dev/null 2>&1; then notify-send '\\''Claude Code'\\'' \"Claude has finished working\"; fi'"
+          }
+        ]
+      }
+    ]
+  }
+}

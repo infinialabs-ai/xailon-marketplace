@@ -1,0 +1,21 @@
+name: o-plus-plus
+kind: plugin
+title: O Plus Plus
+summary: O Plus Plus plugin by Syntropi.
+category: productivity
+tags:
+  - plugin
+  - productivity
+  - syntropi
+source:
+  url: https://github.com/Syntropi-ai/o-plus-plus-mcp.git
+  path: claude
+  sha: 4b8305b02f4e51f4d22c1decb0c18a267786b77d
+license: Apache-2.0
+upstream: https://github.com/Syntropi-ai/o-plus-plus-mcp/tree/4b8305b02f4e51f4d22c1decb0c18a267786b77d/claude
+rank: 7
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

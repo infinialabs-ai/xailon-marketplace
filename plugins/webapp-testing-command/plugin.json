@@ -1,0 +1,5 @@
+{
+  "name": "webapp-testing-command",
+  "version": "1.0.0",
+  "description": "Toolkit for interacting with and testing local web applications using Playwright"
+}

@@ -1,0 +1,17 @@
+name: test-automation-orchestrator
+kind: plugin
+title: /test-automation-orchestrator
+summary: Orchestrate comprehensive test automation with intelligent execution and optimization
+category: testing
+tags:
+  - command
+  - testing
+source: ./plugins/test-automation-orchestrator
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/testing/test-automation-orchestrator.md
+rank: 751
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

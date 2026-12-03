@@ -1,0 +1,5 @@
+{
+  "name": "pr-review",
+  "version": "1.0.0",
+  "description": "Review a pull request from product, developer, quality, security, DevOps and UI/UX perspectives"
+}

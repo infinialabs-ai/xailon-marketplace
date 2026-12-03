@@ -1,0 +1,5 @@
+{
+  "name": "archive",
+  "version": "1.0.0",
+  "description": "Properly archive completed orchestrations while preserving valuable data, metrics, and lessons learned for future reference"
+}

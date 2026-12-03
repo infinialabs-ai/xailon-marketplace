@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "microsoft-clarity-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@microsoft/clarity-mcp-server@2.0.1",
+        "--clarity_api_token=${MICROSOFT_CLARITY_MCP_SERVER_CLARITY_API_TOKEN}"
+      ],
+      "env": {
+        "MICROSOFT_CLARITY_MCP_SERVER_CLARITY_API_TOKEN": "${MICROSOFT_CLARITY_MCP_SERVER_CLARITY_API_TOKEN}"
+      }
+    }
+  }
+}

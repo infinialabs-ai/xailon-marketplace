@@ -1,0 +1,18 @@
+name: research-technical-spike
+kind: plugin
+title: Research Technical Spike
+summary: Systematically research and validate technical spike documents through exhaustive
+  investigation and controlled experimentation.
+category: business
+tags:
+  - agent
+  - expert-advisors
+source: ./plugins/research-technical-spike
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/expert-advisors/research-technical-spike.md
+rank: 262
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

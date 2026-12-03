@@ -1,0 +1,5 @@
+{
+  "name": "apify-mcp",
+  "version": "1.0.0",
+  "description": "Extract data from social media, search engines, maps, and e-commerce sites using Apify's ready-made scrapers and actors via MCP"
+}

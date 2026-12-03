@@ -1,0 +1,5 @@
+{
+  "name": "microsoft-dev-box",
+  "version": "1.0.0",
+  "description": "This server enables natural language interactions for developer-focused operations like managing Dev Boxes, configurations, and pools"
+}

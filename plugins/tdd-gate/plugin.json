@@ -1,0 +1,5 @@
+{
+  "name": "tdd-gate",
+  "version": "1.0.0",
+  "description": "Enforces the red-green cycle of the test-driven-development skill"
+}

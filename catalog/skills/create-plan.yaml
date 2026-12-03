@@ -1,0 +1,20 @@
+name: create-plan
+kind: skill
+title: Create Plan
+summary: Create a concise plan. Use when a user explicitly asks for a plan related to a coding task.
+category: dev-tools
+tags:
+  - development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/create-plan
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/create-plan
+rank: 358
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

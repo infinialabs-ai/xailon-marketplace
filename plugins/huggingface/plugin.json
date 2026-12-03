@@ -1,0 +1,5 @@
+{
+  "name": "huggingface",
+  "version": "1.0.0",
+  "description": "Access Hugging Face models, datasets, Spaces, papers, collections via MCP"
+}

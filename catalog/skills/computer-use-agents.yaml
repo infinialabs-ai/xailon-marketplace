@@ -1,0 +1,21 @@
+name: computer-use-agents
+kind: skill
+title: Computer Use Agents
+summary: Build AI agents that interact with computers like humans do - viewing screens, moving
+  cursors, clicking buttons, and typing text.
+category: ai
+tags:
+  - ai-research
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/computer-use-agents
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/computer-use-agents
+rank: 51
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

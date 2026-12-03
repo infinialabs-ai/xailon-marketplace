@@ -1,0 +1,17 @@
+name: debug
+kind: plugin
+title: Debug
+summary: Debug your application to find and fix a bug
+category: business
+tags:
+  - agent
+  - expert-advisors
+source: ./plugins/debug
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/expert-advisors/debug.md
+rank: 230
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

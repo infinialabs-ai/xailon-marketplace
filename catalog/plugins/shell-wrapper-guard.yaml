@@ -1,0 +1,19 @@
+name: shell-wrapper-guard
+kind: plugin
+title: Shell Wrapper Guard
+summary: Detects destructive commands hidden inside shell wrappers (sh -c, bash -c, python3 -c, node
+  -e, perl -e, ruby -e).
+category: security
+tags:
+  - hook
+  - security
+  - pretooluse
+source: ./plugins/shell-wrapper-guard
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/security/shell-wrapper-guard.json
+rank: 837
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

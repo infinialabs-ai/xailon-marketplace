@@ -1,0 +1,18 @@
+name: svelte-debug
+kind: plugin
+title: /svelte-debug
+summary: Help debug Svelte and SvelteKit issues by analyzing error messages, stack traces, and
+  common problems.
+category: web
+tags:
+  - command
+  - svelte
+source: ./plugins/svelte-debug
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/svelte/svelte-debug.md
+rank: 699
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

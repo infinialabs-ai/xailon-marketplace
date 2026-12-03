@@ -1,0 +1,5 @@
+{
+  "name": "format-javascript-files",
+  "version": "1.0.0",
+  "description": "Automatically format JavaScript/TypeScript files after any Edit operation using prettier"
+}

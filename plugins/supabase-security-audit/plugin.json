@@ -1,0 +1,5 @@
+{
+  "name": "supabase-security-audit",
+  "version": "1.0.0",
+  "description": "Conduct comprehensive Supabase security audit with RLS analysis and vulnerability assessment"
+}

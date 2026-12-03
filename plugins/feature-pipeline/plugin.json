@@ -1,0 +1,5 @@
+{
+  "name": "feature-pipeline",
+  "version": "1.0.0",
+  "description": "Execute implementation tasks from a design document. Tasks are tracked as markdown checkboxes directly in the design file"
+}

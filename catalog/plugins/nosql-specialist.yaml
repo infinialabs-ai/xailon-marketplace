@@ -1,0 +1,17 @@
+name: nosql-specialist
+kind: plugin
+title: NOSQL Specialist
+summary: NoSQL database specialist for MongoDB, Redis, Cassandra, and document/key-value stores.
+category: data
+tags:
+  - agent
+  - database
+source: ./plugins/nosql-specialist
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/database/nosql-specialist.md
+rank: 97
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

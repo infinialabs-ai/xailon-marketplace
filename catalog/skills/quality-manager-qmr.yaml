@@ -1,0 +1,20 @@
+name: quality-manager-qmr
+kind: skill
+title: Quality Manager Qmr
+summary: Senior Quality Manager Responsible Person (QMR) for HealthTech and MedTech companies.
+category: communication
+tags:
+  - enterprise-communication
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/enterprise-communication/quality-manager-qmr
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/enterprise-communication/quality-manager-qmr
+rank: 565
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,21 @@
+name: stitch-build
+kind: plugin
+title: Stitch Build
+summary: Stitch Build plugin by Google.
+category: design
+tags:
+  - plugin
+  - design
+  - google
+source:
+  url: https://github.com/google-labs-code/stitch-skills.git
+  path: plugins/stitch-build
+  sha: 0337446dadde6f8c94210444e2aa9d546126480f
+license: Apache-2.0
+upstream: https://github.com/google-labs-code/stitch-skills/tree/0337446dadde6f8c94210444e2aa9d546126480f/plugins/stitch-build
+rank: 1
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

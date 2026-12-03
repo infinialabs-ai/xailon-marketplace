@@ -1,0 +1,5 @@
+{
+  "name": "context-prime",
+  "version": "1.0.0",
+  "description": "Load project context by reading README.md and listing the tracked files"
+}

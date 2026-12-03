@@ -1,0 +1,20 @@
+name: devils-advocate-loop
+kind: skill
+title: Devils Advocate Loop
+summary: Adversarially challenges a design or decision until every serious objection is resolved or
+  explicitly accepted.
+category: testing
+tags:
+  - loop
+  - evaluation
+  - design-review
+  - decision-making
+source: ./plugins/devils-advocate-loop
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/loops/evaluation/devils-advocate-loop.md
+rank: 952
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

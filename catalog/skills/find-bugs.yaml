@@ -1,0 +1,20 @@
+name: find-bugs
+kind: skill
+title: Find Bugs
+summary: Find bugs, security vulnerabilities, and code quality issues in local branch changes.
+category: observability
+tags:
+  - sentry
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/sentry/find-bugs
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/sentry/find-bugs
+rank: 859
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

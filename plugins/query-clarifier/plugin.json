@@ -1,0 +1,5 @@
+{
+  "name": "query-clarifier",
+  "version": "1.0.0",
+  "description": "Use this agent when you need to analyze research queries for clarity and determine if user clarification is needed before proceeding with research"
+}

@@ -1,0 +1,21 @@
+name: micro-saas-launcher
+kind: skill
+title: Micro SAAS Launcher
+summary: Expert in launching small, focused SaaS products fast - the indie hacker approach to
+  building profitable software.
+category: marketing
+tags:
+  - business-marketing
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/business-marketing/micro-saas-launcher
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/business-marketing/micro-saas-launcher
+rank: 197
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

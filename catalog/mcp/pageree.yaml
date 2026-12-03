@@ -1,0 +1,20 @@
+name: pageree
+kind: mcp
+title: Pageree
+summary: Hosted MCP server that lets Claude build, preview and publish landing pages with working
+  lead forms, connect a custom domain, and read section-by-section…
+category: marketing
+tags:
+  - mcp
+  - marketing
+source: ./plugins/pageree
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/marketing/pageree.json
+rank: 151
+featured: false
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

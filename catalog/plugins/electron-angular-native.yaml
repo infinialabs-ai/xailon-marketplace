@@ -1,0 +1,18 @@
+name: electron-angular-native
+kind: plugin
+title: Electron Angular Native
+summary: Code Review Mode tailored for Electron app with Node.js backend (main), Angular frontend
+  (render), and native integration layer (e.g., AppleScript, shell…
+category: web
+tags:
+  - agent
+  - web-tools
+source: ./plugins/electron-angular-native
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/web-tools/electron-angular-native.md
+rank: 417
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

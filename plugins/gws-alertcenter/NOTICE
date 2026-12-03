@@ -1,0 +1,7 @@
+gws-alertcenter: a Xailon command plugin from the Xailon Marketplace.
+
+Derived from "cli-tool/components/commands/google-workspace/gws-alertcenter.md" in davila7/claude-code-templates
+(https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/gws-alertcenter.md),
+licensed under the MIT License (see LICENSE).
+
+Changes: the allowed-tools frontmatter was dropped

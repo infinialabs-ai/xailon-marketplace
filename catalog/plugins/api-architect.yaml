@@ -1,0 +1,18 @@
+name: api-architect
+kind: plugin
+title: API Architect
+summary: Expert API architect for designing and implementing REST and GraphQL APIs with
+  production-grade resilience, security, and versioning.
+category: dev-tools
+tags:
+  - agent
+  - api-graphql
+source: ./plugins/api-architect
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/api-graphql/api-architect.md
+rank: 18
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

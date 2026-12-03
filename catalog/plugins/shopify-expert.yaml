@@ -1,0 +1,18 @@
+name: shopify-expert
+kind: plugin
+title: Shopify Expert
+summary: Use this agent when building or customizing Shopify themes, developing Shopify apps,
+  working with Liquid templating, or integrating Shopify APIs (Admin…
+category: dev-tools
+tags:
+  - agent
+  - api-graphql
+source: ./plugins/shopify-expert
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/api-graphql/shopify-expert.md
+rank: 23
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

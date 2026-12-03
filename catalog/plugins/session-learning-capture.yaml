@@ -1,0 +1,17 @@
+name: session-learning-capture
+kind: plugin
+title: /session-learning-capture
+summary: Capture and document session learnings with automatic knowledge integration and memory updates
+category: team
+tags:
+  - command
+  - team
+source: ./plugins/session-learning-capture
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/team/session-learning-capture.md
+rank: 735
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

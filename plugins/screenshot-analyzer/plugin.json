@@ -1,0 +1,5 @@
+{
+  "name": "screenshot-analyzer",
+  "version": "1.0.0",
+  "description": "Analyze product screenshots to extract features and generate development task lists"
+}

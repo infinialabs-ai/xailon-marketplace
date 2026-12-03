@@ -1,0 +1,17 @@
+name: add-mutation-testing
+kind: plugin
+title: /add-mutation-testing
+summary: Setup comprehensive mutation testing with framework selection and CI integration
+category: testing
+tags:
+  - command
+  - testing
+source: ./plugins/add-mutation-testing
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/testing/add-mutation-testing.md
+rank: 741
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

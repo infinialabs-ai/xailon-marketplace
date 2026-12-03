@@ -1,0 +1,19 @@
+name: logfire
+kind: mcp
+title: Logfire
+summary: Provides access to OpenTelemetry traces and metrics through Logfire.
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/logfire
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/logfire.json
+rank: 101
+featured: false
+env:
+  LOGFIRE_READ_TOKEN: "Value passed as --read-token to logfire (upstream example: YOUR-TOKEN)."
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

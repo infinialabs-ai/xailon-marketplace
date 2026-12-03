@@ -1,0 +1,5 @@
+{
+  "name": "prompt-engineer-agent",
+  "version": "1.0.0",
+  "description": "Use this agent when you need to design, optimize, test, or evaluate prompts for Claude (or other LLMs) in production systems. Specifically:"
+}

@@ -1,0 +1,18 @@
+name: team-velocity-tracker
+kind: plugin
+title: /team-velocity-tracker
+summary: Track and analyze team velocity with predictive forecasting and performance optimization
+  recommendations
+category: team
+tags:
+  - command
+  - team
+source: ./plugins/team-velocity-tracker
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/team/team-velocity-tracker.md
+rank: 739
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

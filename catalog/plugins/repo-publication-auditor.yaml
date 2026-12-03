@@ -1,0 +1,18 @@
+name: repo-publication-auditor
+kind: plugin
+title: Repo Publication Auditor
+summary: Use this agent before a repository becomes public — a first release, an internal project
+  being open-sourced, or a private repo about to be flipped.
+category: security
+tags:
+  - agent
+  - security
+source: ./plugins/repo-publication-auditor
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/security/repo-publication-auditor.md
+rank: 401
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

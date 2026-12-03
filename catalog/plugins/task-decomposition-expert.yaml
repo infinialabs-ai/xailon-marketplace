@@ -1,0 +1,18 @@
+name: task-decomposition-expert
+kind: plugin
+title: Task Decomposition Expert
+summary: Use this agent when you need to break down a complex, multi-step goal into an actionable
+  work breakdown structure with dependencies, parallelism…
+category: ai
+tags:
+  - agent
+  - ai-specialists
+source: ./plugins/task-decomposition-expert
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/ai-specialists/task-decomposition-expert.md
+rank: 17
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

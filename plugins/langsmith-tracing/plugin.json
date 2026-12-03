@@ -1,0 +1,5 @@
+{
+  "name": "langsmith-tracing",
+  "version": "1.0.0",
+  "description": "Automatically send Claude Code conversation traces to LangSmith for monitoring and analysis"
+}

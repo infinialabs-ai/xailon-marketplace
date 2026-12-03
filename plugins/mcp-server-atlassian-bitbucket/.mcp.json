@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "bitbucket": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@aashari/mcp-server-atlassian-bitbucket@3.1.0"
+      ]
+    }
+  }
+}

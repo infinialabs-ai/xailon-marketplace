@@ -1,0 +1,5 @@
+{
+  "name": "supply-chain-security",
+  "version": "1.0.0",
+  "description": "Software supply chain security analyst: dependency vulnerabilities, malicious packages, SBOM generation, license compliance and third-party risk"
+}

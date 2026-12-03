@@ -1,0 +1,18 @@
+name: ai-engineer
+kind: plugin
+title: AI Engineer
+summary: Use this agent as the generalist entry point for end-to-end AI systems spanning both
+  classical ML (model selection, training pipelines, production serving)…
+category: ai
+tags:
+  - agent
+  - data-ai
+source: ./plugins/ai-engineer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/data-ai/ai-engineer.md
+rank: 50
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,17 @@
+name: setup-docker-containers
+kind: plugin
+title: /setup-docker-containers
+summary: Setup Docker containerization with multi-stage builds and development workflows
+category: dev-tools
+tags:
+  - command
+  - setup
+source: ./plugins/setup-docker-containers
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/setup/setup-docker-containers.md
+rank: 679
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

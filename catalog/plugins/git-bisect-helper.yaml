@@ -1,0 +1,18 @@
+name: git-bisect-helper
+kind: plugin
+title: /git-bisect-helper
+summary: Use PROACTIVELY to guide automated git bisect sessions for finding regression commits with
+  smart test execution
+category: dev-tools
+tags:
+  - command
+  - git-workflow
+source: ./plugins/git-bisect-helper
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/git-workflow/git-bisect-helper.md
+rank: 492
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

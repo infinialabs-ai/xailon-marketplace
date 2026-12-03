@@ -1,0 +1,22 @@
+name: asobeast
+kind: mcp
+title: Asobeast
+summary: Official MCP server for AsoBeast, an open-source App Store Optimization tool for the App
+  Store and Google Play.
+category: marketing
+tags:
+  - mcp
+  - marketing
+source: ./plugins/asobeast
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/marketing/asobeast.json
+rank: 140
+featured: false
+env:
+  ASOBEAST_API_TOKEN: Sent in the Authorization header to asobeast.
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

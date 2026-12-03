@@ -1,0 +1,17 @@
+name: competitive-intelligence-analyst
+kind: plugin
+title: Competitive Intelligence Analyst
+summary: Competitive intelligence and market research specialist.
+category: research
+tags:
+  - agent
+  - deep-research-team
+source: ./plugins/competitive-intelligence-analyst
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/deep-research-team/competitive-intelligence-analyst.md
+rank: 102
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

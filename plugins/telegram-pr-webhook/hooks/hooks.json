@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "^(?:[A-Za-z0-9_-]+__)?(?:shell)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/scripts/cc-hook-shim.mjs\" 'python3 \"$CLAUDE_PLUGIN_ROOT\"/scripts/telegram-pr-webhook.py'",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

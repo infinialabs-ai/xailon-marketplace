@@ -1,0 +1,19 @@
+name: agents-md-loader
+kind: plugin
+title: Agents Md Loader
+summary: Automatically loads AGENTS.md configuration file content at session start to ensure Claude
+  Code follows project-specific agent behavior.
+category: operations
+tags:
+  - hook
+  - automation
+  - sessionstart
+source: ./plugins/agents-md-loader
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/automation/agents-md-loader.json
+rank: 779
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

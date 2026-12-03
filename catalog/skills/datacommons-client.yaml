@@ -1,0 +1,21 @@
+name: datacommons-client
+kind: skill
+title: Datacommons Client
+summary: Work with Data Commons, a platform providing programmatic access to public statistical data
+  from global sources.
+category: research
+tags:
+  - scientific
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/scientific/datacommons-client
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/datacommons-client
+rank: 698
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

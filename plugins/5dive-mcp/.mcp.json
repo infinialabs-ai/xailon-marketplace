@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "5dive": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@5dive/mcp@0.2.0"
+      ]
+    }
+  }
+}

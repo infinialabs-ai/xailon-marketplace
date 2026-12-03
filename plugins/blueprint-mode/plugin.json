@@ -1,0 +1,5 @@
+{
+  "name": "blueprint-mode",
+  "version": "1.0.0",
+  "description": "Executes structured workflows (Debug, Express, Main, Loop) with strict correctness and maintainability"
+}

@@ -1,0 +1,21 @@
+name: nodejs-backend-patterns
+kind: skill
+title: Nodejs Backend Patterns
+summary: Comprehensive guidance for building scalable, maintainable, and production-ready Node.js
+  backend applications with modern frameworks, architectural…
+category: dev-tools
+tags:
+  - development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/nodejs-backend-patterns
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/nodejs-backend-patterns
+rank: 437
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

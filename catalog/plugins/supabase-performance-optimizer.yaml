@@ -1,0 +1,17 @@
+name: supabase-performance-optimizer
+kind: plugin
+title: /supabase-performance-optimizer
+summary: Optimize Supabase database performance with intelligent analysis and recommendations
+category: data
+tags:
+  - command
+  - database
+source: ./plugins/supabase-performance-optimizer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/database/supabase-performance-optimizer.md
+rank: 443
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

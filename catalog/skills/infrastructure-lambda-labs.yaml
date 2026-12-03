@@ -1,0 +1,24 @@
+name: infrastructure-lambda-labs
+kind: skill
+title: Infrastructure Lambda Labs
+summary: Reserved and on-demand GPU cloud instances for ML training and inference.
+category: ai
+tags:
+  - infrastructure
+  - gpu-cloud
+  - training
+  - inference
+  - lambda-labs
+  - ai-research
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/infrastructure-lambda-labs
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/infrastructure-lambda-labs
+rank: 90
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

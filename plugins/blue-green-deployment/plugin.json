@@ -1,0 +1,5 @@
+{
+  "name": "blue-green-deployment",
+  "version": "1.0.0",
+  "description": "Implement blue-green deployment strategy with zero-downtime switching, health validation, and automatic rollback"
+}

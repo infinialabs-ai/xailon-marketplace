@@ -1,0 +1,21 @@
+name: overnight-pr-routine-loop
+kind: skill
+title: Overnight PR Routine Loop
+summary: A nightly routine that watches your open PRs, auto-fixes build failures, answers review
+  comments in a fresh worktree, and rebases stale branches while you…
+category: operations
+tags:
+  - loop
+  - operations
+  - schedule
+  - pull-requests
+  - automation
+source: ./plugins/overnight-pr-routine-loop
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/loops/operations/overnight-pr-routine-loop.md
+rank: 956
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

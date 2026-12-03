@@ -1,0 +1,21 @@
+name: artifacts-builder
+kind: skill
+title: Artifacts Builder
+summary: Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using
+  modern frontend web technologies (React, Tailwind CSS, shadcn/ui).
+category: dev-tools
+tags:
+  - development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/artifacts-builder
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: Apache-2.0
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/artifacts-builder
+rank: 312
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

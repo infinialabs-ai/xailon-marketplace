@@ -1,0 +1,5 @@
+{
+  "name": "supabase-migration-assistant",
+  "version": "1.0.0",
+  "description": "Generate and manage Supabase database migrations with automated testing and validation"
+}

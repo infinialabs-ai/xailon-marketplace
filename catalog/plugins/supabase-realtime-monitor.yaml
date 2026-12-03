@@ -1,0 +1,17 @@
+name: supabase-realtime-monitor
+kind: plugin
+title: /supabase-realtime-monitor
+summary: Monitor and optimize Supabase realtime connections with performance analysis and debugging
+category: data
+tags:
+  - command
+  - database
+source: ./plugins/supabase-realtime-monitor
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/database/supabase-realtime-monitor.md
+rank: 444
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

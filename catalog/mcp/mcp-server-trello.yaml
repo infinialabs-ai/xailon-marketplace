@@ -1,0 +1,20 @@
+name: mcp-server-trello
+kind: mcp
+title: MCP Server Trello
+summary: MCP Server Trello MCP server.
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/mcp-server-trello
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/mcp-server-trello.json
+rank: 104
+featured: false
+env:
+  TRELLO_API_KEY: Trello API Key for trello.
+  TRELLO_TOKEN: Trello Token for trello.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

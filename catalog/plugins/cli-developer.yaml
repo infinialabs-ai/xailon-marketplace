@@ -1,0 +1,18 @@
+name: cli-developer
+kind: plugin
+title: CLI Developer
+summary: Use this agent when building command-line tools and terminal applications that require
+  intuitive command design, cross-platform compatibility, and optimized…
+category: dev-tools
+tags:
+  - agent
+  - development-tools
+source: ./plugins/cli-developer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/development-tools/cli-developer.md
+rank: 139
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

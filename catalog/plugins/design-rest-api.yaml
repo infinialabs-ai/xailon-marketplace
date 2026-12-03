@@ -1,0 +1,17 @@
+name: design-rest-api
+kind: plugin
+title: /design-rest-api
+summary: Design RESTful API architecture with comprehensive endpoints, authentication, and documentation
+category: dev-tools
+tags:
+  - command
+  - setup
+source: ./plugins/design-rest-api
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/setup/design-rest-api.md
+rank: 674
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

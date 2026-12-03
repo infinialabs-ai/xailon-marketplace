@@ -1,0 +1,17 @@
+name: generate-api-documentation
+kind: plugin
+title: /generate-api-documentation
+summary: Auto-generate API reference documentation with multiple output formats and automated deployment
+category: docs
+tags:
+  - command
+  - documentation
+source: ./plugins/generate-api-documentation
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/documentation/generate-api-documentation.md
+rank: 464
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

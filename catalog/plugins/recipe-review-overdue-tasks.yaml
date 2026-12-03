@@ -1,0 +1,17 @@
+name: recipe-review-overdue-tasks
+kind: plugin
+title: /recipe-review-overdue-tasks
+summary: Find Google Tasks that are past due and need attention.
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/recipe-review-overdue-tasks
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/recipes/recipe-review-overdue-tasks.md
+rank: 592
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

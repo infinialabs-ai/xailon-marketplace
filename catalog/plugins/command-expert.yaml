@@ -1,0 +1,17 @@
+name: command-expert
+kind: plugin
+title: Command Expert
+summary: CLI command development specialist for the claude-code-templates system.
+category: dev-tools
+tags:
+  - agent
+  - development-tools
+source: ./plugins/command-expert
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/development-tools/command-expert.md
+rank: 144
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

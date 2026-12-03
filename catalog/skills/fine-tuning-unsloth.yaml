@@ -1,0 +1,25 @@
+name: fine-tuning-unsloth
+kind: skill
+title: Fine Tuning Unsloth
+summary: Expert guidance for fast fine-tuning with Unsloth - 2-5x faster training, 50-80% less
+  memory, LoRA/QLoRA optimization
+category: ai
+tags:
+  - fine-tuning
+  - unsloth
+  - fast-training
+  - lora
+  - qlora
+  - memory-efficient
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/fine-tuning-unsloth
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/fine-tuning-unsloth
+rank: 82
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

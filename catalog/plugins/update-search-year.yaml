@@ -1,0 +1,18 @@
+name: update-search-year
+kind: plugin
+title: Update Search Year
+summary: Automatically adds current year to WebSearch queries when no year is specified.
+category: dev-tools
+tags:
+  - hook
+  - pre-tool
+  - pretooluse
+source: ./plugins/update-search-year
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/pre-tool/update-search-year.json
+rank: 827
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

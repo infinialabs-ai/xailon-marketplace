@@ -1,0 +1,5 @@
+{
+  "name": "diagram-architect",
+  "version": "1.0.0",
+  "description": "Create technical diagrams in multiple formats (ASCII, Mermaid, PlantUML, Draw.io)"
+}

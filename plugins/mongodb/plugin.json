@@ -1,0 +1,5 @@
+{
+  "name": "mongodb",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol server to connect to MongoDB databases and MongoDB Atlas Clusters"
+}

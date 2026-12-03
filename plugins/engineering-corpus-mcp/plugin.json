@@ -1,0 +1,5 @@
+{
+  "name": "engineering-corpus-mcp",
+  "version": "1.0.0",
+  "description": "Local MCP server with seven read-only research agents over the public GitHub repos you choose"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "prepare-release",
+  "version": "1.0.0",
+  "description": "Prepare and validate release packages with comprehensive testing, documentation, and automation"
+}

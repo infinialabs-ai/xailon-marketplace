@@ -1,0 +1,17 @@
+name: issue-to-linear-task
+kind: plugin
+title: /issue-to-linear-task
+summary: Convert individual GitHub issues to Linear tasks with comprehensive data preservation
+category: operations
+tags:
+  - command
+  - sync
+source: ./plugins/issue-to-linear-task
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/sync/issue-to-linear-task.md
+rank: 716
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

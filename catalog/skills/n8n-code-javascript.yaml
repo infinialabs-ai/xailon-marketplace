@@ -1,0 +1,21 @@
+name: n8n-code-javascript
+kind: skill
+title: N8n Code Javascript
+summary: Write JavaScript code in n8n Code nodes. Use when writing JavaScript in n8n, using
+  $input/$json/$node syntax, making HTTP requests with $helpers, working…
+category: operations
+tags:
+  - workflow-automation
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/workflow-automation/n8n/n8n-code-javascript
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/workflow-automation/n8n/n8n-code-javascript
+rank: 924
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

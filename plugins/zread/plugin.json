@@ -1,0 +1,5 @@
+{
+  "name": "zread",
+  "version": "1.0.0",
+  "description": "Zread MCP Server - Z.AI implementation based on the Model Context Protocol (MCP)"
+}

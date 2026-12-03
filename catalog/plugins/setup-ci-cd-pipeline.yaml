@@ -1,0 +1,17 @@
+name: setup-ci-cd-pipeline
+kind: plugin
+title: /setup-ci-cd-pipeline
+summary: Setup comprehensive CI/CD pipeline with automated testing, deployment, and monitoring
+category: dev-tools
+tags:
+  - command
+  - setup
+source: ./plugins/setup-ci-cd-pipeline
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/setup/setup-ci-cd-pipeline.md
+rank: 677
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

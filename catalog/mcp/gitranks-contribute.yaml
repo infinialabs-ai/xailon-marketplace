@@ -1,0 +1,20 @@
+name: gitranks-contribute
+kind: mcp
+title: Gitranks Contribute
+summary: Find open-source GitHub issues to contribute to, matched to your skills and checked ready
+  for a pull request.
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/gitranks-contribute
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/gitranks-contribute.json
+rank: 92
+featured: false
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

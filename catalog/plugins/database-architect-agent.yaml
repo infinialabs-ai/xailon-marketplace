@@ -1,0 +1,18 @@
+name: database-architect-agent
+kind: plugin
+title: Database Architect
+summary: "MUST BE USED for any database schema work, including small changes and rushed requests:
+  designing tables for a new feature or app, writing or reviewing…"
+category: data
+tags:
+  - agent
+  - database
+source: ./plugins/database-architect-agent
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/database/database-architect.md
+rank: 91
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

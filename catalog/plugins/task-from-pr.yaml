@@ -1,0 +1,17 @@
+name: task-from-pr
+kind: plugin
+title: /task-from-pr
+summary: Create Linear tasks from GitHub pull requests with intelligent content extraction and task sizing
+category: operations
+tags:
+  - command
+  - sync
+source: ./plugins/task-from-pr
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/sync/task-from-pr.md
+rank: 726
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

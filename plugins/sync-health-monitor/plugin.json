@@ -1,0 +1,5 @@
+{
+  "name": "sync-health-monitor",
+  "version": "1.0.0",
+  "description": "Monitor and diagnose GitHub-Linear sync health with performance analytics and automated troubleshooting"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "desktop-notification-on-stop",
+  "version": "1.0.0",
+  "description": "Sends a native desktop notification when Claude Code finishes responding"
+}

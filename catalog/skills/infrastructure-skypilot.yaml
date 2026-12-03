@@ -1,0 +1,20 @@
+name: infrastructure-skypilot
+kind: skill
+title: Infrastructure Skypilot
+summary: Multi-cloud orchestration for ML workloads with automatic cost optimization.
+category: ai
+tags:
+  - ai-research
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/infrastructure-skypilot
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/infrastructure-skypilot
+rank: 92
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

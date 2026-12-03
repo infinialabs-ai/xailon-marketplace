@@ -1,0 +1,5 @@
+{
+  "name": "generate-linear-worklog",
+  "version": "1.0.0",
+  "description": "Generate a technical work log comment for a Linear issue from recent git commits"
+}

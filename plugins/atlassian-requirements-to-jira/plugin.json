@@ -1,0 +1,5 @@
+{
+  "name": "atlassian-requirements-to-jira",
+  "version": "1.0.0",
+  "description": "Transform requirements documents into structured Jira epics and user stories with intelligent duplicate detection, change management, and user-approved"
+}

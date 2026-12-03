@@ -1,0 +1,5 @@
+{
+  "name": "husky",
+  "version": "1.0.0",
+  "description": "Run comprehensive CI checks and fix issues until repository is in working state"
+}

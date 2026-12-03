@@ -1,0 +1,18 @@
+name: azure-iac-exporter
+kind: plugin
+title: Azure Iac Exporter
+summary: Export existing Azure resources to Infrastructure as Code templates via Azure Resource
+  Graph analysis, Azure Resource Manager API calls, and…
+category: infra
+tags:
+  - agent
+  - devops-infrastructure
+source: ./plugins/azure-iac-exporter
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/devops-infrastructure/azure-iac-exporter.md
+rank: 171
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

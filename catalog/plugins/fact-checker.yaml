@@ -1,0 +1,17 @@
+name: fact-checker
+kind: plugin
+title: Fact Checker
+summary: Fact verification and source validation specialist.
+category: research
+tags:
+  - agent
+  - deep-research-team
+source: ./plugins/fact-checker
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/deep-research-team/fact-checker.md
+rank: 105
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

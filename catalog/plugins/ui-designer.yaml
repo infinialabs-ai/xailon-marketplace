@@ -1,0 +1,18 @@
+name: ui-designer
+kind: plugin
+title: UI Designer
+summary: Use this agent when designing visual interfaces, creating design systems, building
+  component libraries, or refining user-facing aesthetics requiring expert…
+category: dev-tools
+tags:
+  - agent
+  - development-team
+source: ./plugins/ui-designer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/development-team/ui-designer.md
+rank: 132
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

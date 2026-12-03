@@ -1,0 +1,5 @@
+{
+  "name": "research-brief-generator",
+  "version": "1.0.0",
+  "description": "Use this agent when you need to transform a user's research query into a structured, actionable research brief that will guide subsequent research activities"
+}

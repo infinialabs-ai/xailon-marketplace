@@ -1,0 +1,5 @@
+{
+  "name": "database-admin",
+  "version": "1.0.0",
+  "description": "Database administration specialist for PostgreSQL, MySQL, MongoDB, and Redis operations, backups, replication, and monitoring"
+}

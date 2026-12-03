@@ -1,0 +1,18 @@
+name: mermaid
+kind: mcp
+title: Mermaid
+summary: Generate Mermaid diagrams and charts dynamically with AI. Create flowcharts, sequence
+  diagrams, class diagrams, and more via MCP.
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/mermaid
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/mermaid.json
+rank: 105
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

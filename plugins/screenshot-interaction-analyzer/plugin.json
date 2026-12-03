@@ -1,0 +1,5 @@
+{
+  "name": "screenshot-interaction-analyzer",
+  "version": "1.0.0",
+  "description": "Analyzes user interaction flows, clickable elements, and state transitions from UI screenshots"
+}

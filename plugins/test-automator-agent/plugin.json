@@ -1,0 +1,5 @@
+{
+  "name": "test-automator-agent",
+  "version": "1.0.0",
+  "description": "Create comprehensive test suites with unit, integration, and e2e tests"
+}

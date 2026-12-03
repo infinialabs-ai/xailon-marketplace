@@ -1,0 +1,21 @@
+name: internal-comms-anthropic
+kind: skill
+title: Internal Comms Anthropic
+summary: A set of resources to help me write all kinds of internal communications, using the formats
+  that my company likes to use.
+category: communication
+tags:
+  - enterprise-communication
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/enterprise-communication/internal-comms-anthropic
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: Apache-2.0
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/enterprise-communication/internal-comms-anthropic
+rank: 558
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

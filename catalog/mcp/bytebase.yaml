@@ -1,0 +1,19 @@
+name: bytebase
+kind: mcp
+title: Bytebase
+summary: Official MCP server for Bytebase, the open-source database governance platform.
+category: data
+tags:
+  - mcp
+  - database
+source: ./plugins/bytebase
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/database/bytebase.json
+rank: 64
+featured: false
+env:
+  BYTEBASE_URL: Bytebase URL for bytebase.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,5 @@
+{
+  "name": "workel",
+  "version": "1.0.0",
+  "description": "Workel - hosted Streamable HTTP MCP server for the Workel workspace (projects, tasks, chat, calendar, files, docs and time tracking)"
+}

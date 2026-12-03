@@ -1,0 +1,5 @@
+{
+  "name": "console-log-cleaner",
+  "version": "1.0.0",
+  "description": "Warns about console.log statements when editing files on production branches (main/master). Helps prevent debug code from reaching production"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "estimate-assistant",
+  "version": "1.0.0",
+  "description": "Generate accurate task estimates using historical data, complexity analysis, and team velocity metrics"
+}

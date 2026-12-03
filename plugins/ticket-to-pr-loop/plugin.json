@@ -1,0 +1,5 @@
+{
+  "name": "ticket-to-pr-loop",
+  "version": "1.0.0",
+  "description": "Converts open bug reports and issues into verified, reviewer-ready pull requests, one ticket per pass"
+}

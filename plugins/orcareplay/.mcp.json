@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "orcareplay": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "orcareplay@0.5.0",
+        "mcp"
+      ]
+    }
+  }
+}

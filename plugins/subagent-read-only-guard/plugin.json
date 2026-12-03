@@ -1,0 +1,5 @@
+{
+  "name": "subagent-read-only-guard",
+  "version": "1.0.0",
+  "description": "Enforces read-only subagents. A PreToolUse hook denies Edit, Write, MultiEdit, NotebookEdit and PowerShell, and any Bash or Monitor command that is not"
+}

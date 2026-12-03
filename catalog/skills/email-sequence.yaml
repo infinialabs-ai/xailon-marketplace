@@ -1,0 +1,21 @@
+name: email-sequence
+kind: skill
+title: Email Sequence
+summary: When the user wants to create or optimize an email sequence, drip campaign, automated email
+  flow, or lifecycle email program.
+category: marketing
+tags:
+  - business-marketing
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/business-marketing/email-sequence
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/business-marketing/email-sequence
+rank: 187
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

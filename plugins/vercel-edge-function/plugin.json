@@ -1,0 +1,5 @@
+{
+  "name": "vercel-edge-function",
+  "version": "1.0.0",
+  "description": "Generate optimized Vercel Edge Functions with geolocation, authentication, and data transformation"
+}

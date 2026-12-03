@@ -1,0 +1,5 @@
+{
+  "name": "seo-aeo-geo",
+  "version": "1.0.0",
+  "description": "Remote MCP server that audits a public page for Google and AI search (ChatGPT, Claude, Perplexity): robots.txt rules per AI crawler, CDN and firewall blocks"
+}

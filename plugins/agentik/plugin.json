@@ -1,0 +1,5 @@
+{
+  "name": "agentik",
+  "version": "1.0.0",
+  "description": "Agentik remote MCP server (streamable HTTP, OAuth sign-in at agentik.cc)"
+}

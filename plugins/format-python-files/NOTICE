@@ -1,0 +1,7 @@
+format-python-files: a Xailon hook plugin from the Xailon Marketplace.
+
+Derived from "cli-tool/components/hooks/post-tool/format-python-files.json" in davila7/claude-code-templates
+(https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/post-tool/format-python-files.json),
+licensed under the MIT License (see LICENSE).
+
+Changes: the Claude Code hooks were moved to hooks/hooks.json with matchers translated to Xailon tool names; each command runs through scripts/cc-hook-shim.mjs, which gives it Claude Code's input (tool names, file_path, hook_event_name) and environment (CLAUDE_PROJECT_DIR, CLAUDE_PLUGIN_ROOT, CLAUDE_TOOL_NAME, CLAUDE_TOOL_FILE_PATH).

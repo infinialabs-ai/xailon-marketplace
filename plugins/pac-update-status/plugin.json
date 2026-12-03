@@ -1,0 +1,5 @@
+{
+  "name": "pac-update-status",
+  "version": "1.0.0",
+  "description": "Update PAC ticket status and track progress in Product as Code workflow"
+}

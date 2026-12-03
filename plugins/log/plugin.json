@@ -1,0 +1,5 @@
+{
+  "name": "log",
+  "version": "1.0.0",
+  "description": "Log work from orchestrated tasks to external project management tools like Linear, Obsidian, Jira, or GitHub Issues"
+}

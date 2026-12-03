@@ -1,0 +1,5 @@
+{
+  "name": "changelog-generator-agent",
+  "version": "1.0.0",
+  "description": "Changelog and release notes specialist. Use PROACTIVELY for generating changelogs from git history, creating release notes, and maintaining version"
+}

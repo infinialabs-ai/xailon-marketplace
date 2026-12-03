@@ -1,0 +1,5 @@
+{
+  "name": "pathista",
+  "version": "1.0.0",
+  "description": "Run your own multi-step workflows in Claude Code one step at a time: the agent gets only the current step and the possible next steps, while the position"
+}

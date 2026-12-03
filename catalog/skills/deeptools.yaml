@@ -1,0 +1,21 @@
+name: deeptools
+kind: skill
+title: Deeptools
+summary: NGS analysis toolkit. BAM to bigWig conversion, QC (correlation, PCA, fingerprints),
+  heatmaps/profiles (TSS, peaks), for ChIP-seq, RNA-seq, ATAC-seq…
+category: research
+tags:
+  - scientific
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/scientific/deeptools
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/deeptools
+rank: 701
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

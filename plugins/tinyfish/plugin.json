@@ -1,0 +1,5 @@
+{
+  "name": "tinyfish",
+  "version": "1.0.0",
+  "description": "TinyFish Web Agent - Web browsing and data extraction via MCP with real-time progress streaming, async tasks, and stealth browser profiles"
+}

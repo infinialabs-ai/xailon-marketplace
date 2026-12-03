@@ -1,0 +1,5 @@
+{
+  "name": "mcp-server-atlassian-bitbucket",
+  "version": "1.0.0",
+  "description": "A Node.js/TypeScript Model Context Protocol (MCP) server for Atlassian Bitbucket Cloud"
+}

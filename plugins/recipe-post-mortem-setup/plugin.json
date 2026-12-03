@@ -1,0 +1,5 @@
+{
+  "name": "recipe-post-mortem-setup",
+  "version": "1.0.0",
+  "description": "Create a Google Docs post-mortem, schedule a Google Calendar review, and notify via Chat"
+}

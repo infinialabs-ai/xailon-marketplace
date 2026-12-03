@@ -1,0 +1,5 @@
+{
+  "name": "docs-sweep-loop",
+  "version": "1.0.0",
+  "description": "Keeps documentation aligned with the current codebase and opens a reviewable pull request on every pass"
+}

@@ -1,0 +1,18 @@
+name: data-analyst
+kind: plugin
+title: Data Analyst
+summary: Use when you need to extract insights from business data, create dashboards and reports, or
+  perform statistical analysis to support decision-making.
+category: ai
+tags:
+  - agent
+  - data-ai
+source: ./plugins/data-analyst
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/data-ai/data-analyst.md
+rank: 57
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

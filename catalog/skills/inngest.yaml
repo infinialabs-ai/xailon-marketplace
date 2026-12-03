@@ -1,0 +1,21 @@
+name: inngest
+kind: skill
+title: Inngest
+summary: Inngest expert for serverless-first background jobs, event-driven workflows, and durable
+  execution without managing queues or workers.
+category: operations
+tags:
+  - workflow-automation
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/workflow-automation/inngest
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/workflow-automation/inngest
+rank: 921
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

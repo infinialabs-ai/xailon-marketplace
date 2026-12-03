@@ -1,0 +1,5 @@
+{
+  "name": "test-changelog-automation",
+  "version": "1.0.0",
+  "description": "Automate changelog testing workflow with CI integration and validation"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "github-actions-expert",
+  "version": "1.0.0",
+  "description": "GitHub Actions specialist focused on secure CI/CD workflows, action pinning, OIDC authentication, permissions least privilege, and supply-chain security"
+}

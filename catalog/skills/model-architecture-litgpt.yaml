@@ -1,0 +1,21 @@
+name: model-architecture-litgpt
+kind: skill
+title: Model Architecture Litgpt
+summary: Implements and trains LLMs using Lightning AI's LitGPT with 20+ pretrained architectures
+  (Llama, Gemma, Phi, Qwen, Mistral).
+category: ai
+tags:
+  - ai-research
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/model-architecture-litgpt
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/model-architecture-litgpt
+rank: 109
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

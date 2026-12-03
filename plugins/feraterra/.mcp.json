@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "feraterra": {
+      "type": "http",
+      "url": "https://mcp.feraterra.app/mcp"
+    }
+  }
+}

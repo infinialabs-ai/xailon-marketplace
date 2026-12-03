@@ -1,0 +1,20 @@
+name: cheapcarent-mcp
+kind: mcp
+title: Cheapcarent MCP
+summary: CheapCarRent Search - Official hosted Streamable HTTP MCP server for car rental search at
+  15,000 pickup points in 46 countries, 19 languages.
+category: personal
+tags:
+  - mcp
+  - travel
+source: ./plugins/cheapcarent-mcp
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/travel/cheapcarent-mcp.json
+rank: 175
+featured: false
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

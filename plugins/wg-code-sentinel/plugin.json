@@ -1,0 +1,5 @@
+{
+  "name": "wg-code-sentinel",
+  "version": "1.0.0",
+  "description": "Ask WG Code Sentinel to review your code for security issues"
+}

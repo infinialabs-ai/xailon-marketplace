@@ -1,0 +1,5 @@
+{
+  "name": "svelte-storybook-setup",
+  "version": "1.0.0",
+  "description": "Initialize and configure Storybook for SvelteKit projects with optimal settings and structure"
+}

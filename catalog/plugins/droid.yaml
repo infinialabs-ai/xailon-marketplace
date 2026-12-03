@@ -1,0 +1,18 @@
+name: droid
+kind: plugin
+title: Droid
+summary: Use this agent for installation guidance, usage examples, and automation patterns for the
+  Droid CLI (Factory AI), with emphasis on droid exec for CI/CD and…
+category: business
+tags:
+  - agent
+  - expert-advisors
+source: ./plugins/droid
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/expert-advisors/droid.md
+rank: 235
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

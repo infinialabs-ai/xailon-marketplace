@@ -1,0 +1,5 @@
+{
+  "name": "commit-guardian",
+  "version": "1.0.0",
+  "description": "Pre-commit verification agent that runs 10 automated checks before a git commit and blocks it when one fails"
+}

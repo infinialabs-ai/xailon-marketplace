@@ -1,0 +1,5 @@
+{
+  "name": "dotnet-maui",
+  "version": "1.0.0",
+  "description": "Support development of .NET MAUI cross-platform apps with controls, XAML, handlers, and performance best practices"
+}

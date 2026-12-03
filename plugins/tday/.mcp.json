@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tday": {
+      "type": "http",
+      "url": "https://tday.com/api/mcp"
+    }
+  }
+}

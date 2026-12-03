@@ -1,0 +1,5 @@
+{
+  "name": "issue-to-linear-task",
+  "version": "1.0.0",
+  "description": "Convert individual GitHub issues to Linear tasks with comprehensive data preservation"
+}

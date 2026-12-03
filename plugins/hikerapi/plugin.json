@@ -1,0 +1,5 @@
+{
+  "name": "hikerapi",
+  "version": "1.0.0",
+  "description": "HikerAPI MCP — Instagram data API with 105+ read-only tools auto-generated from the OpenAPI spec: profiles, posts, reels, stories, highlights, hashtags"
+}

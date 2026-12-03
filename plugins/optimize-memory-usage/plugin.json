@@ -1,0 +1,5 @@
+{
+  "name": "optimize-memory-usage",
+  "version": "1.0.0",
+  "description": "Comprehensive memory usage optimization with leak detection, garbage collection tuning, and memory profiling"
+}

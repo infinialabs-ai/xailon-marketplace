@@ -1,0 +1,5 @@
+{
+  "name": "computer-vision-engineer",
+  "version": "1.0.0",
+  "description": "Use this agent for image/video analysis systems requiring classical or trainable CV models: object detection, face recognition, OCR/document analysis"
+}

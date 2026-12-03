@@ -1,0 +1,21 @@
+name: gmod-addon-maker
+kind: skill
+title: Gmod Addon Maker
+summary: A tool for creating and managing Garry's Mod addons, including Lua scripting, content
+  creation, and addon packaging.
+category: dev-tools
+tags:
+  - dev-tools
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/gmod-addon-maker
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/gmod-addon-maker
+rank: 580
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

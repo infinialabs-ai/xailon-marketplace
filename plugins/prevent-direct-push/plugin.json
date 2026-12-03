@@ -1,0 +1,5 @@
+{
+  "name": "prevent-direct-push",
+  "version": "1.0.0",
+  "description": "Prevent direct pushes to protected branches (main, develop)"
+}

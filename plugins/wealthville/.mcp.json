@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wealthville": {
+      "type": "http",
+      "url": "https://wealthville.net/mcp"
+    }
+  }
+}

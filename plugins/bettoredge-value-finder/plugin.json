@@ -1,0 +1,5 @@
+{
+  "name": "bettoredge-value-finder",
+  "version": "1.0.0",
+  "description": "Find +EV betting opportunities on BettorEdge prediction markets with edge calculation, Kelly criterion sizing, and bankroll management"
+}

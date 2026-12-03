@@ -1,0 +1,21 @@
+name: speech
+kind: skill
+title: Speech
+summary: Use when the user asks for text-to-speech narration or voiceover, accessibility reads,
+  audio prompts, or batch speech generation.
+category: content
+tags:
+  - media
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/media/speech
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: Apache-2.0
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/media/speech
+rank: 584
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

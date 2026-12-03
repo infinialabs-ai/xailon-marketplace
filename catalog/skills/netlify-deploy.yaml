@@ -1,0 +1,20 @@
+name: netlify-deploy
+kind: skill
+title: Netlify Deploy
+summary: Deploy web projects to Netlify using the Netlify CLI (`npx netlify`).
+category: dev-tools
+tags:
+  - development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/netlify-deploy
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: Apache-2.0
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/netlify-deploy
+rank: 434
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

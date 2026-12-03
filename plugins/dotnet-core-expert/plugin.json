@@ -1,0 +1,5 @@
+{
+  "name": "dotnet-core-expert",
+  "version": "1.0.0",
+  "description": "Use when building .NET Core applications requiring cloud-native architecture, high-performance microservices, modern C# patterns, or cross-platform"
+}

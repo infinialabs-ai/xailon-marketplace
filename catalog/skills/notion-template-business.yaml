@@ -1,0 +1,21 @@
+name: notion-template-business
+kind: skill
+title: Notion Template Business
+summary: Expert in building and selling Notion templates as a business - not just making templates,
+  but building a sustainable digital product business.
+category: productivity
+tags:
+  - productivity
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/productivity/notion-template-business
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/productivity/notion-template-business
+rank: 634
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

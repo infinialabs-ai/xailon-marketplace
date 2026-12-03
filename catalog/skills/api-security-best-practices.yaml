@@ -1,0 +1,21 @@
+name: api-security-best-practices
+kind: skill
+title: API Security Best Practices
+summary: Implement secure API design patterns including authentication, authorization, input
+  validation, rate limiting, and protection against common API vulnerabilities
+category: security
+tags:
+  - security
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/security/api-security-best-practices
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/security/api-security-best-practices
+rank: 811
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

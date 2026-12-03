@@ -1,0 +1,5 @@
+{
+  "name": "ml-engineer-agent",
+  "version": "1.0.0",
+  "description": "Use this agent when building production ML systems end-to-end - training pipelines, initial model serving/deployment, and automated retraining - covering"
+}

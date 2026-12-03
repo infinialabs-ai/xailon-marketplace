@@ -1,0 +1,20 @@
+name: discord-bot-architect
+kind: skill
+title: Discord Bot Architect
+summary: Specialized skill for building production-ready Discord bots.
+category: communication
+tags:
+  - enterprise-communication
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/enterprise-communication/discord-bot-architect
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/enterprise-communication/discord-bot-architect
+rank: 549
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

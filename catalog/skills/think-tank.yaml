@@ -1,0 +1,21 @@
+name: think-tank
+kind: skill
+title: Think Tank
+summary: Run a Virtual Think Tank — a structured multi-persona debate — before planning or making
+  architectural/design/strategic decisions.
+category: productivity
+tags:
+  - productivity
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/productivity/think-tank
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/productivity/think-tank
+rank: 656
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,21 @@
+name: product-strategist
+kind: skill
+title: Product Strategist
+summary: Strategic product leadership toolkit for Head of Product including OKR cascade generation,
+  market analysis, vision setting, and team scaling.
+category: marketing
+tags:
+  - business-marketing
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/business-marketing/product-strategist
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/business-marketing/product-strategist
+rank: 206
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

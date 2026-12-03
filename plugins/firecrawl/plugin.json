@@ -1,0 +1,5 @@
+{
+  "name": "firecrawl",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol (MCP) server implementation that integrates with Firecrawl for web scraping capabilities"
+}

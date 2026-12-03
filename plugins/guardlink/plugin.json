@@ -1,0 +1,5 @@
+{
+  "name": "guardlink",
+  "version": "1.0.0",
+  "description": "GuardLink threat modeling as code (MIT). Security annotations in source comments, in its own annotation language (GAL), make up the threat model, so it"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "doordash-group-checkout-gate",
+  "version": "1.0.0",
+  "description": "Live allergen re-check for DoorDash CLI group orders"
+}

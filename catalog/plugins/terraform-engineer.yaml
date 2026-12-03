@@ -1,0 +1,18 @@
+name: terraform-engineer
+kind: plugin
+title: Terraform Engineer
+summary: Use when building, refactoring, or scaling infrastructure as code using Terraform with
+  focus on multi-cloud deployments, module architecture, and…
+category: infra
+tags:
+  - agent
+  - devops-infrastructure
+source: ./plugins/terraform-engineer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/devops-infrastructure/terraform-engineer.md
+rank: 203
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

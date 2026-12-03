@@ -1,0 +1,17 @@
+name: sync-automation-setup
+kind: plugin
+title: /sync-automation-setup
+summary: Setup comprehensive automated synchronization workflows with monitoring and CI/CD integration
+category: operations
+tags:
+  - command
+  - sync
+source: ./plugins/sync-automation-setup
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/sync/sync-automation-setup.md
+rank: 718
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

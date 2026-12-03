@@ -1,0 +1,19 @@
+name: force-push-blocker
+kind: plugin
+title: Force Push Blocker
+summary: "Block git force pushes before they run: --force and its variants (--force-with-lease,
+  --force-if-includes), -f alone or combined (-uf) and +refspecs (git…"
+category: security
+tags:
+  - hook
+  - security
+  - pretooluse
+source: ./plugins/force-push-blocker
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/security/force-push-blocker.json
+rank: 834
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

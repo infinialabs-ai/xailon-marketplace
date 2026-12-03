@@ -1,0 +1,5 @@
+{
+  "name": "playwright-tester",
+  "version": "1.0.0",
+  "description": "Testing mode for Playwright tests"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "mermaid",
+  "version": "1.0.0",
+  "description": "Generate Mermaid diagrams and charts dynamically with AI. Create flowcharts, sequence diagrams, class diagrams, and more via MCP"
+}

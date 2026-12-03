@@ -1,0 +1,21 @@
+name: pre-mortem
+kind: skill
+title: Pre Mortem
+summary: 'Use for a pre-mortem, or before committing to a plan, launch or migration: "what could go
+  wrong?", "stress test this plan", "how might this fail?", "risks…'
+category: productivity
+tags:
+  - productivity
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/productivity/pre-mortem
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/productivity/pre-mortem
+rank: 641
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

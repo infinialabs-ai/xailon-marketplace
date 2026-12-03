@@ -1,0 +1,5 @@
+{
+  "name": "branch-cleanup",
+  "version": "1.0.0",
+  "description": "Use PROACTIVELY to clean up merged branches, stale remotes, and organize branch structure"
+}

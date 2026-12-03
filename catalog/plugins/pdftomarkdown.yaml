@@ -1,0 +1,20 @@
+name: pdftomarkdown
+kind: plugin
+title: Pdftomarkdown
+summary: Pdftomarkdown plugin by pdfToMarkdown Team.
+category: docs
+tags:
+  - plugin
+  - documentation
+  - pdftomarkdown-team
+source:
+  url: https://github.com/ThiloReintjes/pdftomarkdown-skill.git
+  sha: 58b66263d6b744dc5b9a391e8fdfd02a95bb4979
+license: MIT
+upstream: https://github.com/ThiloReintjes/pdftomarkdown-skill/tree/58b66263d6b744dc5b9a391e8fdfd02a95bb4979
+rank: 5
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

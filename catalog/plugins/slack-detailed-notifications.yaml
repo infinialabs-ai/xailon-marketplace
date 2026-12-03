@@ -1,0 +1,19 @@
+name: slack-detailed-notifications
+kind: plugin
+title: Slack Detailed Notifications
+summary: Send detailed Slack notifications with session information when Claude Code finishes.
+category: operations
+tags:
+  - hook
+  - automation
+  - sessionstart
+  - stop
+source: ./plugins/slack-detailed-notifications
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/automation/slack-detailed-notifications.json
+rank: 789
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

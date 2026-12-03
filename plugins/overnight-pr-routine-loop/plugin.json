@@ -1,0 +1,5 @@
+{
+  "name": "overnight-pr-routine-loop",
+  "version": "1.0.0",
+  "description": "A nightly routine that watches your open PRs, auto-fixes build failures, answers review comments in a fresh worktree, and rebases stale branches while you"
+}

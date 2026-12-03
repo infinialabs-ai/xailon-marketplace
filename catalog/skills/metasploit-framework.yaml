@@ -1,0 +1,21 @@
+name: metasploit-framework
+kind: skill
+title: Metasploit Framework
+summary: This skill should be used when the user asks to "use Metasploit for penetration testing",
+  "exploit vulnerabilities with msfconsole", "create payloads with…
+category: security
+tags:
+  - security
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/security/metasploit-framework
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/security/metasploit-framework
+rank: 825
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

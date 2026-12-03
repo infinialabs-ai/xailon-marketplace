@@ -1,0 +1,5 @@
+{
+  "name": "worldmonitor",
+  "version": "1.0.0",
+  "description": "WorldMonitor remote MCP server (streamable HTTP)"
+}

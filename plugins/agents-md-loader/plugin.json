@@ -1,0 +1,5 @@
+{
+  "name": "agents-md-loader",
+  "version": "1.0.0",
+  "description": "Automatically loads AGENTS.md configuration file content at session start to ensure Claude Code follows project-specific agent behavior"
+}

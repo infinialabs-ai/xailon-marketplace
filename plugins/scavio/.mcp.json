@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "scavio": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@scavio/mcp-server@0.36.0"
+      ],
+      "env": {
+        "SCAVIO_API_KEY": "${SCAVIO_API_KEY}"
+      }
+    }
+  }
+}

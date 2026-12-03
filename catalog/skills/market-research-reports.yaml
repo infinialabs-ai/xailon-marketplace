@@ -1,0 +1,21 @@
+name: market-research-reports
+kind: skill
+title: Market Research Reports
+summary: Generate comprehensive market research reports (50+ pages) in the style of top consulting
+  firms (McKinsey, BCG, Gartner).
+category: research
+tags:
+  - scientific
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/scientific/market-research-reports
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/market-research-reports
+rank: 733
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

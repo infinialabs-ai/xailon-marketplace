@@ -1,0 +1,7 @@
+doordash-profile: a Xailon command plugin from the Xailon Marketplace.
+
+Derived from "cli-tool/components/commands/doordash/doordash-profile.md" in davila7/claude-code-templates
+(https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/doordash/doordash-profile.md),
+licensed under the MIT License (see LICENSE).
+
+Changes: 1 Claude Code inline command(s) (!`cmd`) were rewritten as instructions to run them, since Xailon command files never run anything themselves; the allowed-tools frontmatter was dropped

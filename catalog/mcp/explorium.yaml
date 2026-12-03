@@ -1,0 +1,22 @@
+name: explorium
+kind: mcp
+title: Explorium
+summary: Explorium MCP — live B2B company and contact data (150M+ businesses, 800M+ professionals,
+  4,000+ signals, 50+ data sources) for lead-list building, prospect…
+category: web
+tags:
+  - mcp
+  - web-data
+source: ./plugins/explorium
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/web-data/explorium.json
+rank: 189
+featured: false
+env:
+  EXPLORIUM_API_KEY: Credential sent in the api_key header to explorium.
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

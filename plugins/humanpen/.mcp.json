@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "humanpen": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "humanpen-mcp@1.4.4"
+      ],
+      "env": {
+        "HUMANPEN_API_KEY": "${HUMANPEN_API_KEY}"
+      }
+    }
+  }
+}

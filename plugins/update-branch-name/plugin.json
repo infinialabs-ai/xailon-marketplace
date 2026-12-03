@@ -1,0 +1,5 @@
+{
+  "name": "update-branch-name",
+  "version": "1.0.0",
+  "description": "Rename the current branch to a descriptive name based on its changes against main"
+}

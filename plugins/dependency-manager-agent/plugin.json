@@ -1,0 +1,5 @@
+{
+  "name": "dependency-manager-agent",
+  "version": "1.0.0",
+  "description": "Use this agent to manage project dependencies. Specializes in dependency analysis, vulnerability scanning, and license compliance. Examples:"
+}

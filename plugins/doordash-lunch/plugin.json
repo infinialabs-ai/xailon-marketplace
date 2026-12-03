@@ -1,0 +1,5 @@
+{
+  "name": "doordash-lunch",
+  "version": "1.0.0",
+  "description": "Team lunch orchestration via DoorDash CLI - build a group round, emit checkout with split table, track payer rotation"
+}

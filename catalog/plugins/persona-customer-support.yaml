@@ -1,0 +1,17 @@
+name: persona-customer-support
+kind: plugin
+title: /persona-customer-support
+summary: Manage customer support — track tickets, respond, escalate issues.
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/persona-customer-support
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/personas/persona-customer-support.md
+rank: 547
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

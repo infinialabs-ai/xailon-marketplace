@@ -1,0 +1,7 @@
+sql-pro-agent: a Xailon agent plugin from the Xailon Marketplace.
+
+Derived from "cli-tool/components/agents/programming-languages/sql-pro.md" in davila7/claude-code-templates
+(https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/programming-languages/sql-pro.md),
+licensed under the MIT License (see LICENSE).
+
+Changes: the Claude Code subagent was given Xailon agent frontmatter (tools translated to Xailon tool names, examples removed from the description) and the same instructions were added as a skill so they can be called with /sql-pro-agent:sql-pro.

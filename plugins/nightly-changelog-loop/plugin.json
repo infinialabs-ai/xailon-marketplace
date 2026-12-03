@@ -1,0 +1,5 @@
+{
+  "name": "nightly-changelog-loop",
+  "version": "1.0.0",
+  "description": "Updates the changelog every night with user-relevant changes and notifies the team when it ships"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "empiriolabs",
+  "version": "1.0.0",
+  "description": "Remote MCP server for the EmpirioLabs AI platform: 200+ models for chat, image, video, speech, music and 3D, plus web search, batches and async jobs"
+}

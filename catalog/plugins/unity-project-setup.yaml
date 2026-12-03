@@ -1,0 +1,18 @@
+name: unity-project-setup
+kind: plugin
+title: /unity-project-setup
+summary: Use PROACTIVELY to set up professional Unity game development projects with
+  industry-standard structure, essential packages, and platform-optimized…
+category: games
+tags:
+  - command
+  - game-development
+source: ./plugins/unity-project-setup
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/game-development/unity-project-setup.md
+rank: 479
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

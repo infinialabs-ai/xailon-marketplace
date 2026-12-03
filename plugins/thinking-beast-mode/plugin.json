@@ -1,0 +1,5 @@
+{
+  "name": "thinking-beast-mode",
+  "version": "1.0.0",
+  "description": "Use this agent for long-running, autonomous multi-step engineering tasks that must be driven to full completion without handing control back early — e.g."
+}

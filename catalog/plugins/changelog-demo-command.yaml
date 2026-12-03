@@ -1,0 +1,17 @@
+name: changelog-demo-command
+kind: plugin
+title: /changelog-demo-command
+summary: Demonstrate changelog automation features with real examples and validation
+category: infra
+tags:
+  - command
+  - deployment
+source: ./plugins/changelog-demo-command
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/deployment/changelog-demo-command.md
+rank: 450
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

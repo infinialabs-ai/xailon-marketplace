@@ -1,0 +1,18 @@
+name: expert-react-frontend-engineer
+kind: plugin
+title: Expert React Frontend Engineer
+summary: Expert React 19.2 frontend engineer specializing in modern hooks, Server Components,
+  Actions, TypeScript, and performance optimization
+category: web
+tags:
+  - agent
+  - web-tools
+source: ./plugins/expert-react-frontend-engineer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/web-tools/expert-react-frontend-engineer.md
+rank: 419
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

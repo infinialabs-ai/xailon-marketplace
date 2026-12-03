@@ -1,0 +1,5 @@
+{
+  "name": "dchub",
+  "version": "1.0.0",
+  "description": "DC Hub remote MCP server (Streamable HTTP): the orchestration layer for data center and energy intelligence"
+}

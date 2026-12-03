@@ -1,0 +1,21 @@
+name: deepchem
+kind: skill
+title: Deepchem
+summary: Molecular machine learning toolkit. Property prediction (ADMET, toxicity), GNNs (GCN,
+  MPNN), MoleculeNet benchmarks, pretrained models, featurization, for…
+category: research
+tags:
+  - scientific
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/scientific/deepchem
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/deepchem
+rank: 700
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

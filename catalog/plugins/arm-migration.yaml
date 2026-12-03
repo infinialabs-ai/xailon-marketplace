@@ -1,0 +1,17 @@
+name: arm-migration
+kind: plugin
+title: Arm Migration
+summary: Arm Cloud Migration Assistant accelerates moving x86 workloads to Arm infrastructure.
+category: infra
+tags:
+  - agent
+  - devops-infrastructure
+source: ./plugins/arm-migration
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/devops-infrastructure/arm-migration.md
+rank: 170
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

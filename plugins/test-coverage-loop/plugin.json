@@ -1,0 +1,5 @@
+{
+  "name": "test-coverage-loop",
+  "version": "1.0.0",
+  "description": "Adds meaningful tests pass after pass until the suite reaches a target coverage threshold and stays green"
+}

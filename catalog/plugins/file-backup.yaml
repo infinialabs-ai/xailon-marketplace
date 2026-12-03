@@ -1,0 +1,19 @@
+name: file-backup
+kind: plugin
+title: File Backup
+summary: Automatically backup files before editing. Creates timestamped backups in a .backups
+  directory when files are modified.
+category: dev-tools
+tags:
+  - hook
+  - development-tools
+  - pretooluse
+source: ./plugins/file-backup
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/development-tools/file-backup.json
+rank: 802
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

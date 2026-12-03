@@ -1,0 +1,17 @@
+name: 3d-artist
+kind: plugin
+title: 3d Artist
+summary: 3D art and asset creation specialist for game development.
+category: games
+tags:
+  - agent
+  - game-development
+source: ./plugins/3d-artist
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/game-development/3d-artist.md
+rank: 285
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

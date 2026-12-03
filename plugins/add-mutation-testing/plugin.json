@@ -1,0 +1,5 @@
+{
+  "name": "add-mutation-testing",
+  "version": "1.0.0",
+  "description": "Setup comprehensive mutation testing with framework selection and CI integration"
+}

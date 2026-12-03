@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "firefly": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@fireflyai/firefly-mcp@1.1.8"
+      ],
+      "env": {
+        "FIREFLY_ACCESS_KEY": "${FIREFLY_ACCESS_KEY}",
+        "FIREFLY_SECRET_KEY": "${FIREFLY_SECRET_KEY}"
+      }
+    }
+  }
+}

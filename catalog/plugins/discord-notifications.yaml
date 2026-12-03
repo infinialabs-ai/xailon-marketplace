@@ -1,0 +1,19 @@
+name: discord-notifications
+kind: plugin
+title: Discord Notifications
+summary: Send Discord notifications when Claude Code finishes working.
+category: operations
+tags:
+  - hook
+  - automation
+  - stop
+  - subagentstop
+source: ./plugins/discord-notifications
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/automation/discord-notifications.json
+rank: 786
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

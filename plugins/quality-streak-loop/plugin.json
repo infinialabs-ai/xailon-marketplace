@@ -1,0 +1,5 @@
+{
+  "name": "quality-streak-loop",
+  "version": "1.0.0",
+  "description": "Runs realistic scenarios and fixes failures until the suite passes N times in a row with no regressions"
+}

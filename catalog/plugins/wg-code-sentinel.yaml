@@ -1,0 +1,17 @@
+name: wg-code-sentinel
+kind: plugin
+title: Wg Code Sentinel
+summary: Ask WG Code Sentinel to review your code for security issues.
+category: security
+tags:
+  - agent
+  - security
+source: ./plugins/wg-code-sentinel
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/security/wg-code-sentinel.md
+rank: 409
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

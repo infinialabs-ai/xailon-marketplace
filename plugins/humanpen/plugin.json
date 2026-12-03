@@ -1,0 +1,5 @@
+{
+  "name": "humanpen",
+  "version": "1.0.0",
+  "description": "Document-level AI humanizer — rewrite a whole .docx/.pptx, selected passages, or Turnitin/iThenticate-flagged text in place, keeping formatting, tables"
+}

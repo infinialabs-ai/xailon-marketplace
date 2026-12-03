@@ -1,0 +1,17 @@
+name: screenshot-analyzer
+kind: plugin
+title: /screenshot-analyzer
+summary: Analyze product screenshots to extract features and generate development task lists.
+category: dev-tools
+tags:
+  - command
+  - utilities
+source: ./plugins/screenshot-analyzer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/utilities/screenshot-analyzer.md
+rank: 777
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

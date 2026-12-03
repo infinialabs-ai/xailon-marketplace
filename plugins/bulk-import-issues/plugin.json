@@ -1,0 +1,5 @@
+{
+  "name": "bulk-import-issues",
+  "version": "1.0.0",
+  "description": "Bulk import GitHub issues to Linear with comprehensive progress tracking and error handling"
+}

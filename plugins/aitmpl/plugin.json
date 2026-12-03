@@ -1,0 +1,5 @@
+{
+  "name": "aitmpl",
+  "version": "1.0.0",
+  "description": "Official MCP server of the aitmpl.com catalog: lets Claude search Claude Code components (agents, commands, skills, hooks, MCP servers, settings, loops"
+}

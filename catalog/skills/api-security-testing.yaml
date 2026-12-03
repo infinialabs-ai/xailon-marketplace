@@ -1,0 +1,21 @@
+name: api-security-testing
+kind: skill
+title: API Security Testing
+summary: API security testing workflow for REST and GraphQL APIs covering authentication,
+  authorization, rate limiting, input validation, and security best practices.
+category: security
+tags:
+  - security
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/security/api-security-testing
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/security/api-security-testing
+rank: 812
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

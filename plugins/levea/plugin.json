@@ -1,0 +1,5 @@
+{
+  "name": "levea",
+  "version": "1.0.0",
+  "description": "Levea remote MCP server (Streamable HTTP, OAuth 2.1 sign-in or Bearer API key at livecore.ai; free tier and paid plans)"
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "bytebase": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@bytebase/bytebase-mcp@0.1.0"
+      ],
+      "env": {
+        "BYTEBASE_URL": "${BYTEBASE_URL}"
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+name: telegram-bot-builder
+kind: skill
+title: Telegram Bot Builder
+summary: This skill should be used when the user asks to "create a Telegram bot", "build a Telegram
+  chatbot", "set up a Telegram webhook", "add inline keyboards to a…
+category: dev-tools
+tags:
+  - development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/telegram-bot-builder
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/telegram-bot-builder
+rank: 507
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,17 @@
+name: setup-visual-testing
+kind: plugin
+title: /setup-visual-testing
+summary: Setup comprehensive visual regression testing with cross-browser and responsive testing
+category: testing
+tags:
+  - command
+  - testing
+source: ./plugins/setup-visual-testing
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/testing/setup-visual-testing.md
+rank: 750
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

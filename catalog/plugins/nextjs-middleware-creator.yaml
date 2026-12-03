@@ -1,0 +1,17 @@
+name: nextjs-middleware-creator
+kind: plugin
+title: /nextjs-middleware-creator
+summary: Create optimized Next.js middleware with authentication, rate limiting, and routing logic
+category: web
+tags:
+  - command
+  - nextjs-vercel
+source: ./plugins/nextjs-middleware-creator
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/nextjs-vercel/nextjs-middleware-creator.md
+rank: 614
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

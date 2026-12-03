@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "dataxapi": {
+      "type": "http",
+      "url": "https://api.dataxapi.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DATAXAPI_API_KEY}"
+      }
+    }
+  }
+}

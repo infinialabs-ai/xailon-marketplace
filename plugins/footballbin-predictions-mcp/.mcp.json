@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "footballbin-predictions": {
+      "type": "http",
+      "url": "https://ru7m5svay1.execute-api.eu-central-1.amazonaws.com/prod/mcp"
+    }
+  }
+}

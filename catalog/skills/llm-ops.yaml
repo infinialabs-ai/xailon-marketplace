@@ -1,0 +1,21 @@
+name: llm-ops
+kind: skill
+title: LLM Ops
+summary: LLM Operations -- RAG, embeddings, vector databases, fine-tuning, prompt engineering
+  avancado, custos de LLM, evals de qualidade e arquiteturas de IA para…
+category: ai
+tags:
+  - ai-research
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/llm-ops
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/llm-ops
+rank: 98
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

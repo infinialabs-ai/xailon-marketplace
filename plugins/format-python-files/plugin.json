@@ -1,0 +1,5 @@
+{
+  "name": "format-python-files",
+  "version": "1.0.0",
+  "description": "Automatically format Python files after any Edit operation using black formatter"
+}

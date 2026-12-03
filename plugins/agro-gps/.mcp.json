@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "agro-gps": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "agro-gps-mcp@0.2.0"
+      ]
+    }
+  }
+}

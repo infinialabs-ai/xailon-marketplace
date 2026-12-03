@@ -1,0 +1,5 @@
+{
+  "name": "vercel-environment-sync",
+  "version": "1.0.0",
+  "description": "Synchronize environment variables between local development and Vercel deployments, ensuring consistency across all environments"
+}

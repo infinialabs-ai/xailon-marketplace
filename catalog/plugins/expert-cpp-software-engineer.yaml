@@ -1,0 +1,17 @@
+name: expert-cpp-software-engineer
+kind: plugin
+title: Expert Cpp Software Engineer
+summary: Provide expert C++ software engineering guidance using modern C++ and industry best practices.
+category: dev-tools
+tags:
+  - agent
+  - programming-languages
+source: ./plugins/expert-cpp-software-engineer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/programming-languages/expert-cpp-software-engineer.md
+rank: 348
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

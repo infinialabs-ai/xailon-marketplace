@@ -1,0 +1,21 @@
+name: transformers
+kind: skill
+title: Transformers
+summary: This skill should be used when working with pre-trained transformer models for natural
+  language processing, computer vision, audio, or multimodal tasks.
+category: research
+tags:
+  - scientific
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/scientific/transformers
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/transformers
+rank: 800
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

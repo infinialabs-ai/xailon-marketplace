@@ -1,0 +1,25 @@
+name: fine-tuning-axolotl
+kind: skill
+title: Fine Tuning Axolotl
+summary: Expert guidance for fine-tuning LLMs with Axolotl - YAML configs, 100+ models, LoRA/QLoRA,
+  DPO/KTO/ORPO/GRPO, multimodal support
+category: ai
+tags:
+  - fine-tuning
+  - axolotl
+  - llm
+  - lora
+  - qlora
+  - dpo
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/fine-tuning-axolotl
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/fine-tuning-axolotl
+rank: 79
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

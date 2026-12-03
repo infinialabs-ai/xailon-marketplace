@@ -1,0 +1,5 @@
+{
+  "name": "completion-contract-loop",
+  "version": "1.0.0",
+  "description": "Writes a contract of what \"done\" means and what evidence proves each requirement before any work starts, then refuses to claim success without that evidence"
+}

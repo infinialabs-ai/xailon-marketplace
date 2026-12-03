@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "deepgraph-typescript-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-code-graph@1.1.2",
+        "microsoft/TypeScript"
+      ]
+    }
+  }
+}

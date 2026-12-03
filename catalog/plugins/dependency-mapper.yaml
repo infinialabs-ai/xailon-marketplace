@@ -1,0 +1,17 @@
+name: dependency-mapper
+kind: plugin
+title: /dependency-mapper
+summary: Map project and task dependencies with critical path analysis and circular dependency detection
+category: team
+tags:
+  - command
+  - team
+source: ./plugins/dependency-mapper
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/team/dependency-mapper.md
+rank: 729
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

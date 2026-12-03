@@ -1,0 +1,17 @@
+name: svelte-storybook-mock
+kind: plugin
+title: /svelte-storybook-mock
+summary: Mock SvelteKit modules and functionality in Storybook stories for isolated component development.
+category: web
+tags:
+  - command
+  - svelte
+source: ./plugins/svelte-storybook-mock
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/svelte/svelte-storybook-mock.md
+rank: 704
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

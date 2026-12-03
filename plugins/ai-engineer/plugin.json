@@ -1,0 +1,5 @@
+{
+  "name": "ai-engineer",
+  "version": "1.0.0",
+  "description": "Use this agent as the generalist entry point for end-to-end AI systems spanning both classical ML (model selection, training pipelines, production serving)"
+}

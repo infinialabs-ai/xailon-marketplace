@@ -1,0 +1,20 @@
+name: livetennisapi
+kind: mcp
+title: Livetennisapi
+summary: Real-time and historical tennis data for LLM agents — live scores, match state (server,
+  break point, retirement/walkover), players, rankings, fixtures…
+category: operations
+tags:
+  - mcp
+  - integration
+source: ./plugins/livetennisapi
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/integration/livetennisapi.json
+rank: 134
+featured: false
+env:
+  LIVETENNISAPI_KEY: Livetennisapi Key for livetennisapi.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

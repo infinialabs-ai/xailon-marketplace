@@ -1,0 +1,5 @@
+{
+  "name": "performance-monitor-hook",
+  "version": "1.0.0",
+  "description": "Monitor system performance during Claude Code operations. Tracks CPU, memory usage, and execution time for performance optimization"
+}

@@ -1,0 +1,17 @@
+name: load-llms-txt
+kind: plugin
+title: /load-llms-txt
+summary: Load and process external documentation context from llms.txt files or custom sources
+category: docs
+tags:
+  - command
+  - documentation
+source: ./plugins/load-llms-txt
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/documentation/load-llms-txt.md
+rank: 466
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

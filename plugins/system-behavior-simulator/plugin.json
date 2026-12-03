@@ -1,0 +1,5 @@
+{
+  "name": "system-behavior-simulator",
+  "version": "1.0.0",
+  "description": "Simulate system performance under various loads with capacity planning, bottleneck identification, and optimization strategies"
+}

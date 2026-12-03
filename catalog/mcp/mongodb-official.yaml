@@ -1,0 +1,20 @@
+name: mongodb-official
+kind: mcp
+title: Mongodb Official
+summary: Official MongoDB MCP Server by MongoDB. Connect to MongoDB databases and Atlas clusters for
+  querying, aggregation, and collection management.
+category: data
+tags:
+  - mcp
+  - database
+source: ./plugins/mongodb-official
+license: Apache-2.0
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/database/mongodb-official.json
+rank: 66
+featured: false
+env:
+  MDB_MCP_CONNECTION_STRING: Mdb MCP Connection String for mongodb-official.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

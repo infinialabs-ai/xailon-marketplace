@@ -1,0 +1,21 @@
+name: ai-product
+kind: skill
+title: AI Product
+summary: Every product will be AI-powered. The question is whether you'll build it right or ship a
+  demo that falls apart in production.
+category: marketing
+tags:
+  - business-marketing
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/business-marketing/ai-product
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/business-marketing/ai-product
+rank: 172
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

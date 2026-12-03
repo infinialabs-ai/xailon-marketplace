@@ -1,0 +1,5 @@
+{
+  "name": "doordash-spend-guard-hook",
+  "version": "1.0.0",
+  "description": "Enforce the dd-guard spending gate for DoorDash CLI (dd-cli)"
+}

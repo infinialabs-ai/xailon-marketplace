@@ -1,0 +1,20 @@
+name: microsoft-clarity
+kind: mcp
+title: Microsoft Clarity
+summary: Microsoft Clarity MCP server.
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/microsoft-clarity
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/microsoft-clarity.json
+rank: 106
+featured: false
+env:
+  MICROSOFT_CLARITY_MCP_SERVER_CLARITY_API_TOKEN: "Value passed as --clarity_api_token to
+    microsoft-clarity-mcp-server (upstream example: your-api-token-here)."
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

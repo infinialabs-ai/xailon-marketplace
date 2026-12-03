@@ -1,0 +1,17 @@
+name: csharp-mcp-expert
+kind: plugin
+title: Csharp MCP Expert
+summary: Expert assistant for developing Model Context Protocol (MCP) servers in C#
+category: dev-tools
+tags:
+  - agent
+  - programming-languages
+source: ./plugins/csharp-mcp-expert
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/programming-languages/csharp-mcp-expert.md
+rank: 340
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

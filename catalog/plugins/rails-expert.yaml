@@ -1,0 +1,18 @@
+name: rails-expert
+kind: plugin
+title: Rails Expert
+summary: Use when building or modernizing Rails applications requiring full-stack development,
+  Hotwire reactivity, real-time features, or Rails-idiomatic patterns…
+category: dev-tools
+tags:
+  - agent
+  - programming-languages
+source: ./plugins/rails-expert
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/programming-languages/rails-expert.md
+rank: 367
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

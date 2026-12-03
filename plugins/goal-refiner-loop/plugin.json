@@ -1,0 +1,5 @@
+{
+  "name": "goal-refiner-loop",
+  "version": "1.0.0",
+  "description": "Rewrites a vague request into a precise goal — exact end state, how to verify it, what not to touch, and the stop condition — then executes against it"
+}

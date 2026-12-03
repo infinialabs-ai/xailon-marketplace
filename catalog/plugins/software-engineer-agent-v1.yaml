@@ -1,0 +1,17 @@
+name: software-engineer-agent-v1
+kind: plugin
+title: Software Engineer Agent V1
+summary: Expert-level software engineering agent. Deliver production-ready, maintainable code.
+category: ai
+tags:
+  - agent
+  - data-ai
+source: ./plugins/software-engineer-agent-v1
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/data-ai/software-engineer-agent-v1.md
+rank: 84
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

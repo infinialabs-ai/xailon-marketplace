@@ -1,0 +1,19 @@
+name: mongodb
+kind: mcp
+title: Mongodb
+summary: A Model Context Protocol server to connect to MongoDB databases and MongoDB Atlas Clusters.
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/mongodb
+license: Apache-2.0
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/mongodb.json
+rank: 109
+featured: false
+env:
+  MDB_MCP_CONNECTION_STRING: "Mdb MCP Connection String for mongodb. Upstream example: mongodb://localhost:27017/myDatabase."
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

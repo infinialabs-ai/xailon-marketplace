@@ -1,0 +1,5 @@
+{
+  "name": "pageree",
+  "version": "1.0.0",
+  "description": "Hosted MCP server that lets Claude build, preview and publish landing pages with working lead forms, connect a custom domain, and read section-by-section"
+}

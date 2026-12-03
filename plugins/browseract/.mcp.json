@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "browseract": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "browseract-mcp@0.0.1"
+      ],
+      "env": {
+        "BROWSERACT_API_KEY": "${BROWSERACT_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "szamlazz",
+  "version": "1.0.0",
+  "description": "Issue, cancel, and fetch Hungarian invoices via the szamlazz.hu Agent API — with NAV taxpayer lookup and automatic partner cache"
+}

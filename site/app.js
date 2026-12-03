@@ -2,7 +2,7 @@ const KIND_LABELS = { mcp: "MCP server", skill: "Skill", recipe: "Recipe", mod: 
 const KIND_TABS = { mcp: "MCP", skill: "Skills", recipe: "Recipes", mod: "Mods", plugin: "Plugins" };
 const KIND_ORDER = Object.keys(KIND_LABELS);
 
-const state = { items: [], marketplace: {}, systems: [], kind: "all", segment: "all", query: "", noCode: false };
+const state = { items: [], marketplace: {}, systems: [], kind: "all", segment: "all", query: "", noCode: false, scannedClear: false };
 
 const SEGMENT_LABELS = { erp: "ERP", accounting: "Accounting", hr: "HR & payroll", commerce: "Commerce" };
 const STATUS_LABELS = {
@@ -46,6 +46,153 @@ function runsStamp(item) {
     : `<span class="stamp stamp--safe" title="Installs without a prompt">No code</span>`;
 }
 
+
+// SkillSpector rule families, by rule-ID prefix, in plain language: what the pattern lets
+// the item do, and what could go wrong if that is abused or mistaken.
+const RISK_FAMILIES = [
+  ["AST", "Dangerous code", "Runs code dynamically (eval, exec, subprocess, dynamic imports).", "Code it builds or downloads at run time can do anything your user account can."],
+  ["SSRF", "Internal network access", "Reaches cloud metadata or internal network addresses.", "Could read cloud credentials or services that are only meant to be reachable from inside your network."],
+  ["PE", "Privilege escalation", "Uses sudo or root, reads credential files, or asks for broad permissions.", "A mistake or a malicious instruction runs with more access than the task needs, including your keys and tokens."],
+  ["SC", "Supply chain", "Pulls or runs packages, images or scripts from outside sources.", "What runs can change after this review, or come from an unpinned, typo-squatted or vulnerable dependency."],
+  ["EA", "Excessive agency", "Lets the agent act autonomously or with broad tool access.", "The agent may take actions you did not explicitly ask for, such as deploying, deleting or sending."],
+  ["OH", "Output handling", "Passes model output into other tools, files or contexts without checks.", "Text the model produces could be executed or trusted somewhere it should not be."],
+  ["MP", "Memory poisoning", "Writes into persistent context or memory, or floods the context window.", "Instructions can outlive the task and steer later sessions."],
+  ["TM", "Tool misuse", "Uses tools with risky parameters, unsafe defaults or long chains.", "A tool call can have a wider effect than it appears to, such as privileged workloads or recursive operations."],
+  ["RA", "Rogue agent", "Modifies itself or sets up persistence across sessions.", "Changes can survive after you stop using it and are harder to notice."],
+  ["AR", "Safety bypass", "Tells the agent to skip refusals, disclaimers or safety policies.", "The agent may carry out requests it would normally question."],
+  ["TR", "Trigger abuse", "Uses very broad or baiting trigger words, or shadows other commands.", "It may load when you did not intend it to, and take over unrelated requests."],
+  ["TT", "Data flow to a sink", "Data flows from a source (credentials, files, input) to execution or the network.", "Secrets or files could be sent out, or outside input could reach a shell."],
+  ["YR", "Malware or hack-tool signature", "Matches a known signature for malware, webshells, miners or offensive tools.", "Offensive tooling can damage systems; use only where you are authorized and isolated."],
+  ["LP", "Permission declarations", "Declares capabilities that do not match what its tools do.", "You may grant more, or different, access than you think you are granting."],
+  ["TP", "Tool poisoning", "MCP tool descriptions contain hidden or steering instructions.", "A tool's description can redirect the agent without you seeing it."],
+  ["AS", "Agent configuration access", "Reads or writes agent or MCP configuration directories.", "Could change which servers, hooks or credentials your agent uses."],
+  ["E", "Data exfiltration", "Sends data, environment variables or conversation content outside the machine.", "Code, secrets or conversation text could leave your machine."],
+  ["P", "Prompt injection", "Contains instructions that override, hide or steer the agent's behaviour.", "The agent could follow instructions from the item instead of yours."],
+];
+
+function riskFamily(id, category) {
+  const found = RISK_FAMILIES.find(([prefix]) => new RegExp(`^${prefix}\\d`).test(id ?? ""));
+  if (found) return { name: found[1], does: found[2], risk: found[3] };
+  return { name: category || "Other finding", does: "", risk: "" };
+}
+
+function riskLevel(item) {
+  const scan = item.scan;
+  if (scan?.status !== "flagged") return null;
+  return scan.recommendation === "DO_NOT_INSTALL" ? "high" : "review";
+}
+
+function riskRowStamp(item) {
+  const level = riskLevel(item);
+  if (level === "high") return `<span class="stamp stamp--danger" title="NVIDIA SkillSpector: DO NOT INSTALL without review">⚠ High risk</span>`;
+  if (level === "review") return `<span class="stamp stamp--flag" title="NVIDIA SkillSpector: CAUTION">Review first</span>`;
+  return "";
+}
+
+function intentText(item) {
+  const what = {
+    skill: "instructions the agent loads when a task matches",
+    plugin: "a plugin",
+    mcp: "an MCP server the agent can call",
+    recipe: "a multi-agent recipe",
+    mod: "a mod that hooks into sessions",
+  }[item.kind];
+  const parts = [];
+  const { hooks = [], mcpServers = [], executables = [], agents = [], commands = [] } = item.contents ?? {};
+  if (hooks.length) parts.push(`${hooks.length} hook${hooks.length > 1 ? "s" : ""} that run on session events`);
+  if (mcpServers.length) parts.push(`${mcpServers.length} MCP server${mcpServers.length > 1 ? "s" : ""}`);
+  if (executables.length) parts.push(`${executables.length} executable file${executables.length > 1 ? "s" : ""}`);
+  if (agents.length) parts.push("an agent definition");
+  if (commands.length) parts.push("a slash command");
+  return `${what}${parts.length ? `, with ${parts.join(", ")}` : ""}`;
+}
+
+function riskNotice(item) {
+  const level = riskLevel(item);
+  if (!level) return "";
+  const scan = item.scan;
+  const groups = new Map();
+  for (const finding of scan.findings ?? []) {
+    const family = riskFamily(finding.id, finding.category);
+    if (!groups.has(family.name)) groups.set(family.name, { family, findings: [] });
+    groups.get(family.name).findings.push(finding);
+  }
+  if (!groups.size) {
+    for (const id of scan.rules ?? []) {
+      const family = riskFamily(id, "");
+      if (!groups.has(family.name)) groups.set(family.name, { family, findings: [] });
+    }
+  }
+  const fileLink = (finding) => {
+    if (!finding.file) return "";
+    const where = `${finding.file}${finding.line ? `:${finding.line}` : ""}`;
+    const base = item.upstream && /\/tree\//.test(item.upstream) ? `${item.upstream}/${finding.file}`.replace("/tree/", "/blob/") : null;
+    const href = base ? `${base}${finding.line ? `#L${finding.line}` : ""}` : null;
+    return href ? ` · <a href="${escapeHtml(href)}" rel="noopener"><code>${escapeHtml(where)}</code></a>` : ` · <code>${escapeHtml(where)}</code>`;
+  };
+  const families = [...groups.values()]
+    .map(
+      ({ family, findings }) => `
+      <li>
+        <strong>${escapeHtml(family.name)}</strong>${family.does ? ` — ${escapeHtml(family.does)}` : ""}
+        ${family.risk ? `<p class="risk__risk"><span>Possible risk:</span> ${escapeHtml(family.risk)}</p>` : ""}
+        ${findings.length ? `<ul class="risk__findings">${findings
+          .map((f) => `<li><span class="sev sev--${escapeHtml(String(f.severity ?? "").toLowerCase())}">${escapeHtml(f.severity ?? "")}</span> <code>${escapeHtml(f.id)}</code> ${escapeHtml(f.explanation || f.pattern || f.category)}${fileLink(f)}</li>`)
+          .join("")}</ul>` : ""}
+      </li>`,
+    )
+    .join("");
+  const high = level === "high";
+  return `
+    <section class="block risk risk--${level}" role="note" aria-labelledby="risk-title">
+      <h3 id="risk-title">${high ? "⚠ High risk: read this before installing" : "Review before installing"}</h3>
+      <p class="risk__lead">${
+        high
+          ? `NVIDIA SkillSpector recommends <strong>not installing</strong> this item without a review (risk score ${escapeHtml(String(scan.score ?? "?"))}/100). It is still listed so you can judge it yourself.`
+          : `NVIDIA SkillSpector found patterns worth checking (risk score ${escapeHtml(String(scan.score ?? "?"))}/100, ${escapeHtml(String(scan.issues ?? 0))} finding${scan.issues === 1 ? "" : "s"}).`
+      }</p>
+      <dl class="risk__intent">
+        <dt>Stated intent</dt><dd>${escapeHtml(item.summary)}</dd>
+        <dt>What installs</dt><dd>${escapeHtml(intentText(item))}.</dd>
+      </dl>
+      <h4>What the scan found</h4>
+      <ul class="risk__families">${families}</ul>
+      <h4>Intent check</h4>
+      <p>The scan reports what these files <em>can</em> make the agent do, not why. Some patterns are expected for the stated intent: a security-testing skill names attack tools, a deploy command calls cloud APIs, a database tool reads connection strings. Install it only if each capability above is needed for that purpose${high ? ", and treat anything outside it as a reason not to install" : ""}.</p>
+      <h4>Before you install</h4>
+      <ul class="risk__checklist">
+        <li>Read the flagged files above.</li>
+        <li>Use it in a test project or a sandboxed session (<code>workspace-write</code> or <code>read-only</code>), not on production systems.</li>
+        <li>Give it only the credentials the task needs; never production or admin keys.</li>
+        ${high ? "<li>Run offensive or system-level techniques only on systems you are authorized to test.</li>" : ""}
+        <li>Xailon shows every hook, MCP server and executable for approval at install. Decline anything you did not expect.</li>
+      </ul>
+      <label class="risk__ack"><input type="checkbox" data-ack> I have read this notice and understand the possible risks.</label>
+    </section>`;
+}
+
+// "Scanned and clear by NVIDIA SkillSpector": its SAFE verdict on exactly the files that install.
+function scanStamp(item) {
+  const scan = item.scan;
+  if (!scan) return "";
+  const when = `SkillSpector ${scan.version ?? ""} static scan on ${scan.at ?? "?"}`;
+  if (scan.status === "clear")
+    return `<span class="stamp stamp--scan" title="${escapeHtml(`${when}: SAFE, risk score ${scan.score ?? 0}/100`)}">✓ Scanned &amp; clear · NVIDIA SkillSpector</span>`;
+  if (scan.status === "flagged")
+    return `<span class="stamp ${scan.recommendation === "DO_NOT_INSTALL" ? "stamp--danger" : "stamp--flag"}" title="${escapeHtml(`${when}: ${scan.recommendation}, ${scan.issues} finding(s): ${(scan.rules ?? []).join(", ")}`)}">SkillSpector: ${escapeHtml(String(scan.recommendation).replace(/_/g, " ").toLowerCase())}</span>`;
+  return "";
+}
+
+function scanFact(item) {
+  const scan = item.scan;
+  if (!scan) return `<dt>Security scan</dt><dd>Not scanned with NVIDIA SkillSpector yet</dd>`;
+  if (scan.status === "stale") return `<dt>Security scan</dt><dd>Contents changed since the SkillSpector scan of ${escapeHtml(scan.at)}; awaiting a rescan</dd>`;
+  if (scan.status === "error") return `<dt>Security scan</dt><dd>SkillSpector could not complete a scan</dd>`;
+  const verdict = scan.status === "clear" ? "Scanned and clear (SAFE)" : `${escapeHtml(String(scan.recommendation).replace(/_/g, " "))}`;
+  const rules = scan.rules?.length ? `; rules ${scan.rules.map(escapeHtml).join(", ")}` : "";
+  return `<dt>Security scan</dt><dd>${verdict} by <a href="https://github.com/NVIDIA/SkillSpector" rel="noopener">NVIDIA SkillSpector</a> ${escapeHtml(scan.version ?? "")} (${escapeHtml(scan.mode ?? "static")}) on ${escapeHtml(scan.at)} · risk ${escapeHtml(String(scan.score ?? 0))}/100, ${escapeHtml(String(scan.issues ?? 0))} finding(s)${rules}</dd>`;
+}
+
 function sourceInfo(item) {
   const repoUrl = state.marketplace.repoUrl;
   if (typeof item.source === "string") {
@@ -77,6 +224,7 @@ function visibleItems() {
     (item) =>
       (state.kind === "all" || item.kind === state.kind) &&
       (!state.noCode || !item.runsCode) &&
+      (!state.scannedClear || item.scan?.status === "clear") &&
       words.every((word) => searchText(item).includes(word)),
   );
 }
@@ -102,6 +250,7 @@ function renderMasthead() {
     ["Recipes", count("recipe")],
     ["Mods & plugins", count("mod") + count("plugin")],
     ["No-code installs", items.filter((item) => !item.runsCode).length],
+    ["Scanned & clear", items.filter((item) => item.scan?.status === "clear").length],
   ];
   $("#tally").innerHTML = tally
     .map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`)
@@ -169,7 +318,7 @@ function renderRows() {
           <span class="row__summary">${escapeHtml(item.summary)}</span>
           <span class="row__tags">${[...new Set([item.category, ...(item.tags ?? [])])].map(escapeHtml).join(" · ")}</span>
         </span>
-        <span class="row__kind"><span class="stamp stamp--plain">${escapeHtml(KIND_TABS[item.kind])}</span></span>
+        <span class="row__kind"><span class="stamp stamp--plain">${escapeHtml(KIND_TABS[item.kind])}</span>${item.scan?.status === "clear" ? `<span class="stamp stamp--scan" title="Scanned and clear by NVIDIA SkillSpector">✓ SkillSpector</span>` : riskRowStamp(item)}</span>
         <span class="row__runs">${runsStamp(item)}</span>
         <span class="row__pin">${escapeHtml(source.short)}<small>${escapeHtml(source.detail)}</small></span>
       </button>`;
@@ -494,12 +643,15 @@ function openItem(name) {
     <div class="drawer__stamps">
       ${item.official ? `<span class="stamp stamp--safe">Official</span>` : ""}
       ${runsStamp(item)}
+      ${scanStamp(item)}
       <span class="stamp stamp--plain">${escapeHtml(item.license === "Hosted" ? "Hosted service" : item.license)}</span>
       <span class="stamp stamp--plain">${escapeHtml(item.category)}</span>
     </div>
 
-    <section class="block">
+    ${riskNotice(item)}
+    <section class="block${riskLevel(item) ? " install--gated" : ""}" data-install>
       <h3>Install</h3>
+      ${riskLevel(item) ? `<p class="install__gate">Confirm the notice above to show the install commands.</p>` : ""}
       <ol class="steps">
         <li><div><span class="label">Once per machine, add the marketplace</span>${commandBox(addCommand())}</div></li>
         <li><div><span class="label">Install, pinned to one commit</span>${commandBox(installCommand(item))}</div></li>
@@ -522,10 +674,16 @@ function openItem(name) {
         ${item.upstream ? `<dt>Upstream</dt><dd><a href="${escapeHtml(item.upstream)}" rel="noopener">${escapeHtml(item.upstream.replace(/^https:\/\//, ""))}</a></dd>` : ""}
         <dt>Reviewed</dt><dd>${escapeHtml(item.reviewed.by)} on ${escapeHtml(item.reviewed.at)}</dd>
         <dt>Licence</dt><dd>${item.license === "Hosted" ? "Hosted by the vendor; the service's own terms apply" : escapeHtml(item.license)}</dd>
+        ${scanFact(item)}
         ${item.notes ? `<dt>Notes</dt><dd>${escapeHtml(item.notes)}</dd>` : ""}
         ${contentsFacts(item)}
       </dl>
     </section>`;
+  const ack = $("#drawer-body [data-ack]");
+  if (ack)
+    ack.addEventListener("change", () => {
+      $("#drawer-body [data-install]").classList.toggle("install--gated", !ack.checked);
+    });
   const workflowBlock = $("#drawer-body [data-workflow]");
   if (workflowBlock) renderWorkflow(workflowBlock);
   if (!drawer.open) drawer.showModal();
@@ -594,6 +752,10 @@ function bindEvents() {
 
   $("#search").addEventListener("input", (event) => {
     state.query = event.target.value;
+    renderRows();
+  });
+  $("#scanned-clear").addEventListener("change", (event) => {
+    state.scannedClear = event.target.checked;
     renderRows();
   });
   $("#no-code").addEventListener("change", (event) => {

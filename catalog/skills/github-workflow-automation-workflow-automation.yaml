@@ -1,0 +1,20 @@
+name: github-workflow-automation-workflow-automation
+kind: skill
+title: Github Workflow Automation
+summary: Automate GitHub workflows with AI assistance.
+category: operations
+tags:
+  - workflow-automation
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/workflow-automation/github-workflow-automation
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/workflow-automation/github-workflow-automation
+rank: 919
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,5 @@
+{
+  "name": "mintlify-admin",
+  "version": "1.0.0",
+  "description": "Official Mintlify admin MCP server (mcp.mintlify.com): edit pages, restructure navigation, update docs.json, open pull requests, publish, manage automations"
+}

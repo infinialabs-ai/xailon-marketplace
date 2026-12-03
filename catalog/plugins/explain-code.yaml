@@ -1,0 +1,17 @@
+name: explain-code
+kind: plugin
+title: /explain-code
+summary: Analyze and explain code functionality
+category: dev-tools
+tags:
+  - command
+  - utilities
+source: ./plugins/explain-code
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/utilities/explain-code.md
+rank: 770
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

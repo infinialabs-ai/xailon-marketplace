@@ -1,0 +1,21 @@
+name: google-cloud-onboarding
+kind: skill
+title: Google Cloud Onboarding
+summary: Guides developers through their first steps on Google Cloud, covering account creation,
+  billing setup, project management, CLI installation, and deploying a…
+category: dev-tools
+tags:
+  - development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/google-cloud-onboarding
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/google-cloud-onboarding
+rank: 397
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

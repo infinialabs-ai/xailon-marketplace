@@ -1,0 +1,5 @@
+{
+  "name": "postgresql-integration",
+  "version": "1.0.0",
+  "description": "Read-only SQL queries and table schemas for a PostgreSQL database"
+}

@@ -1,0 +1,20 @@
+name: cover-letter-generator
+kind: skill
+title: Cover Letter Generator
+summary: Create personalized, compelling cover letters from a resume and job description.
+category: personal
+tags:
+  - career
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/career/cover-letter-generator
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/career/cover-letter-generator
+rank: 220
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

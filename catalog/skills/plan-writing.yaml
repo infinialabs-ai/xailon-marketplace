@@ -1,0 +1,21 @@
+name: plan-writing
+kind: skill
+title: Plan Writing
+summary: Structured task planning with clear breakdowns, dependencies, and verification criteria.
+  Use when implementing features, refactoring, or any multi-step work.
+category: productivity
+tags:
+  - productivity
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/productivity/plan-writing
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/productivity/plan-writing
+rank: 639
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,5 @@
+{
+  "name": "supply-chain-audit",
+  "version": "1.0.0",
+  "description": "Audit a project for software supply chain risk, including dependency vulnerabilities, lockfile issues, malicious package indicators, SBOM coverage, and"
+}

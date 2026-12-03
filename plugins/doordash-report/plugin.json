@@ -1,0 +1,5 @@
+{
+  "name": "doordash-report",
+  "version": "1.0.0",
+  "description": "Spend and activity report for agent-driven DoorDash ordering - reconciles the audit log against real order history and renders totals, per-restaurant"
+}

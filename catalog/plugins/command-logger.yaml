@@ -1,0 +1,19 @@
+name: command-logger
+kind: plugin
+title: Command Logger
+summary: Log all Claude Code commands to a file for audit and debugging purposes. Simple logging
+  that records tool usage with timestamps.
+category: dev-tools
+tags:
+  - hook
+  - development-tools
+  - pretooluse
+source: ./plugins/command-logger
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/development-tools/command-logger.json
+rank: 799
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

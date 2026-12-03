@@ -1,0 +1,5 @@
+{
+  "name": "anti-spin-build-loop",
+  "version": "1.0.0",
+  "description": "Builds toward a machine-checkable contract with explicit anti-spin guardrails — stops on no progress, repeated approaches, flip-flopping, or a spend budget"
+}

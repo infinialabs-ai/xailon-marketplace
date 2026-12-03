@@ -1,0 +1,21 @@
+name: marketing-psychology
+kind: skill
+title: Marketing Psychology
+summary: When the user wants to apply psychological principles, mental models, or behavioral science
+  to marketing.
+category: marketing
+tags:
+  - business-marketing
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/business-marketing/marketing-psychology
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/business-marketing/marketing-psychology
+rank: 195
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

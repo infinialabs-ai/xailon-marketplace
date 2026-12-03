@@ -1,0 +1,5 @@
+{
+  "name": "jfrog-sec",
+  "version": "1.0.0",
+  "description": "The dedicated Application Security agent for automated security remediation"
+}

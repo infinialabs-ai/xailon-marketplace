@@ -1,0 +1,5 @@
+{
+  "name": "payment-gateway-integrator",
+  "version": "1.0.0",
+  "description": "Use PROACTIVELY for Stripe, PayPal, and Square integrations: checkout flows, subscription billing, webhook handling, idempotency, PCI scope reduction, and"
+}

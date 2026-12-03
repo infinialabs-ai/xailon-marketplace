@@ -1,0 +1,5 @@
+{
+  "name": "worktree-init",
+  "version": "1.0.0",
+  "description": "Create parallel worktrees for multi-task development with Ghostty panels"
+}

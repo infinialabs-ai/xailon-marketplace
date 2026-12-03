@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "datalikers": {
+      "type": "http",
+      "url": "https://mcp.datalikers.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${DATALIKERS_API_KEY}"
+      }
+    }
+  }
+}

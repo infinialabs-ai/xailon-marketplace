@@ -1,0 +1,5 @@
+{
+  "name": "jfrog",
+  "version": "1.0.0",
+  "description": "JFrog MCP Server: providing your agents with direct access to JFrog Platform services"
+}

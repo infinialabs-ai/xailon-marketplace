@@ -1,0 +1,21 @@
+name: privilege-escalation-methods
+kind: skill
+title: Privilege Escalation Methods
+summary: This skill should be used when the user asks to "escalate privileges", "get root access",
+  "become administrator", "privesc techniques", "abuse sudo"…
+category: security
+tags:
+  - security
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/security/privilege-escalation-methods
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/security/privilege-escalation-methods
+rank: 829
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,5 @@
+{
+  "name": "publisher-medium",
+  "version": "1.0.0",
+  "description": "Convert blog posts to Medium-ready HTML format with image upload markers"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "recipe-send-personalized-emails",
+  "version": "1.0.0",
+  "description": "Read recipient data from Google Sheets and send personalized Gmail messages to each row"
+}

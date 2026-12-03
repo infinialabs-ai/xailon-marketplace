@@ -1,0 +1,5 @@
+{
+  "name": "smart-formatting",
+  "version": "1.0.0",
+  "description": "Smart code formatting based on file type. Automatically formats code using Prettier, Black, gofmt, rustfmt, and other language-specific formatters"
+}

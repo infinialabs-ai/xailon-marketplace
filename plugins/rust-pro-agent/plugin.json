@@ -1,0 +1,5 @@
+{
+  "name": "rust-pro-agent",
+  "version": "1.0.0",
+  "description": "Write idiomatic Rust with ownership patterns, lifetimes, and trait implementations"
+}

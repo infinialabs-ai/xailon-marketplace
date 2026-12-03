@@ -1,0 +1,5 @@
+{
+  "name": "mongodb-official",
+  "version": "1.0.0",
+  "description": "Official MongoDB MCP Server by MongoDB. Connect to MongoDB databases and Atlas clusters for querying, aggregation, and collection management"
+}

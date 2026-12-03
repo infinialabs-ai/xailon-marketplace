@@ -1,0 +1,5 @@
+{
+  "name": "dangerous-command-blocker",
+  "version": "1.0.0",
+  "description": "Advanced protection against dangerous shell commands with multi-level security"
+}

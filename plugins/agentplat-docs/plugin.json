@@ -1,0 +1,5 @@
+{
+  "name": "agentplat-docs",
+  "version": "1.0.0",
+  "description": "Read-only AgentPlat documentation MCP for Agent Rooms, Agent Mesh, governed multi-agent runtimes, inference control, trust, and evidence boundaries"
+}

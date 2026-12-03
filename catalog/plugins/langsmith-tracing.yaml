@@ -1,0 +1,18 @@
+name: langsmith-tracing
+kind: plugin
+title: Langsmith Tracing
+summary: Automatically send Claude Code conversation traces to LangSmith for monitoring and analysis.
+category: observability
+tags:
+  - hook
+  - monitoring
+  - stop
+source: ./plugins/langsmith-tracing
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/monitoring/langsmith-tracing.json
+rank: 817
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

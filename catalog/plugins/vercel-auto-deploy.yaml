@@ -1,0 +1,19 @@
+name: vercel-auto-deploy
+kind: plugin
+title: Vercel Auto Deploy
+summary: Automatically trigger Vercel deployments when code changes are committed, with
+  environment-specific deployment strategies and rollback on failure.
+category: operations
+tags:
+  - hook
+  - automation
+  - posttooluse
+source: ./plugins/vercel-auto-deploy
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/automation/vercel-auto-deploy.json
+rank: 796
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

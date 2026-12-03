@@ -1,0 +1,19 @@
+name: file-protection
+kind: plugin
+title: File Protection
+summary: Protect critical files from accidental modification. Prevents editing of important system
+  files, configuration files, and production code.
+category: security
+tags:
+  - hook
+  - security
+  - pretooluse
+source: ./plugins/file-protection
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/security/file-protection.json
+rank: 833
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

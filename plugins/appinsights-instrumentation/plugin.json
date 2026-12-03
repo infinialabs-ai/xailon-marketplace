@@ -1,0 +1,5 @@
+{
+  "name": "appinsights-instrumentation",
+  "version": "1.0.0",
+  "description": "Instrument a webapp to send useful telemetry data to Azure App Insights"
+}

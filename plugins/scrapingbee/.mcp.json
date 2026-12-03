@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "scrapingbee": {
+      "type": "http",
+      "url": "https://mcp.scrapingbee.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SCRAPINGBEE_API_KEY}"
+      }
+    }
+  }
+}

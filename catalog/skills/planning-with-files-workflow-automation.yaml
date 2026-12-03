@@ -1,0 +1,21 @@
+name: planning-with-files-workflow-automation
+kind: skill
+title: Planning With Files
+summary: Transforms workflow to use Manus-style persistent markdown files for planning, progress
+  tracking, and knowledge storage.
+category: operations
+tags:
+  - workflow-automation
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/workflow-automation/planning-with-files
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/workflow-automation/planning-with-files
+rank: 932
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

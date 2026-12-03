@@ -1,0 +1,5 @@
+{
+  "name": "deployment-monitoring",
+  "version": "1.0.0",
+  "description": "Comprehensive deployment monitoring with observability, alerting, health checks, and performance tracking"
+}

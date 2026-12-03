@@ -1,0 +1,21 @@
+name: seoagent
+kind: skill
+title: Seoagent
+summary: Persistent SEO workflow for Claude Code — run a technical SEO audit, build a hub-and-spoke
+  keyword strategy, write page-type-aware content briefs, and draft…
+category: marketing
+tags:
+  - business-marketing
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/business-marketing/seoagent
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/business-marketing/seoagent
+rank: 213
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

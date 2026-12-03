@@ -1,0 +1,5 @@
+{
+  "name": "lint-on-save",
+  "version": "1.0.0",
+  "description": "Automatically run linting tools after file modifications. Supports ESLint for JavaScript/TypeScript, Pylint for Python, and RuboCop for Ruby"
+}

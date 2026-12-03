@@ -1,0 +1,21 @@
+name: champion-kit
+kind: plugin
+title: Champion Kit
+summary: Champion Kit plugin by Anthropic.
+category: productivity
+tags:
+  - plugin
+  - productivity
+  - anthropic
+source:
+  url: https://github.com/anthropics/claude-plugins-official.git
+  path: plugins/champion-kit
+  sha: 0412be76f50ab4f4f8abff3753efa9269fbbca5b
+license: Apache-2.0
+upstream: https://github.com/anthropics/claude-plugins-official/tree/0412be76f50ab4f4f8abff3753efa9269fbbca5b/plugins/champion-kit
+rank: 6
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

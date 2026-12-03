@@ -1,0 +1,5 @@
+{
+  "name": "recipe-audit-external-sharing",
+  "version": "1.0.0",
+  "description": "Find and review Google Drive files shared outside the organization"
+}

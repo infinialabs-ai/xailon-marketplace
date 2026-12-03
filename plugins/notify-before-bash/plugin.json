@@ -1,0 +1,5 @@
+{
+  "name": "notify-before-bash",
+  "version": "1.0.0",
+  "description": "Show notification before any Bash command execution for security awareness"
+}

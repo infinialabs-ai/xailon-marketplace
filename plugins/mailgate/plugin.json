@@ -1,0 +1,5 @@
+{
+  "name": "mailgate",
+  "version": "1.0.0",
+  "description": "Self-hosted receive-only OTP and magic-link email inbox running on Cloudflare Email Routing, Workers, and D1"
+}

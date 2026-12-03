@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "jina-ai": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote@0.16.5",
+        "https://mcp.jina.ai/v1"
+      ],
+      "env": {
+        "JINA_API_KEY": "${JINA_API_KEY}"
+      }
+    }
+  }
+}

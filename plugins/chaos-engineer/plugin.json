@@ -1,0 +1,5 @@
+{
+  "name": "chaos-engineer",
+  "version": "1.0.0",
+  "description": "Use this agent when you need to design and execute controlled failure experiments, validate system resilience before incidents occur, or conduct game day"
+}

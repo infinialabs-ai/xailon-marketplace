@@ -1,0 +1,18 @@
+name: neon-database-architect
+kind: plugin
+title: Neon Database Architect
+summary: Neon database architecture specialist. Use PROACTIVELY for database schema design, Drizzle
+  ORM integration, query optimization, and serverless performance…
+category: data
+tags:
+  - agent
+  - database
+source: ./plugins/neon-database-architect
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/database/neon-database-architect.md
+rank: 95
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

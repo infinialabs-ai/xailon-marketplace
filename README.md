@@ -25,6 +25,9 @@ plugins/<name>/                   items that live in this repository
 .xailon-plugin/marketplace.json   GENERATED: the index Xailon reads
 site/                             static catalog page; site/catalog.json and site/workflows.json are GENERATED
 scripts/catalog.mjs               validate, inspect and generate
+scripts/scan.mjs                  scan every item with NVIDIA SkillSpector into catalog/scans/skillspector.json
+scripts/import-cct.mjs            convert davila7/claude-code-templates into catalog items
+catalog/imports/                  what each import converted and skipped, and why
 scripts/workflow.mjs              derive each recipe's team workflow from its definitions
 scripts/ci.sh                     merge gate
 scripts/deploy.sh                 publish site/ to Cloudflare Pages (reads .env, never committed)
@@ -86,6 +89,43 @@ Everything Xailon installs is a plugin, so each kind is a plugin shaped for its 
 
 `scripts/ci.sh` also installs every item with the real `xailon` binary into a
 throwaway `XAILON_PATH_ROOT` when `xailon` is on `PATH`.
+
+## Security scanning
+
+Every item is scanned with [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector)
+(static analysis, `--no-llm`), exactly as Xailon installs it: the local plugin folder, or
+the pinned upstream commit read from git objects. `npm run scan` scans new or changed
+items in parallel and records each verdict in `catalog/scans/skillspector.json` with a
+digest of the files it covered (path, executable bit and git blob id of each).
+
+`npm run build` attaches the verdict to the item. The page shows **Scanned & clear ·
+NVIDIA SkillSpector** only while the digest still matches the item's contents and
+SkillSpector's recommendation was `SAFE`; `CAUTION` and `DO_NOT_INSTALL` are shown with
+the rules that fired, and an item whose files changed since its scan shows as awaiting a
+rescan. Install SkillSpector with
+`uv tool install --python 3.13 git+https://github.com/NVIDIA/SkillSpector.git`.
+
+## Claude Code templates
+
+`scripts/import-cct.mjs <checkout>` converts the components of
+[davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) (MIT)
+at the checkout's commit. Re-running replaces what an earlier run wrote (entries with
+`origin: claude-code-templates`) and leaves the rest of the catalog alone.
+
+| Upstream | Becomes |
+| --- | --- |
+| skills | `skill` items pinned to the upstream folder; licence read from the skill's own LICENSE or frontmatter, proprietary and CC-BY skills left out |
+| agents | `plugin` items with `agents/<name>.md` (Xailon frontmatter, tool names translated) and the same instructions as a skill, since Xailon does not load plugin agents as subagents yet |
+| commands | `plugin` items with `commands/<name>.md`; `` !`cmd` `` context lines become instructions to run the command |
+| hooks | `plugin` items with `hooks/hooks.json`, matchers translated to Xailon tool names, each command run through `scripts/cc-hook-shim.mjs` so it receives Claude Code's input and `CLAUDE_*` variables |
+| mcps | `mcp` items with every package pinned to an exact version and placeholders turned into `${VAR}`s |
+| loops | `skill` items |
+| plugins | `plugin` items pinned to the repository and commit upstream names |
+
+Mods (Claude Code function-hook modules), settings fragments and sandbox launchers have no
+Xailon equivalent. `catalog/imports/claude-code-templates.md` lists everything skipped and
+why. Imported entries carry `reviewed.by: claude-code-templates-import` until a person
+reviews them.
 
 ## Business systems
 

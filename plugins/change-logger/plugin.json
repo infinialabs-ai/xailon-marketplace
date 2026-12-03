@@ -1,0 +1,5 @@
+{
+  "name": "change-logger",
+  "version": "1.0.0",
+  "description": "Log every file mutation to CSV for demo prep"
+}

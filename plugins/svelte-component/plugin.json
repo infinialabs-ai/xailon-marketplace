@@ -1,0 +1,5 @@
+{
+  "name": "svelte-component",
+  "version": "1.0.0",
+  "description": "Create new Svelte components with best practices, TypeScript support, and testing"
+}

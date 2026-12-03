@@ -1,0 +1,18 @@
+name: markdown-syntax-formatter
+kind: plugin
+title: Markdown Syntax Formatter
+summary: Markdown formatting specialist. Use PROACTIVELY for converting text to proper markdown
+  syntax, fixing formatting issues, and ensuring consistent document…
+category: content
+tags:
+  - agent
+  - ocr-extraction-team
+source: ./plugins/markdown-syntax-formatter
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/ocr-extraction-team/markdown-syntax-formatter.md
+rank: 312
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

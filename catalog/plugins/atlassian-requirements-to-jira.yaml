@@ -1,0 +1,18 @@
+name: atlassian-requirements-to-jira
+kind: plugin
+title: Atlassian Requirements To Jira
+summary: Transform requirements documents into structured Jira epics and user stories with
+  intelligent duplicate detection, change management, and user-approved…
+category: business
+tags:
+  - agent
+  - expert-advisors
+source: ./plugins/atlassian-requirements-to-jira
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/expert-advisors/atlassian-requirements-to-jira.md
+rank: 226
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

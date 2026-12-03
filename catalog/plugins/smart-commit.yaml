@@ -1,0 +1,19 @@
+name: smart-commit
+kind: plugin
+title: Smart Commit
+summary: Intelligent git commit creation with automatic message generation and validation. Creates
+  meaningful commits based on file changes.
+category: dev-tools
+tags:
+  - hook
+  - git-workflow
+  - posttooluse
+source: ./plugins/smart-commit
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/git-workflow/smart-commit.json
+rank: 814
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

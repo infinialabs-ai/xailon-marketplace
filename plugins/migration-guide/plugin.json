@@ -1,0 +1,5 @@
+{
+  "name": "migration-guide",
+  "version": "1.0.0",
+  "description": "Create comprehensive migration guides with step-by-step procedures, validation, and rollback strategies"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "pac-create-ticket",
+  "version": "1.0.0",
+  "description": "Create new PAC ticket within an epic following Product as Code specification"
+}

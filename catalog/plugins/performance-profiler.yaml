@@ -1,0 +1,17 @@
+name: performance-profiler
+kind: plugin
+title: Performance Profiler
+summary: Performance analysis and optimization specialist.
+category: dev-tools
+tags:
+  - agent
+  - development-tools
+source: ./plugins/performance-profiler
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/development-tools/performance-profiler.md
+rank: 157
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

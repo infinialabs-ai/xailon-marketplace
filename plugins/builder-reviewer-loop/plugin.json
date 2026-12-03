@@ -1,0 +1,5 @@
+{
+  "name": "builder-reviewer-loop",
+  "version": "1.0.0",
+  "description": "Passes code between a builder and an independent reviewer subagent until the review has no blocking findings and tests pass"
+}

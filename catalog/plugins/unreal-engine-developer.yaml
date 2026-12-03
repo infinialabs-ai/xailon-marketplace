@@ -1,0 +1,18 @@
+name: unreal-engine-developer
+kind: plugin
+title: Unreal Engine Developer
+summary: Expert Unreal Engine developer specializing in C++ programming, Blueprint visual scripting,
+  and AAA game development.
+category: games
+tags:
+  - agent
+  - game-development
+source: ./plugins/unreal-engine-developer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/game-development/unreal-engine-developer.md
+rank: 289
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

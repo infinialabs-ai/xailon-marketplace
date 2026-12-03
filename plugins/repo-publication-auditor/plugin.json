@@ -1,0 +1,5 @@
+{
+  "name": "repo-publication-auditor",
+  "version": "1.0.0",
+  "description": "Use this agent before a repository becomes public — a first release, an internal project being open-sourced, or a private repo about to be flipped"
+}

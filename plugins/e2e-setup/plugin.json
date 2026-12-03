@@ -1,0 +1,5 @@
+{
+  "name": "e2e-setup",
+  "version": "1.0.0",
+  "description": "Configure comprehensive end-to-end testing suite with framework selection and CI integration"
+}

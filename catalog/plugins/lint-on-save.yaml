@@ -1,0 +1,19 @@
+name: lint-on-save
+kind: plugin
+title: Lint On Save
+summary: Automatically run linting tools after file modifications. Supports ESLint for
+  JavaScript/TypeScript, Pylint for Python, and RuboCop for Ruby.
+category: dev-tools
+tags:
+  - hook
+  - development-tools
+  - posttooluse
+source: ./plugins/lint-on-save
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/development-tools/lint-on-save.json
+rank: 803
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,17 @@
+name: recipe-plan-weekly-schedule
+kind: plugin
+title: /recipe-plan-weekly-schedule
+summary: Review your Google Calendar week, identify gaps, and add events to fill them.
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/recipe-plan-weekly-schedule
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/recipes/recipe-plan-weekly-schedule.md
+rank: 588
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

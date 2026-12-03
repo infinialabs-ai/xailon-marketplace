@@ -1,0 +1,17 @@
+name: snowflake-semanticview
+kind: plugin
+title: /snowflake-semanticview
+summary: Create, alter, and validate Snowflake semantic views using Snowflake CLI (snow).
+category: data
+tags:
+  - command
+  - database
+source: ./plugins/snowflake-semanticview
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/database/snowflake-semanticview.md
+rank: 439
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

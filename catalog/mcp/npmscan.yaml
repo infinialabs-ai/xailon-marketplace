@@ -1,0 +1,19 @@
+name: npmscan
+kind: mcp
+title: Npmscan
+summary: npmscan remote MCP server (streamable HTTP, read-only, no account or API key).
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/npmscan
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/npmscan.json
+rank: 112
+featured: false
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

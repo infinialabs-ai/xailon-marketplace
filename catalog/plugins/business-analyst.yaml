@@ -1,0 +1,18 @@
+name: business-analyst
+kind: plugin
+title: Business Analyst
+summary: Use when analyzing business processes, gathering requirements from stakeholders, or
+  identifying process improvement opportunities to drive operational…
+category: marketing
+tags:
+  - agent
+  - business-marketing
+source: ./plugins/business-analyst
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/business-marketing/business-analyst.md
+rank: 28
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

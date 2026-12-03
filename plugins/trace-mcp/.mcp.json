@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "trace-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "trace-mcp@3.42.11"
+      ]
+    }
+  }
+}

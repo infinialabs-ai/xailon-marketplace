@@ -1,0 +1,5 @@
+{
+  "name": "general-purpose",
+  "version": "1.0.0",
+  "description": "Default agent for handling complex, multi-step tasks with automatic delegation capabilities"
+}

@@ -1,0 +1,18 @@
+name: code-explorer
+kind: plugin
+title: Code Explorer
+summary: Deeply analyzes existing codebase features by tracing execution paths, mapping architecture
+  layers, understanding patterns and abstractions, and documenting…
+category: dev-tools
+tags:
+  - agent
+  - development-team
+source: ./plugins/code-explorer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/development-team/code-explorer.md
+rank: 120
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

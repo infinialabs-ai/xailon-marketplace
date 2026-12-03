@@ -1,0 +1,21 @@
+name: shodan-reconnaissance
+kind: skill
+title: Shodan Reconnaissance
+summary: This skill should be used when the user asks to "search for exposed devices on the
+  internet," "perform Shodan reconnaissance," "find vulnerable services…
+category: security
+tags:
+  - security
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/security/shodan-reconnaissance
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/security/shodan-reconnaissance
+rank: 839
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

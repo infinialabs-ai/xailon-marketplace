@@ -1,0 +1,18 @@
+name: m365-admin
+kind: plugin
+title: M365 Admin
+summary: Use when automating Microsoft 365 administrative tasks including Exchange Online mailbox
+  provisioning, Teams collaboration management, SharePoint site…
+category: infra
+tags:
+  - agent
+  - devops-infrastructure
+source: ./plugins/m365-admin
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/devops-infrastructure/m365-admin.md
+rank: 190
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

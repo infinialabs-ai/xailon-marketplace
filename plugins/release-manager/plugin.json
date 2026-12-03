@@ -1,0 +1,5 @@
+{
+  "name": "release-manager",
+  "version": "1.0.0",
+  "description": "Use this agent when you need to plan and coordinate a software release: cut a release branch, audit what is shipping, write release notes, version and tag"
+}

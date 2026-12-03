@@ -1,0 +1,21 @@
+name: hono
+kind: skill
+title: Hono
+summary: Build ultra-fast web APIs and full-stack apps with Hono — runs on Cloudflare Workers, Deno,
+  Bun, Node.js, and any WinterCG-compatible runtime.
+category: web
+tags:
+  - web-development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/web-development/hono
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/web-development/hono
+rank: 896
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

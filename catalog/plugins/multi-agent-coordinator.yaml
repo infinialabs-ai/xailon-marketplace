@@ -1,0 +1,18 @@
+name: multi-agent-coordinator
+kind: plugin
+title: Multi Agent Coordinator
+summary: Use when coordinating multiple concurrent agents that need to communicate, share state,
+  synchronize work, and handle distributed failures across a system.
+category: business
+tags:
+  - agent
+  - expert-advisors
+source: ./plugins/multi-agent-coordinator
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/expert-advisors/multi-agent-coordinator.md
+rank: 251
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

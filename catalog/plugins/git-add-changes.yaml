@@ -1,0 +1,18 @@
+name: git-add-changes
+kind: plugin
+title: Git Add Changes
+summary: Automatically stage changes in git after file modifications for easier commit workflow.
+category: dev-tools
+tags:
+  - hook
+  - post-tool
+  - posttooluse
+source: ./plugins/git-add-changes
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/post-tool/git-add-changes.json
+rank: 822
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

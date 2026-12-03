@@ -1,0 +1,5 @@
+{
+  "name": "terraform-iac-reviewer",
+  "version": "1.0.0",
+  "description": "Terraform-focused agent that reviews and creates safer IaC changes with emphasis on state safety, least privilege, module patterns, drift detection, and"
+}

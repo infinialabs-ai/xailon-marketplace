@@ -1,0 +1,5 @@
+{
+  "name": "searxng",
+  "version": "1.0.0",
+  "description": "MCP Server for SearXNG, a privacy-respecting metasearch engine. Perform web searches across multiple search engines without tracking"
+}

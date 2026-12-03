@@ -1,0 +1,18 @@
+name: research-coordinator
+kind: plugin
+title: Research Coordinator
+summary: Use this agent when you need to strategically plan and coordinate complex research tasks
+  across multiple specialist researchers.
+category: research
+tags:
+  - agent
+  - deep-research-team
+source: ./plugins/research-coordinator
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/deep-research-team/research-coordinator.md
+rank: 112
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

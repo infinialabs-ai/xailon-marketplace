@@ -1,0 +1,17 @@
+name: azure-verified-modules-terraform
+kind: plugin
+title: Azure Verified Modules Terraform
+summary: Create, update, or review Azure IaC in Terraform using Azure Verified Modules (AVM).
+category: infra
+tags:
+  - agent
+  - devops-infrastructure
+source: ./plugins/azure-verified-modules-terraform
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/devops-infrastructure/azure-verified-modules-terraform.md
+rank: 178
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

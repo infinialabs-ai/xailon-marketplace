@@ -1,0 +1,21 @@
+name: test-coverage-loop
+kind: skill
+title: Test Coverage Loop
+summary: Adds meaningful tests pass after pass until the suite reaches a target coverage threshold
+  and stays green.
+category: dev-tools
+tags:
+  - loop
+  - engineering
+  - testing
+  - coverage
+  - quality
+source: ./plugins/test-coverage-loop
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/loops/engineering/test-coverage-loop.md
+rank: 950
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,18 @@
+name: power-bi-data-modeling-expert
+kind: plugin
+title: Power Bi Data Modeling Expert
+summary: Expert Power BI data modeling guidance using star schema principles, relationship design,
+  and Microsoft best practices for optimal model performance and…
+category: ai
+tags:
+  - agent
+  - data-ai
+source: ./plugins/power-bi-data-modeling-expert
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/data-ai/power-bi-data-modeling-expert.md
+rank: 73
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

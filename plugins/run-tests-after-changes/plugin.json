@@ -1,0 +1,5 @@
+{
+  "name": "run-tests-after-changes",
+  "version": "1.0.0",
+  "description": "Automatically run quick tests after code modifications to ensure nothing breaks"
+}

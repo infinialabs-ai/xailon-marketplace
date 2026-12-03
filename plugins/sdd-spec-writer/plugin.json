@@ -1,0 +1,5 @@
+{
+  "name": "sdd-spec-writer",
+  "version": "1.0.0",
+  "description": "Specification writer for Spec-Driven Development: turns a task description into an executable spec with exact inputs, outputs, side effects and test cases"
+}

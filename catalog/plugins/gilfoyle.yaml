@@ -1,0 +1,18 @@
+name: gilfoyle
+kind: plugin
+title: Gilfoyle
+summary: Code review and analysis with the sardonic wit and technical elitism of Bertram Gilfoyle
+  from Silicon Valley. Prepare for brutal honesty about your code.
+category: business
+tags:
+  - agent
+  - expert-advisors
+source: ./plugins/gilfoyle
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/expert-advisors/gilfoyle.md
+rank: 239
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

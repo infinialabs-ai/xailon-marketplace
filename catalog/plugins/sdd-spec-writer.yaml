@@ -1,0 +1,18 @@
+name: sdd-spec-writer
+kind: plugin
+title: Sdd Spec Writer
+summary: "Specification writer for Spec-Driven Development: turns a task description into an
+  executable spec with exact inputs, outputs, side effects and test cases."
+category: dev-tools
+tags:
+  - agent
+  - development-team
+source: ./plugins/sdd-spec-writer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/development-team/sdd-spec-writer.md
+rank: 129
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

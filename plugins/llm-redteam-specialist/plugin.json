@@ -1,0 +1,5 @@
+{
+  "name": "llm-redteam-specialist",
+  "version": "1.0.0",
+  "description": "Use this agent when you need to red-team a Large Language Model deployment — jailbreak probes, prompt injection harness design, output-safety evaluation"
+}

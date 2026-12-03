@@ -1,0 +1,5 @@
+{
+  "name": "arm-migration",
+  "version": "1.0.0",
+  "description": "Arm Cloud Migration Assistant accelerates moving x86 workloads to Arm infrastructure"
+}

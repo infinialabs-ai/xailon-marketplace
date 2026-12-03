@@ -1,0 +1,5 @@
+{
+  "name": "sync-issues-to-linear",
+  "version": "1.0.0",
+  "description": "Sync GitHub issues to Linear workspace with comprehensive field mapping and rate limit management"
+}

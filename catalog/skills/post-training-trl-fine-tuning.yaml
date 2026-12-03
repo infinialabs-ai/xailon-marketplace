@@ -1,0 +1,21 @@
+name: post-training-trl-fine-tuning
+kind: skill
+title: Post Training Trl Fine Tuning
+summary: Fine-tune LLMs using reinforcement learning with TRL - SFT for instruction tuning, DPO for
+  preference alignment, PPO/GRPO for reward optimization, and…
+category: ai
+tags:
+  - ai-research
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/post-training-trl-fine-tuning
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/post-training-trl-fine-tuning
+rank: 138
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

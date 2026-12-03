@@ -1,0 +1,5 @@
+{
+  "name": "amplitude-experiment-implementation",
+  "version": "1.0.0",
+  "description": "This custom agent uses Amplitude's MCP tools to deploy new experiments inside of Amplitude, enabling seamless variant testing capabilities and rollout of"
+}

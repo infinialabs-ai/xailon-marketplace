@@ -1,0 +1,21 @@
+name: systematic-debugging
+kind: skill
+title: Systematic Debugging
+summary: "You MUST use this whenever something is broken, before proposing or making any fix,
+  including quick fixes and when the user is in a hurry: a bug, a failing…"
+category: dev-tools
+tags:
+  - development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/systematic-debugging
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/systematic-debugging
+rank: 502
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

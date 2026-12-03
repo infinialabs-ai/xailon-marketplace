@@ -1,0 +1,5 @@
+{
+  "name": "task-from-pr",
+  "version": "1.0.0",
+  "description": "Create Linear tasks from GitHub pull requests with intelligent content extraction and task sizing"
+}

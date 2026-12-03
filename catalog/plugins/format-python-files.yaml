@@ -1,0 +1,18 @@
+name: format-python-files
+kind: plugin
+title: Format Python Files
+summary: Automatically format Python files after any Edit operation using black formatter.
+category: dev-tools
+tags:
+  - hook
+  - post-tool
+  - posttooluse
+source: ./plugins/format-python-files
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/post-tool/format-python-files.json
+rank: 821
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

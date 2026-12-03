@@ -1,0 +1,20 @@
+name: empiriolabs
+kind: mcp
+title: Empiriolabs
+summary: "Remote MCP server for the EmpirioLabs AI platform: 200+ models for chat, image, video,
+  speech, music and 3D, plus web search, batches and async jobs."
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/empiriolabs
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/empiriolabs.json
+rank: 88
+featured: false
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

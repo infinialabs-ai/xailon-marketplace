@@ -1,0 +1,17 @@
+name: supabase-security-audit
+kind: plugin
+title: /supabase-security-audit
+summary: Conduct comprehensive Supabase security audit with RLS analysis and vulnerability assessment
+category: data
+tags:
+  - command
+  - database
+source: ./plugins/supabase-security-audit
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/database/supabase-security-audit.md
+rank: 446
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

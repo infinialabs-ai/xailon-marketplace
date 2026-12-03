@@ -1,0 +1,17 @@
+name: add-authentication-system
+kind: plugin
+title: /add-authentication-system
+summary: Implement secure user authentication system with chosen method and security best practices
+category: security
+tags:
+  - command
+  - security
+source: ./plugins/add-authentication-system
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/security/add-authentication-system.md
+rank: 666
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

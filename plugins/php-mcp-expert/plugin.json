@@ -1,0 +1,5 @@
+{
+  "name": "php-mcp-expert",
+  "version": "1.0.0",
+  "description": "Expert assistant for PHP MCP server development using the official PHP SDK with attribute-based discovery"
+}

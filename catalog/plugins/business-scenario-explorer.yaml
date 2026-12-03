@@ -1,0 +1,18 @@
+name: business-scenario-explorer
+kind: plugin
+title: /business-scenario-explorer
+summary: Explore multiple business timeline scenarios with comprehensive risk analysis and strategic
+  optimization
+category: business
+tags:
+  - command
+  - simulation
+source: ./plugins/business-scenario-explorer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/simulation/business-scenario-explorer.md
+rank: 687
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

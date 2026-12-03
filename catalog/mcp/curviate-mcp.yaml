@@ -1,0 +1,20 @@
+name: curviate-mcp
+kind: mcp
+title: Curviate
+summary: "Official MCP server for the Curviate API: LinkedIn actions for AI agents (search,
+  messaging, connections, posts, Sales Navigator, Recruiter)."
+category: marketing
+tags:
+  - mcp
+  - marketing
+source: ./plugins/curviate-mcp
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/marketing/curviate.json
+rank: 143
+featured: false
+env:
+  CURVIATE_API_KEY: Curviate API Key for curviate.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

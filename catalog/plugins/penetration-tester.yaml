@@ -1,0 +1,18 @@
+name: penetration-tester
+kind: plugin
+title: Penetration Tester
+summary: Use this agent when you need to conduct authorized security penetration tests to identify
+  real vulnerabilities through active exploitation and validation.
+category: security
+tags:
+  - agent
+  - security
+source: ./plugins/penetration-tester
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/security/penetration-tester.md
+rank: 397
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

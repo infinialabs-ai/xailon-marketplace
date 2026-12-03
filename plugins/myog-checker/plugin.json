@@ -1,0 +1,5 @@
+{
+  "name": "myog-checker",
+  "version": "1.0.0",
+  "description": "Checks one public page's static Open Graph and Twitter Card metadata from your machine"
+}

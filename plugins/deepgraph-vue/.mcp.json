@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "deepgraph-vue-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-code-graph@1.1.2",
+        "vuejs/core"
+      ]
+    }
+  }
+}

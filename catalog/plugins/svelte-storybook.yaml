@@ -1,0 +1,18 @@
+name: svelte-storybook
+kind: plugin
+title: /svelte-storybook
+summary: General-purpose Storybook assistance for SvelteKit projects, including setup guidance, best
+  practices, and common tasks.
+category: web
+tags:
+  - command
+  - svelte
+source: ./plugins/svelte-storybook
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/svelte/svelte-storybook.md
+rank: 708
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

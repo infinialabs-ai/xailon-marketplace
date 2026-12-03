@@ -1,0 +1,20 @@
+name: lamatok
+kind: mcp
+title: Lamatok
+summary: "LamaTok MCP — TikTok data API tools auto-generated from the OpenAPI spec: users, videos,
+  hashtags, comments, followers/following, playlists, search, plus…"
+category: web
+tags:
+  - mcp
+  - web-data
+source: ./plugins/lamatok
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/web-data/lamatok.json
+rank: 191
+featured: false
+env:
+  LAMATOK_KEY: Lamatok Key for lamatok.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

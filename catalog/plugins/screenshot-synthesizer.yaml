@@ -1,0 +1,17 @@
+name: screenshot-synthesizer
+kind: plugin
+title: Screenshot Synthesizer
+summary: Synthesizes analysis results from multiple agents into a unified feature list and task breakdown
+category: design
+tags:
+  - agent
+  - ui-analysis
+source: ./plugins/screenshot-synthesizer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/ui-analysis/screenshot-synthesizer.md
+rank: 413
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

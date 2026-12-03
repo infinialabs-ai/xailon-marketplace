@@ -1,0 +1,5 @@
+{
+  "name": "add-authentication-system",
+  "version": "1.0.0",
+  "description": "Implement secure user authentication system with chosen method and security best practices"
+}

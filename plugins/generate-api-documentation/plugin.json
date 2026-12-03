@@ -1,0 +1,5 @@
+{
+  "name": "generate-api-documentation",
+  "version": "1.0.0",
+  "description": "Auto-generate API reference documentation with multiple output formats and automated deployment"
+}

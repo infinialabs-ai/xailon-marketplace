@@ -1,0 +1,5 @@
+{
+  "name": "simple-notifications",
+  "version": "1.0.0",
+  "description": "Send desktop notifications when Claude Code finishes working or needs user input. Works on macOS and Linux systems"
+}

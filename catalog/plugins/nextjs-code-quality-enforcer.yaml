@@ -1,0 +1,19 @@
+name: nextjs-code-quality-enforcer
+kind: plugin
+title: Nextjs Code Quality Enforcer
+summary: Enforce Next.js best practices, proper file structure, component patterns, and TypeScript
+  usage with automated code reviews and suggestions.
+category: dev-tools
+tags:
+  - hook
+  - development-tools
+  - posttooluse
+source: ./plugins/nextjs-code-quality-enforcer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/development-tools/nextjs-code-quality-enforcer.json
+rank: 804
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

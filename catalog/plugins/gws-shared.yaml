@@ -1,0 +1,17 @@
+name: gws-shared
+kind: plugin
+title: /gws-shared
+summary: "gws CLI: Shared patterns for authentication, global flags, and output formatting."
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/gws-shared
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/gws-shared.md
+rank: 533
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

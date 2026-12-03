@@ -1,0 +1,21 @@
+name: behavioral-modes
+kind: skill
+title: Behavioral Modes
+summary: AI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). Use
+  to adapt behavior based on task type.
+category: ai
+tags:
+  - ai-research
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/behavioral-modes
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/behavioral-modes
+rank: 49
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

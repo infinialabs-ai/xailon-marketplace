@@ -1,0 +1,5 @@
+{
+  "name": "orcareplay",
+  "version": "1.0.0",
+  "description": "Record, replay and fork debugger for coding agents"
+}

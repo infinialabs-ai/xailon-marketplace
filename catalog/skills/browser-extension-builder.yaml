@@ -1,0 +1,21 @@
+name: browser-extension-builder
+kind: skill
+title: Browser Extension Builder
+summary: Expert in building browser extensions that solve real problems - Chrome, Firefox, and
+  cross-browser extensions.
+category: dev-tools
+tags:
+  - utilities
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/utilities/browser-extension-builder
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/utilities/browser-extension-builder
+rank: 863
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

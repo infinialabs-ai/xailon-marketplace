@@ -1,0 +1,21 @@
+name: electron-development
+kind: skill
+title: Electron Development
+summary: Master Electron desktop app development with secure IPC, contextIsolation, preload scripts,
+  multi-process architecture, electron-builder packaging, code…
+category: web
+tags:
+  - web-development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/web-development/electron-development
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/web-development/electron-development
+rank: 891
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

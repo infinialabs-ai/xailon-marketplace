@@ -1,0 +1,5 @@
+{
+  "name": "terraform-agent",
+  "version": "1.0.0",
+  "description": "Terraform infrastructure specialist with automated HCP Terraform workflows"
+}

@@ -1,0 +1,17 @@
+name: move
+kind: plugin
+title: /move
+summary: Move tasks between status folders following the task management protocol.
+category: operations
+tags:
+  - command
+  - orchestration
+source: ./plugins/move
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/orchestration/move.md
+rank: 628
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

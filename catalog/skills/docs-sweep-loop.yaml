@@ -1,0 +1,21 @@
+name: docs-sweep-loop
+kind: skill
+title: Docs Sweep Loop
+summary: Keeps documentation aligned with the current codebase and opens a reviewable pull request
+  on every pass.
+category: dev-tools
+tags:
+  - loop
+  - engineering
+  - documentation
+  - automation
+  - ci
+source: ./plugins/docs-sweep-loop
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/loops/engineering/docs-sweep-loop.md
+rank: 944
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

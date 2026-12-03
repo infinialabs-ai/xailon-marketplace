@@ -1,0 +1,21 @@
+name: ux-researcher-designer
+kind: skill
+title: UX Researcher Designer
+summary: UX research and design toolkit for Senior UX Designer/Researcher including data-driven
+  persona generation, journey mapping, usability testing frameworks…
+category: design
+tags:
+  - creative-design
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/creative-design/ux-researcher-designer
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/creative-design/ux-researcher-designer
+rank: 272
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

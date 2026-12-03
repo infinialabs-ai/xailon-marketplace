@@ -1,0 +1,5 @@
+{
+  "name": "git-bisect-helper",
+  "version": "1.0.0",
+  "description": "Use PROACTIVELY to guide automated git bisect sessions for finding regression commits with smart test execution"
+}

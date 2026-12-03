@@ -1,0 +1,18 @@
+name: change-logger
+kind: plugin
+title: Change Logger
+summary: Log every file mutation to CSV for demo prep.
+category: operations
+tags:
+  - hook
+  - automation
+  - posttooluse
+source: ./plugins/change-logger
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/automation/change-logger.json
+rank: 781
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

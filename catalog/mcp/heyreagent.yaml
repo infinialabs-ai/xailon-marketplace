@@ -1,0 +1,20 @@
+name: heyreagent
+kind: mcp
+title: Heyreagent
+summary: "A hosted MCP server for your own LinkedIn account: read your inbox, send messages and
+  invitations, search people, and work with posts."
+category: marketing
+tags:
+  - mcp
+  - marketing
+source: ./plugins/heyreagent
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/marketing/heyreagent.json
+rank: 147
+featured: false
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

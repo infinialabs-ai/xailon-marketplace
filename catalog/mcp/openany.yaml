@@ -1,0 +1,19 @@
+name: openany
+kind: mcp
+title: Openany
+summary: OpenAny is the B2A (business to agent) marketplace.
+category: operations
+tags:
+  - mcp
+  - integration
+source: ./plugins/openany
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/integration/openany.json
+rank: 136
+featured: false
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

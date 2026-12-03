@@ -1,0 +1,18 @@
+name: desktop-notification-on-stop
+kind: plugin
+title: Desktop Notification On Stop
+summary: Sends a native desktop notification when Claude Code finishes responding.
+category: observability
+tags:
+  - hook
+  - monitoring
+  - stop
+source: ./plugins/desktop-notification-on-stop
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/monitoring/desktop-notification-on-stop.json
+rank: 816
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

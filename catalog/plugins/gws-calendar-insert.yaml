@@ -1,0 +1,17 @@
+name: gws-calendar-insert
+kind: plugin
+title: /gws-calendar-insert
+summary: "Google Calendar: Create a new event."
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/gws-calendar-insert
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/gws-calendar-insert.md
+rank: 505
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

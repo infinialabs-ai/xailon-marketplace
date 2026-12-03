@@ -1,0 +1,20 @@
+name: switch-docs
+kind: mcp
+title: Switch Docs
+summary: "Official search MCP server of the Switch docs (docs.switchagents.ai, hosted by Mintlify):
+  lets Claude Code search and read how to self-host Switch, a server…"
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/switch-docs
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/switch-docs.json
+rank: 118
+featured: false
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

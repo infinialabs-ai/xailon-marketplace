@@ -1,0 +1,5 @@
+{
+  "name": "doordash-allergy-checkout-gate",
+  "version": "1.0.0",
+  "description": "Deterministic allergy tripwire for DoorDash CLI (dd-cli) checkouts"
+}

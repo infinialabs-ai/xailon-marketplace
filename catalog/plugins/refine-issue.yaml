@@ -1,0 +1,18 @@
+name: refine-issue
+kind: plugin
+title: Refine Issue
+summary: Refine the requirement or issue with Acceptance Criteria, Technical Considerations, Edge
+  Cases, and NFRs
+category: business
+tags:
+  - agent
+  - expert-advisors
+source: ./plugins/refine-issue
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/expert-advisors/refine-issue.md
+rank: 261
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,20 @@
+name: dbhub
+kind: mcp
+title: Dbhub
+summary: Zero-dependency, token-efficient database MCP server supporting PostgreSQL, MySQL, MariaDB,
+  SQL Server, and SQLite connections.
+category: data
+tags:
+  - mcp
+  - database
+source: ./plugins/dbhub
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/database/dbhub.json
+rank: 65
+featured: false
+env:
+  DATABASE_DSN: Database Dsn for dbhub.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

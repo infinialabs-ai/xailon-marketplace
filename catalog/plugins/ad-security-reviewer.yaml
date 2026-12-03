@@ -1,0 +1,18 @@
+name: ad-security-reviewer
+kind: plugin
+title: Ad Security Reviewer
+summary: Use this agent when you need to audit Active Directory security posture, evaluate privilege
+  escalation risks, review identity delegation patterns, or assess…
+category: security
+tags:
+  - agent
+  - security
+source: ./plugins/ad-security-reviewer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/security/ad-security-reviewer.md
+rank: 385
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

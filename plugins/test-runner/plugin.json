@@ -1,0 +1,5 @@
+{
+  "name": "test-runner",
+  "version": "1.0.0",
+  "description": "Executes a project's test suite, analyzes failures, and diagnoses root causes with concrete fix recommendations"
+}

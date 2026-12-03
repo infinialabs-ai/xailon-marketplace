@@ -1,0 +1,20 @@
+name: redis
+kind: mcp
+title: Redis
+summary: Official Redis MCP Server providing natural language interface for Redis databases. Query,
+  manage, and interact with Redis data through Claude.
+category: data
+tags:
+  - mcp
+  - database
+source: ./plugins/redis
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/database/redis.json
+rank: 70
+featured: false
+env:
+  REDIS_URL: Redis URL for redis.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

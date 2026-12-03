@@ -1,0 +1,5 @@
+{
+  "name": "file-backup",
+  "version": "1.0.0",
+  "description": "Automatically backup files before editing. Creates timestamped backups in a .backups directory when files are modified"
+}

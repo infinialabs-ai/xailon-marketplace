@@ -1,0 +1,5 @@
+{
+  "name": "nextjs-bundle-analyzer",
+  "version": "1.0.0",
+  "description": "Analyze and optimize Next.js bundle size with detailed recommendations"
+}

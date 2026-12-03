@@ -1,0 +1,18 @@
+name: blockchain-developer
+kind: plugin
+title: Blockchain Developer
+summary: Use this agent when building smart contracts, DApps, and blockchain protocols that require
+  expertise in Solidity, gas optimization, security auditing, and…
+category: dev-tools
+tags:
+  - agent
+  - blockchain-web3
+source: ./plugins/blockchain-developer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/blockchain-web3/blockchain-developer.md
+rank: 24
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

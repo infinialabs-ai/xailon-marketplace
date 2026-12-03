@@ -1,0 +1,17 @@
+name: csharpexpert
+kind: plugin
+title: Csharpexpert
+summary: An agent designed to assist with software development tasks for .NET projects.
+category: dev-tools
+tags:
+  - agent
+  - programming-languages
+source: ./plugins/csharpexpert
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/programming-languages/CSharpExpert.md
+rank: 341
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

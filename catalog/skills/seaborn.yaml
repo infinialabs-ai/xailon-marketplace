@@ -1,0 +1,21 @@
+name: seaborn
+kind: skill
+title: Seaborn
+summary: Statistical visualization. Scatter, box, violin, heatmaps, pair plots, regression,
+  correlation matrices, KDE, faceted plots, for exploratory analysis and…
+category: research
+tags:
+  - scientific
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/scientific/seaborn
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/seaborn
+rank: 790
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

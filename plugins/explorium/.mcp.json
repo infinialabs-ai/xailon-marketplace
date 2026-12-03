@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "explorium": {
+      "type": "http",
+      "url": "https://mcp.explorium.ai/mcp",
+      "headers": {
+        "api_key": "${EXPLORIUM_API_KEY}"
+      }
+    }
+  }
+}

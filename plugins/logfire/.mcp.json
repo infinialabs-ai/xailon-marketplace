@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "logfire": {
+      "command": "uvx",
+      "args": [
+        "logfire-mcp@0.9.0",
+        "--read-token=${LOGFIRE_READ_TOKEN}"
+      ],
+      "env": {
+        "LOGFIRE_READ_TOKEN": "${LOGFIRE_READ_TOKEN}"
+      }
+    }
+  }
+}

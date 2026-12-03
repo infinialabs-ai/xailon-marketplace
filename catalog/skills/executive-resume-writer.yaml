@@ -1,0 +1,21 @@
+name: executive-resume-writer
+kind: skill
+title: Executive Resume Writer
+summary: Create C-suite and VP-level resumes emphasizing strategic leadership, P&L ownership, and
+  board-level impact.
+category: personal
+tags:
+  - career
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/career/executive-resume-writer
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/career/executive-resume-writer
+rank: 222
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

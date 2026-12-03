@@ -1,0 +1,5 @@
+{
+  "name": "recipe-deploy-apps-script",
+  "version": "1.0.0",
+  "description": "Push local files to a Google Apps Script project"
+}

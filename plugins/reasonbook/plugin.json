@@ -1,0 +1,5 @@
+{
+  "name": "reasonbook",
+  "version": "1.0.0",
+  "description": "Keep project decisions, reasons and lessons in a local SQLite record that AI agents can read across sessions"
+}

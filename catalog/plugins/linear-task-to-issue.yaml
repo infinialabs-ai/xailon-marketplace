@@ -1,0 +1,17 @@
+name: linear-task-to-issue
+kind: plugin
+title: /linear-task-to-issue
+summary: Convert Linear tasks to GitHub issues with relationship preservation and metadata mapping
+category: operations
+tags:
+  - command
+  - sync
+source: ./plugins/linear-task-to-issue
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/sync/linear-task-to-issue.md
+rank: 717
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

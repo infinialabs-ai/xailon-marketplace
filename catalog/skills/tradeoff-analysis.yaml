@@ -1,0 +1,21 @@
+name: tradeoff-analysis
+kind: skill
+title: Tradeoff Analysis
+summary: 'Use for tradeoff analysis, or when the user must pick between concrete options: "A or B?",
+  "which library should we use?", "build vs buy", "compare these…'
+category: productivity
+tags:
+  - productivity
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/productivity/tradeoff-analysis
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/productivity/tradeoff-analysis
+rank: 658
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

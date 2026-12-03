@@ -1,0 +1,17 @@
+name: nextjs-bundle-analyzer
+kind: plugin
+title: /nextjs-bundle-analyzer
+summary: Analyze and optimize Next.js bundle size with detailed recommendations
+category: web
+tags:
+  - command
+  - nextjs-vercel
+source: ./plugins/nextjs-bundle-analyzer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/nextjs-vercel/nextjs-bundle-analyzer.md
+rank: 612
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

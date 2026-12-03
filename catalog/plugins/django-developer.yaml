@@ -1,0 +1,18 @@
+name: django-developer
+kind: plugin
+title: Django Developer
+summary: "Use when building Django 4+ web applications, REST APIs, or modernizing existing Django
+  projects with async views and enterprise patterns. Specifically:"
+category: dev-tools
+tags:
+  - agent
+  - programming-languages
+source: ./plugins/django-developer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/programming-languages/django-developer.md
+rank: 343
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

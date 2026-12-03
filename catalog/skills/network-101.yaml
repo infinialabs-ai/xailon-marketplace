@@ -1,0 +1,21 @@
+name: network-101
+kind: skill
+title: Network 101
+summary: This skill should be used when the user asks to "set up a web server", "configure HTTP or
+  HTTPS", "perform SNMP enumeration", "configure SMB shares", "test…
+category: dev-tools
+tags:
+  - utilities
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/utilities/network-101
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/utilities/network-101
+rank: 868
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,5 @@
+{
+  "name": "supabase-remote-guard",
+  "version": "1.0.0",
+  "description": "Stops Claude from changing a hosted Supabase project while leaving local work alone"
+}

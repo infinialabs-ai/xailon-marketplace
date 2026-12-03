@@ -1,0 +1,5 @@
+{
+  "name": "railway",
+  "version": "1.0.0",
+  "description": "Railway MCP server provides seamless integration with Railway's deployment platform, enabling Claude to manage projects, deployments, and infrastructure"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "nextjs-component-generator",
+  "version": "1.0.0",
+  "description": "Generate optimized React components for Next.js with TypeScript and best practices"
+}

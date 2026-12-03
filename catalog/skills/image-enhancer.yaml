@@ -1,0 +1,21 @@
+name: image-enhancer
+kind: skill
+title: Image Enhancer
+summary: Improves the quality of images, especially screenshots, by enhancing resolution, sharpness,
+  and clarity.
+category: content
+tags:
+  - media
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/media/image-enhancer
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/media/image-enhancer
+rank: 582
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

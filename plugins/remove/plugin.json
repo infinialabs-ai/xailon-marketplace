@@ -1,0 +1,5 @@
+{
+  "name": "remove",
+  "version": "1.0.0",
+  "description": "Safely remove a task from the orchestration system, updating all references and dependencies"
+}

@@ -1,0 +1,21 @@
+name: eval-genius
+kind: skill
+title: Eval Genius
+summary: Decide whether an AI/LLM/agent/retrieval system needs an eval, where it fits in the dev
+  process, which one to run, and how to read the result; then design…
+category: dev-tools
+tags:
+  - development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/eval-genius
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/eval-genius
+rank: 376
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

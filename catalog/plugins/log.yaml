@@ -1,0 +1,18 @@
+name: log
+kind: plugin
+title: /log
+summary: Log work from orchestrated tasks to external project management tools like Linear,
+  Obsidian, Jira, or GitHub Issues.
+category: operations
+tags:
+  - command
+  - orchestration
+source: ./plugins/log
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/orchestration/log.md
+rank: 627
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

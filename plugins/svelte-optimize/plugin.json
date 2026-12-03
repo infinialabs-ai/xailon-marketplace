@@ -1,0 +1,5 @@
+{
+  "name": "svelte-optimize",
+  "version": "1.0.0",
+  "description": "Optimize Svelte/SvelteKit applications for performance, including bundle size reduction, rendering optimization, and loading performance"
+}

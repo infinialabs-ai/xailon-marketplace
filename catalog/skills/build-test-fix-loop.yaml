@@ -1,0 +1,21 @@
+name: build-test-fix-loop
+kind: skill
+title: Build Test Fix Loop
+summary: Builds the next item on the plan, then runs tests, typecheck and lint, feeding every
+  failure back as the next instruction until the build is green.
+category: dev-tools
+tags:
+  - loop
+  - engineering
+  - testing
+  - build
+  - ci
+source: ./plugins/build-test-fix-loop
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/loops/engineering/build-test-fix-loop.md
+rank: 941
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

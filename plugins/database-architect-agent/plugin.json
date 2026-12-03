@@ -1,0 +1,5 @@
+{
+  "name": "database-architect-agent",
+  "version": "1.0.0",
+  "description": "MUST BE USED for any database schema work, including small changes and rushed requests: designing tables for a new feature or app, writing or reviewing"
+}

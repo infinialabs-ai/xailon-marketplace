@@ -1,0 +1,20 @@
+name: post-training-grpo-rl-training
+kind: skill
+title: Post Training Grpo Rl Training
+summary: Expert guidance for GRPO/RL fine-tuning with TRL for reasoning and task-specific model training
+category: ai
+tags:
+  - ai-research
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/post-training-grpo-rl-training
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/post-training-grpo-rl-training
+rank: 132
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

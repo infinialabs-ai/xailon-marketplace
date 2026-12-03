@@ -1,0 +1,21 @@
+name: agile-product-owner
+kind: skill
+title: Agile Product Owner
+summary: Agile product ownership toolkit for Senior Product Owner including INVEST-compliant user
+  story generation, sprint planning, backlog management, and velocity…
+category: marketing
+tags:
+  - business-marketing
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/business-marketing/agile-product-owner
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/business-marketing/agile-product-owner
+rank: 170
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,18 @@
+name: svelte-test
+kind: plugin
+title: /svelte-test
+summary: Create comprehensive tests for Svelte components and SvelteKit routes, including unit
+  tests, component tests, and E2E tests.
+category: web
+tags:
+  - command
+  - svelte
+source: ./plugins/svelte-test
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/svelte/svelte-test.md
+rank: 712
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

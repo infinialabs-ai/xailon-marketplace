@@ -1,0 +1,21 @@
+name: data-feeds
+kind: skill
+title: Data Feeds
+summary: Extract structured data from 40+ websites including Amazon, LinkedIn, Instagram, TikTok,
+  Facebook, YouTube, and more.
+category: web
+tags:
+  - web-data
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/web-data/data-feeds
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/web-data/data-feeds
+rank: 880
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

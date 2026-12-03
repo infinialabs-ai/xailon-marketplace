@@ -1,0 +1,5 @@
+{
+  "name": "supabase-schema-architect",
+  "version": "1.0.0",
+  "description": "MUST BE USED for database work in a Supabase project (a supabase/ folder, @supabase/supabase-js, or the user says Supabase), including small changes and"
+}

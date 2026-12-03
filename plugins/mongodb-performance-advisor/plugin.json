@@ -1,0 +1,5 @@
+{
+  "name": "mongodb-performance-advisor",
+  "version": "1.0.0",
+  "description": "Analyze MongoDB database performance, offer query and index optimization insights and provide actionable recommendations to improve overall usage of the"
+}

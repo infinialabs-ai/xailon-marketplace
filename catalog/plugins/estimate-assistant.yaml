@@ -1,0 +1,18 @@
+name: estimate-assistant
+kind: plugin
+title: /estimate-assistant
+summary: Generate accurate task estimates using historical data, complexity analysis, and team
+  velocity metrics
+category: team
+tags:
+  - command
+  - team
+source: ./plugins/estimate-assistant
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/team/estimate-assistant.md
+rank: 730
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

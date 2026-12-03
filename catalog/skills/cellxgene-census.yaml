@@ -1,0 +1,21 @@
+name: cellxgene-census
+kind: skill
+title: Cellxgene Census
+summary: Query CZ CELLxGENE Census (61M+ cells). Filter by cell type/tissue/disease, retrieve
+  expression data, integrate with scanpy/PyTorch, for population-scale…
+category: research
+tags:
+  - scientific
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/scientific/cellxgene-census
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/cellxgene-census
+rank: 686
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

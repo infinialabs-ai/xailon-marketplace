@@ -1,0 +1,5 @@
+{
+  "name": "git-add-changes",
+  "version": "1.0.0",
+  "description": "Automatically stage changes in git after file modifications for easier commit workflow"
+}

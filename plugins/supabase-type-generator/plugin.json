@@ -1,0 +1,5 @@
+{
+  "name": "supabase-type-generator",
+  "version": "1.0.0",
+  "description": "Generate TypeScript types from Supabase schema with automatic synchronization and validation"
+}

@@ -1,0 +1,18 @@
+name: system-behavior-simulator
+kind: plugin
+title: /system-behavior-simulator
+summary: Simulate system performance under various loads with capacity planning, bottleneck
+  identification, and optimization strategies.
+category: observability
+tags:
+  - command
+  - performance
+source: ./plugins/system-behavior-simulator
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/performance/system-behavior-simulator.md
+rank: 645
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

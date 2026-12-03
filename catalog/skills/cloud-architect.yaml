@@ -1,0 +1,21 @@
+name: cloud-architect
+kind: skill
+title: Cloud Architect
+summary: Expert cloud architect specializing in AWS/Azure/GCP multi-cloud infrastructure design,
+  advanced IaC (Terraform/OpenTofu/CDK), FinOps cost optimization, and…
+category: dev-tools
+tags:
+  - development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/cloud-architect
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/cloud-architect
+rank: 343
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

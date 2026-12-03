@@ -1,0 +1,21 @@
+name: luma-imagegen
+kind: skill
+title: Luma Imagegen
+summary: Use when the user asks to generate images via the Luma AI API (Dream Machine / Photon);
+  collects a prompt and options interactively, then calls the API…
+category: design
+tags:
+  - creative-design
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/creative-design/luma-imagegen
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/creative-design/luma-imagegen
+rank: 258
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

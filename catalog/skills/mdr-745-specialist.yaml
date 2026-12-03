@@ -1,0 +1,20 @@
+name: mdr-745-specialist
+kind: skill
+title: Mdr 745 Specialist
+summary: EU MDR 2017/745 regulation specialist and consultant for medical device requirement management.
+category: communication
+tags:
+  - enterprise-communication
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/enterprise-communication/mdr-745-specialist
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/enterprise-communication/mdr-745-specialist
+rank: 561
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

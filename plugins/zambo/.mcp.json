@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zambo": {
+      "type": "http",
+      "url": "https://zambo.dev/mcp"
+    }
+  }
+}

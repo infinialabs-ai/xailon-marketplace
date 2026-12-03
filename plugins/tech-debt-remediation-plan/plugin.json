@@ -1,0 +1,5 @@
+{
+  "name": "tech-debt-remediation-plan",
+  "version": "1.0.0",
+  "description": "Generate technical debt remediation plans for code, tests, and documentation"
+}

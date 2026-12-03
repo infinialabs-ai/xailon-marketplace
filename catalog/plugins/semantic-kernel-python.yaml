@@ -1,0 +1,17 @@
+name: semantic-kernel-python
+kind: plugin
+title: Semantic Kernel Python
+summary: Create, update, refactor, explain or work with code using the Python version of Semantic Kernel.
+category: dev-tools
+tags:
+  - agent
+  - programming-languages
+source: ./plugins/semantic-kernel-python
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/programming-languages/semantic-kernel-python.md
+rank: 374
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

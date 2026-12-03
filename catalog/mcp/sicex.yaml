@@ -1,0 +1,20 @@
+name: sicex
+kind: mcp
+title: Sicex
+summary: "Sicex MCP — global trade intelligence: search and analyze customs import/export records
+  and maritime shipment data across markets in the Americas, the…"
+category: web
+tags:
+  - mcp
+  - web-data
+source: ./plugins/sicex
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/web-data/sicex.json
+rank: 197
+featured: false
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

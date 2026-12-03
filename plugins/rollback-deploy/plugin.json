@@ -1,0 +1,5 @@
+{
+  "name": "rollback-deploy",
+  "version": "1.0.0",
+  "description": "Rollback deployment to previous version with safety checks, database considerations, and monitoring"
+}

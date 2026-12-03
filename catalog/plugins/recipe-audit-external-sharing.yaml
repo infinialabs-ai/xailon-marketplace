@@ -1,0 +1,17 @@
+name: recipe-audit-external-sharing
+kind: plugin
+title: /recipe-audit-external-sharing
+summary: Find and review Google Drive files shared outside the organization.
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/recipe-audit-external-sharing
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/recipes/recipe-audit-external-sharing.md
+rank: 556
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

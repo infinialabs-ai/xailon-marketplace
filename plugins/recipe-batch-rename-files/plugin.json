@@ -1,0 +1,5 @@
+{
+  "name": "recipe-batch-rename-files",
+  "version": "1.0.0",
+  "description": "Rename multiple Google Drive files matching a pattern to follow a consistent naming convention"
+}

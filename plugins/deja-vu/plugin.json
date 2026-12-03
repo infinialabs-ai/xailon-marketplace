@@ -1,0 +1,5 @@
+{
+  "name": "deja-vu",
+  "version": "1.0.0",
+  "description": "Searches the session history your coding agents already wrote to disk, including sessions from before it was installed: Claude Code, Codex, Cursor and forty"
+}

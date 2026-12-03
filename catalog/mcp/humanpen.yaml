@@ -1,0 +1,20 @@
+name: humanpen
+kind: mcp
+title: Humanpen
+summary: Document-level AI humanizer — rewrite a whole .docx/.pptx, selected passages, or
+  Turnitin/iThenticate-flagged text in place, keeping formatting, tables…
+category: productivity
+tags:
+  - mcp
+  - productivity
+source: ./plugins/humanpen
+license: Apache-2.0
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/productivity/humanpen.json
+rank: 162
+featured: false
+env:
+  HUMANPEN_API_KEY: Humanpen API Key for humanpen.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

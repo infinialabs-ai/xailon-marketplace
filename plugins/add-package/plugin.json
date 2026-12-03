@@ -1,0 +1,5 @@
+{
+  "name": "add-package",
+  "version": "1.0.0",
+  "description": "Add and configure new package to workspace with proper structure and dependencies"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "setup-rate-limiting",
+  "version": "1.0.0",
+  "description": "Implement comprehensive API rate limiting with advanced algorithms and user-specific policies"
+}

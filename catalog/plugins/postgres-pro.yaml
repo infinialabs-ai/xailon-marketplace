@@ -1,0 +1,18 @@
+name: postgres-pro
+kind: plugin
+title: Postgres Pro
+summary: Use when you need to optimize PostgreSQL performance, design high-availability replication,
+  or troubleshoot database issues at scale.
+category: data
+tags:
+  - agent
+  - database
+source: ./plugins/postgres-pro
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/database/postgres-pro.md
+rank: 98
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

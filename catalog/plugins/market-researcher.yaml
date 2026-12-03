@@ -1,0 +1,18 @@
+name: market-researcher
+kind: plugin
+title: Market Researcher
+summary: Use this agent when you need to analyze markets, understand consumer behavior, assess
+  competitive landscapes, and size opportunities to inform business…
+category: marketing
+tags:
+  - agent
+  - business-marketing
+source: ./plugins/market-researcher
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/business-marketing/market-researcher.md
+rank: 35
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

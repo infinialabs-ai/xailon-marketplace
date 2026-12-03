@@ -1,0 +1,5 @@
+{
+  "name": "act",
+  "version": "1.0.0",
+  "description": "Execute GitHub Actions locally using act"
+}

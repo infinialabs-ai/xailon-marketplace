@@ -1,0 +1,21 @@
+name: rex-claude
+kind: skill
+title: Rex Claude
+summary: "Open other Claude Code sessions in Rex terminal panes or tabs and drive them: launch
+  claude in a directory, answer the workspace trust dialog, send prompts…"
+category: productivity
+tags:
+  - productivity
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/productivity/rex-claude
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/productivity/rex-claude
+rank: 651
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

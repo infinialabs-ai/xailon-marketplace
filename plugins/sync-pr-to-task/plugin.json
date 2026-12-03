@@ -1,0 +1,5 @@
+{
+  "name": "sync-pr-to-task",
+  "version": "1.0.0",
+  "description": "Link GitHub pull requests to Linear tasks with automated state synchronization and workflow integration"
+}

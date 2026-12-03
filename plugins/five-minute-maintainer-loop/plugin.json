@@ -1,0 +1,5 @@
+{
+  "name": "five-minute-maintainer-loop",
+  "version": "1.0.0",
+  "description": "Every few minutes while you work, makes one small verified repository improvement — a flaky test, a stale comment, a missing type — one change, one commit"
+}

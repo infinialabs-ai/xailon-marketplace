@@ -1,0 +1,20 @@
+name: simple-notifications
+kind: plugin
+title: Simple Notifications
+summary: Send desktop notifications when Claude Code finishes working or needs user input. Works on
+  macOS and Linux systems.
+category: operations
+tags:
+  - hook
+  - automation
+  - stop
+source: ./plugins/simple-notifications
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/automation/simple-notifications.json
+rank: 788
+featured: false
+notes: "Converted from Claude Code. Not carried over: Notification event (Xailon has none)."
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

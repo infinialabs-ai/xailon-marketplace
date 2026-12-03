@@ -1,0 +1,18 @@
+name: typescript-pro-agent
+kind: plugin
+title: Typescript Pro
+summary: Use when implementing TypeScript code requiring advanced type system patterns, complex
+  generics, type-level programming, or end-to-end type safety across…
+category: dev-tools
+tags:
+  - agent
+  - programming-languages
+source: ./plugins/typescript-pro-agent
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/programming-languages/typescript-pro.md
+rank: 381
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

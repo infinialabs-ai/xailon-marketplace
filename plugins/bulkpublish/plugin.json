@@ -1,0 +1,5 @@
+{
+  "name": "bulkpublish",
+  "version": "1.0.0",
+  "description": "Hosted MCP server for scheduling and publishing social media posts to 15 platforms (X, LinkedIn, Instagram, TikTok, and more)"
+}

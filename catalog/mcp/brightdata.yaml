@@ -1,0 +1,22 @@
+name: brightdata
+kind: mcp
+title: Brightdata
+summary: Bright Data MCP server providing 60+ tools for web search, scraping, structured data
+  extraction, and browser automation across major platforms
+category: web
+tags:
+  - mcp
+  - web-data
+source: ./plugins/brightdata
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/web-data/brightdata.json
+rank: 184
+featured: false
+env:
+  BRIGHTDATA_TOKEN: Value for the token parameter of the brightdata endpoint.
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

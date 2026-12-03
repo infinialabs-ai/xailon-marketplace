@@ -1,0 +1,5 @@
+{
+  "name": "neon-optimization-analyzer",
+  "version": "1.0.0",
+  "description": "Identify and fix slow Postgres queries automatically using Neon's branching workflow"
+}

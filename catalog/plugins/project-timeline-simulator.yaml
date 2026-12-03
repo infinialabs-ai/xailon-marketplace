@@ -1,0 +1,17 @@
+name: project-timeline-simulator
+kind: plugin
+title: /project-timeline-simulator
+summary: Simulate project outcomes with variable modeling, risk assessment, and resource optimization
+category: project-management
+tags:
+  - command
+  - project-management
+source: ./plugins/project-timeline-simulator
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/project-management/project-timeline-simulator.md
+rank: 662
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,24 @@
+name: safety-alignment-llamaguard
+kind: skill
+title: Safety Alignment Llamaguard
+summary: Meta's 7-8B specialized moderation model for LLM input/output filtering.
+category: ai
+tags:
+  - safety-alignment
+  - llamaguard
+  - content-moderation
+  - meta
+  - guardrails
+  - safety-classification
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/safety-alignment-llamaguard
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/safety-alignment-llamaguard
+rank: 161
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

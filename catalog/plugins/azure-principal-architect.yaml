@@ -1,0 +1,18 @@
+name: azure-principal-architect
+kind: plugin
+title: Azure Principal Architect
+summary: Provide expert Azure Principal Architect guidance using Azure Well-Architected Framework
+  principles and Microsoft best practices.
+category: infra
+tags:
+  - agent
+  - devops-infrastructure
+source: ./plugins/azure-principal-architect
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/devops-infrastructure/azure-principal-architect.md
+rank: 175
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

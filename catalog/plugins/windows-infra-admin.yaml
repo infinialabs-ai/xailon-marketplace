@@ -1,0 +1,18 @@
+name: windows-infra-admin
+kind: plugin
+title: Windows Infra Admin
+summary: Use when managing Windows Server infrastructure, Active Directory, DNS, DHCP, and Group
+  Policy configurations, especially for enterprise-scale deployments…
+category: infra
+tags:
+  - agent
+  - devops-infrastructure
+source: ./plugins/windows-infra-admin
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/devops-infrastructure/windows-infra-admin.md
+rank: 208
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

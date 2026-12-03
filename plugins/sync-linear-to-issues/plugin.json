@@ -1,0 +1,5 @@
+{
+  "name": "sync-linear-to-issues",
+  "version": "1.0.0",
+  "description": "Sync Linear tasks to GitHub issues with state mapping and attachment handling"
+}

@@ -1,0 +1,17 @@
+name: neon
+kind: mcp
+title: Neon
+summary: MCP server for interacting with Neon Management API and databases
+category: data
+tags:
+  - mcp
+  - database
+source: ./plugins/neon
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/database/neon.json
+rank: 67
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

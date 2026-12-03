@@ -1,0 +1,17 @@
+name: context-manager
+kind: plugin
+title: Context Manager
+summary: Context management specialist for multi-agent workflows and long-running tasks.
+category: dev-tools
+tags:
+  - agent
+  - development-tools
+source: ./plugins/context-manager
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/development-tools/context-manager.md
+rank: 145
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

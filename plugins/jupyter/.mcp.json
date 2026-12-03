@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "jupyter": {
+      "command": "uvx",
+      "args": [
+        "jupyter-mcp-server@2.2.5"
+      ],
+      "env": {
+        "JUPYTER_URL": "${JUPYTER_URL}",
+        "JUPYTER_TOKEN": "${JUPYTER_TOKEN}"
+      }
+    }
+  }
+}

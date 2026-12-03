@@ -1,0 +1,5 @@
+{
+  "name": "worktree-deliver",
+  "version": "1.0.0",
+  "description": "Commit, push, and create PR from the current worktree"
+}

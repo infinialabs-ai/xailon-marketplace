@@ -1,0 +1,17 @@
+name: supabase-realtime-optimizer
+kind: plugin
+title: Supabase Realtime Optimizer
+summary: Supabase realtime performance specialist.
+category: dev-tools
+tags:
+  - agent
+  - realtime
+source: ./plugins/supabase-realtime-optimizer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/realtime/supabase-realtime-optimizer.md
+rank: 383
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

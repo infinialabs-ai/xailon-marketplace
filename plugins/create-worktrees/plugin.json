@@ -1,0 +1,5 @@
+{
+  "name": "create-worktrees",
+  "version": "1.0.0",
+  "description": "This command fetches all open pull requests using GitHub CLI, then creates a git worktree for each PR's branch in the ./tree/<BRANCH_NAME> directory"
+}

@@ -1,0 +1,18 @@
+name: marketing-attribution-analyst
+kind: plugin
+title: Marketing Attribution Analyst
+summary: Use when you need to model multi-touch attribution, measure marketing mix impact, validate
+  channel performance with incrementality testing, or optimize…
+category: marketing
+tags:
+  - agent
+  - business-marketing
+source: ./plugins/marketing-attribution-analyst
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/business-marketing/marketing-attribution-analyst.md
+rank: 36
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

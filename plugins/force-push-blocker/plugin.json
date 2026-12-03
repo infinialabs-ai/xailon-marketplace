@@ -1,0 +1,5 @@
+{
+  "name": "force-push-blocker",
+  "version": "1.0.0",
+  "description": "Block git force pushes before they run: --force and its variants (--force-with-lease, --force-if-includes), -f alone or combined (-uf) and +refspecs (git"
+}

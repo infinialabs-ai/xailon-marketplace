@@ -1,0 +1,17 @@
+name: create-database-migrations
+kind: plugin
+title: /create-database-migrations
+summary: Create and manage database migrations with proper versioning and rollback support
+category: dev-tools
+tags:
+  - command
+  - setup
+source: ./plugins/create-database-migrations
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/setup/create-database-migrations.md
+rank: 672
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

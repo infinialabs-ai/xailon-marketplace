@@ -1,0 +1,21 @@
+name: production-error-sweep-loop
+kind: skill
+title: Production Error Sweep Loop
+summary: Triages production errors, finds the root cause, ships a verified fix, and repeats until
+  the error budget is clean.
+category: dev-tools
+tags:
+  - loop
+  - engineering
+  - debugging
+  - incidents
+  - reliability
+source: ./plugins/production-error-sweep-loop
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/loops/engineering/production-error-sweep-loop.md
+rank: 948
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

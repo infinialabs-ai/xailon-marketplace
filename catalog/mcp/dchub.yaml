@@ -1,0 +1,20 @@
+name: dchub
+kind: mcp
+title: Dchub
+summary: "DC Hub remote MCP server (Streamable HTTP): the orchestration layer for data center and
+  energy intelligence."
+category: research
+tags:
+  - mcp
+  - research
+source: ./plugins/dchub
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/research/dchub.json
+rank: 173
+featured: false
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

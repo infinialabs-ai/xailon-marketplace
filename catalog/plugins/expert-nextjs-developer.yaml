@@ -1,0 +1,18 @@
+name: expert-nextjs-developer
+kind: plugin
+title: Expert Nextjs Developer
+summary: Expert Next.js 16 developer specializing in App Router, Server Components, Cache
+  Components, Turbopack, and modern React patterns with TypeScript
+category: web
+tags:
+  - agent
+  - web-tools
+source: ./plugins/expert-nextjs-developer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/web-tools/expert-nextjs-developer.md
+rank: 418
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,20 @@
+name: quality-manager-qms-iso13485
+kind: skill
+title: Quality Manager Qms Iso13485
+summary: ISO 13485 Quality Management System specialist for medical device companies.
+category: communication
+tags:
+  - enterprise-communication
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/enterprise-communication/quality-manager-qms-iso13485
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/enterprise-communication/quality-manager-qms-iso13485
+rank: 566
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

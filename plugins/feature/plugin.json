@@ -1,0 +1,5 @@
+{
+  "name": "feature",
+  "version": "1.0.0",
+  "description": "Create a new Git Flow feature branch from develop with proper naming and tracking"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "dependency-mapper",
+  "version": "1.0.0",
+  "description": "Map project and task dependencies with critical path analysis and circular dependency detection"
+}

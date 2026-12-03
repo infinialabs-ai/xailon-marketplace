@@ -1,0 +1,20 @@
+name: lurkapi
+kind: mcp
+title: Lurkapi
+summary: "Remote MCP server and API for public social media data: profiles, posts, comments, video
+  transcripts and Meta, Google, TikTok and LinkedIn ad library…"
+category: web
+tags:
+  - mcp
+  - web-data
+source: ./plugins/lurkapi
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/web-data/lurkapi.json
+rank: 193
+featured: false
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,18 @@
+name: setup-monorepo
+kind: plugin
+title: /setup-monorepo
+summary: Configure monorepo project structure with comprehensive workspace management and build
+  orchestration
+category: dev-tools
+tags:
+  - command
+  - setup
+source: ./plugins/setup-monorepo
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/setup/setup-monorepo.md
+rank: 683
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

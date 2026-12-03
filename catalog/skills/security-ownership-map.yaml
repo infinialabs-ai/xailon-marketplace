@@ -1,0 +1,21 @@
+name: security-ownership-map
+kind: skill
+title: Security Ownership Map
+summary: Analyze git repositories to build a security ownership topology (people-to-file), compute
+  bus factor and sensitive-code ownership, and export CSV/JSON for…
+category: security
+tags:
+  - security
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/security/security-ownership-map
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: Apache-2.0
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/security/security-ownership-map
+rank: 837
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

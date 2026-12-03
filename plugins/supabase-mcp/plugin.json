@@ -1,0 +1,5 @@
+{
+  "name": "supabase-mcp",
+  "version": "1.0.0",
+  "description": "Connect your Claude Code to Supabase using MCP"
+}

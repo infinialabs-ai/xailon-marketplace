@@ -1,0 +1,17 @@
+name: gws-modelarmor-create-template
+kind: plugin
+title: /gws-modelarmor-create-template
+summary: "Google Model Armor: Create a new Model Armor template."
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/gws-modelarmor-create-template
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/gws-modelarmor-create-template.md
+rank: 527
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

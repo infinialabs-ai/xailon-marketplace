@@ -1,0 +1,5 @@
+{
+  "name": "azure-iac-generator",
+  "version": "1.0.0",
+  "description": "Central hub for generating Infrastructure as Code (Bicep, ARM, Terraform, Pulumi) with format-specific validation and best practices"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "setup-monitoring-observability",
+  "version": "1.0.0",
+  "description": "Setup comprehensive monitoring and observability with metrics, logging, tracing, and alerting"
+}

@@ -1,0 +1,18 @@
+name: compliance-auditor
+kind: plugin
+title: Compliance Auditor
+summary: Use this agent when you need to achieve regulatory compliance, implement compliance
+  controls, or prepare for audits across frameworks like GDPR, HIPAA, PCI…
+category: security
+tags:
+  - agent
+  - security
+source: ./plugins/compliance-auditor
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/security/compliance-auditor.md
+rank: 389
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

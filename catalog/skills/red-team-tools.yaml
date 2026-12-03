@@ -1,0 +1,21 @@
+name: red-team-tools
+kind: skill
+title: Red Team Tools
+summary: This skill should be used when the user asks to "follow red team methodology", "perform bug
+  bounty hunting", "automate reconnaissance", "hunt for XSS…
+category: security
+tags:
+  - security
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/security/red-team-tools
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/security/red-team-tools
+rank: 831
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

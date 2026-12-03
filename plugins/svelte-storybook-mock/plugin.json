@@ -1,0 +1,5 @@
+{
+  "name": "svelte-storybook-mock",
+  "version": "1.0.0",
+  "description": "Mock SvelteKit modules and functionality in Storybook stories for isolated component development"
+}

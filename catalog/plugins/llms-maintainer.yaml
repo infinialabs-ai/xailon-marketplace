@@ -1,0 +1,17 @@
+name: llms-maintainer
+kind: plugin
+title: LLMS Maintainer
+summary: LLMs.txt roadmap file generator and maintainer for AI Engine Optimization (AEO).
+category: ai
+tags:
+  - agent
+  - ai-specialists
+source: ./plugins/llms-maintainer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/ai-specialists/llms-maintainer.md
+rank: 13
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

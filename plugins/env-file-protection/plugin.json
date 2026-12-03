@@ -1,0 +1,5 @@
+{
+  "name": "env-file-protection",
+  "version": "1.0.0",
+  "description": "Prevent writing to .env files using the if condition for lightweight filtering"
+}

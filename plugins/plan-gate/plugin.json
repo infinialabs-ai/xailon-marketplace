@@ -1,0 +1,5 @@
+{
+  "name": "plan-gate",
+  "version": "1.0.0",
+  "description": "Planning gate that warns when editing production code without an approved specification"
+}

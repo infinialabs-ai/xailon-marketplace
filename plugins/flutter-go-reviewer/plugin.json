@@ -1,0 +1,5 @@
+{
+  "name": "flutter-go-reviewer",
+  "version": "1.0.0",
+  "description": "Use this agent when you need to review code changes in a pull request or after writing/modifying code"
+}

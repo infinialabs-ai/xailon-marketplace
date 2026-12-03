@@ -1,0 +1,5 @@
+{
+  "name": "commit-orchestration-command",
+  "version": "1.0.0",
+  "description": "Create git commits aligned with task completion, maintaining clean version control synchronized with task progress"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "npmscan",
+  "version": "1.0.0",
+  "description": "npmscan remote MCP server (streamable HTTP, read-only, no account or API key)"
+}

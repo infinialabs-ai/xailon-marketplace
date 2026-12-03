@@ -1,0 +1,5 @@
+{
+  "name": "feraterra",
+  "version": "1.0.0",
+  "description": "Free public read-only remote Streamable HTTP MCP server for FeraTerra (Arena Exchange): inspect Spot, Perpetual, FormulaPerp, BoundedClaim, and SpreadBook"
+}

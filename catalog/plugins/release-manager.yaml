@@ -1,0 +1,18 @@
+name: release-manager
+kind: plugin
+title: Release Manager
+summary: "Use this agent when you need to plan and coordinate a software release: cut a release
+  branch, audit what is shipping, write release notes, version and tag…"
+category: dev-tools
+tags:
+  - agent
+  - development-team
+source: ./plugins/release-manager
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/development-team/release-manager.md
+rank: 128
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

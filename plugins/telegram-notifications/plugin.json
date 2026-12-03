@@ -1,0 +1,5 @@
+{
+  "name": "telegram-notifications",
+  "version": "1.0.0",
+  "description": "Send Telegram notifications when Claude Code finishes working"
+}

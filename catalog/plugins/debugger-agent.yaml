@@ -1,0 +1,18 @@
+name: debugger-agent
+kind: plugin
+title: Debugger
+summary: "Use this agent when you need to diagnose and fix bugs, identify root causes of failures,
+  or analyze error logs and stack traces to resolve issues. Specifically:"
+category: dev-tools
+tags:
+  - agent
+  - development-tools
+source: ./plugins/debugger-agent
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/development-tools/debugger.md
+rank: 146
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

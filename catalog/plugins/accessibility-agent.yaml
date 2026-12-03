@@ -1,0 +1,17 @@
+name: accessibility-agent
+kind: plugin
+title: Accessibility
+summary: Expert assistant for web accessibility (WCAG 2.1/2.2), inclusive UX, and a11y testing
+category: web
+tags:
+  - agent
+  - web-tools
+source: ./plugins/accessibility-agent
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/web-tools/accessibility.md
+rank: 415
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,21 @@
+name: notion-spec-to-implementation-productivity
+kind: skill
+title: Notion Spec To Implementation
+summary: Turn Notion specs into implementation plans, tasks, and progress tracking; use when
+  implementing PRDs/feature specs and creating Notion plans + tasks from them.
+category: productivity
+tags:
+  - productivity
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/productivity/notion-spec-to-implementation
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/productivity/notion-spec-to-implementation
+rank: 633
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

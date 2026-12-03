@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "dbhub": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@bytebase/dbhub@1.6.0"
+      ],
+      "env": {
+        "DATABASE_DSN": "${DATABASE_DSN}"
+      }
+    }
+  }
+}

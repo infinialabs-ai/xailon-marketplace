@@ -1,0 +1,17 @@
+name: devops-troubleshooter
+kind: plugin
+title: DEVOPS Troubleshooter
+summary: Production troubleshooting and incident response specialist.
+category: infra
+tags:
+  - agent
+  - devops-infrastructure
+source: ./plugins/devops-troubleshooter
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/devops-infrastructure/devops-troubleshooter.md
+rank: 186
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

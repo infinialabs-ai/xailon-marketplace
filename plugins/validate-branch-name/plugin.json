@@ -1,0 +1,5 @@
+{
+  "name": "validate-branch-name",
+  "version": "1.0.0",
+  "description": "Validate Git Flow branch naming conventions before checkout"
+}

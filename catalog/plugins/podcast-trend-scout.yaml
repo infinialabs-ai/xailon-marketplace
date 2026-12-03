@@ -1,0 +1,18 @@
+name: podcast-trend-scout
+kind: plugin
+title: Podcast Trend Scout
+summary: Podcast trend analysis specialist. Use PROACTIVELY for identifying emerging tech topics,
+  breaking developments, and timely content suggestions for podcast…
+category: content
+tags:
+  - agent
+  - podcast-creator-team
+source: ./plugins/podcast-trend-scout
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/podcast-creator-team/podcast-trend-scout.md
+rank: 329
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

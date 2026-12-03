@@ -1,0 +1,17 @@
+name: engineering-corpus-mcp
+kind: mcp
+title: Engineering Corpus MCP
+summary: Local MCP server with seven read-only research agents over the public GitHub repos you choose.
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/engineering-corpus-mcp
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/engineering-corpus-mcp.json
+rank: 89
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,18 @@
+name: prompt-engineer-agent
+kind: plugin
+title: Prompt Engineer
+summary: "Use this agent when you need to design, optimize, test, or evaluate prompts for Claude (or
+  other LLMs) in production systems. Specifically:"
+category: ai
+tags:
+  - agent
+  - ai-specialists
+source: ./plugins/prompt-engineer-agent
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/ai-specialists/prompt-engineer.md
+rank: 15
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

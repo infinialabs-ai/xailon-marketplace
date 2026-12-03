@@ -1,0 +1,5 @@
+{
+  "name": "start",
+  "version": "1.0.0",
+  "description": "Initiates the task orchestration workflow using the three-agent system (task-orchestrator, task-decomposer, and dependency-analyzer) to create a"
+}

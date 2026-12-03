@@ -1,0 +1,18 @@
+name: sync
+kind: plugin
+title: /sync
+summary: Synchronize task status with git commits, ensuring consistency between version control and
+  task tracking.
+category: operations
+tags:
+  - command
+  - orchestration
+source: ./plugins/sync
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/orchestration/sync.md
+rank: 635
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

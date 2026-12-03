@@ -1,0 +1,17 @@
+name: recipe-bulk-download-folder
+kind: plugin
+title: /recipe-bulk-download-folder
+summary: List and download all files from a Google Drive folder.
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/recipe-bulk-download-folder
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/recipes/recipe-bulk-download-folder.md
+rank: 562
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

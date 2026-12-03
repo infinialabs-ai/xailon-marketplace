@@ -1,0 +1,5 @@
+{
+  "name": "bicep-implement",
+  "version": "1.0.0",
+  "description": "Act as an Azure Bicep Infrastructure as Code coding specialist that creates Bicep templates"
+}

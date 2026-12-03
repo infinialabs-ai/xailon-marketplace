@@ -1,0 +1,17 @@
+name: supabase-migration-assistant
+kind: plugin
+title: /supabase-migration-assistant
+summary: Generate and manage Supabase database migrations with automated testing and validation
+category: data
+tags:
+  - command
+  - database
+source: ./plugins/supabase-migration-assistant
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/database/supabase-migration-assistant.md
+rank: 442
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

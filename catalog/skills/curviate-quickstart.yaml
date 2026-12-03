@@ -1,0 +1,21 @@
+name: curviate-quickstart
+kind: skill
+title: Curviate Quickstart
+summary: "The first run: install the Curviate CLI, authenticate this machine with `curviate setup`,
+  confirm with `curviate doctor`, connect a LinkedIn account, and…"
+category: marketing
+tags:
+  - curviate
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/curviate/curviate-quickstart
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/curviate/curviate-quickstart
+rank: 281
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

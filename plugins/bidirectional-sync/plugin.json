@@ -1,0 +1,5 @@
+{
+  "name": "bidirectional-sync",
+  "version": "1.0.0",
+  "description": "Enable comprehensive bidirectional GitHub-Linear synchronization with conflict resolution"
+}

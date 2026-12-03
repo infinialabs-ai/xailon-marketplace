@@ -1,0 +1,5 @@
+{
+  "name": "sync",
+  "version": "1.0.0",
+  "description": "Synchronize task status with git commits, ensuring consistency between version control and task tracking"
+}

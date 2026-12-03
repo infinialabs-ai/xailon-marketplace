@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "codacy": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@codacy/codacy-mcp@0.7.2"
+      ],
+      "env": {
+        "CODACY_ACCOUNT_TOKEN": "${CODACY_ACCOUNT_TOKEN}"
+      }
+    }
+  }
+}

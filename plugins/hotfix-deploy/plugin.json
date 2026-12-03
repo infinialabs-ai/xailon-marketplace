@@ -1,0 +1,5 @@
+{
+  "name": "hotfix-deploy",
+  "version": "1.0.0",
+  "description": "Deploy critical hotfixes with emergency procedures, validation, and rollback capabilities"
+}

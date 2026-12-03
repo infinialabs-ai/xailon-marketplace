@@ -1,0 +1,21 @@
+name: mlops-weights-and-biases
+kind: skill
+title: Mlops Weights And Biases
+summary: Track ML experiments with automatic logging, visualize training in real-time, optimize
+  hyperparameters with sweeps, and manage model registry with W&B -…
+category: ai
+tags:
+  - ai-research
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/mlops-weights-and-biases
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/mlops-weights-and-biases
+rank: 108
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

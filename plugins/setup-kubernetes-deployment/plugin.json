@@ -1,0 +1,5 @@
+{
+  "name": "setup-kubernetes-deployment",
+  "version": "1.0.0",
+  "description": "Configure comprehensive Kubernetes deployment with manifests, security, scaling, and production best practices"
+}

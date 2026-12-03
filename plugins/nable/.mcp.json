@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "nable": {
+      "command": "uvx",
+      "args": [
+        "nable@0.1.6"
+      ]
+    }
+  }
+}

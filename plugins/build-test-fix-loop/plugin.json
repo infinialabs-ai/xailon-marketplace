@@ -1,0 +1,5 @@
+{
+  "name": "build-test-fix-loop",
+  "version": "1.0.0",
+  "description": "Builds the next item on the plan, then runs tests, typecheck and lint, feeding every failure back as the next instruction until the build is green"
+}

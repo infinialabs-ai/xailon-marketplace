@@ -1,0 +1,5 @@
+{
+  "name": "ruby-mcp-expert",
+  "version": "1.0.0",
+  "description": "Expert assistance for building Model Context Protocol servers in Ruby using the official MCP Ruby SDK gem with Rails integration"
+}

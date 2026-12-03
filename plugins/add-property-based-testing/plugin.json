@@ -1,0 +1,5 @@
+{
+  "name": "add-property-based-testing",
+  "version": "1.0.0",
+  "description": "Implement property-based testing with framework selection and invariant identification"
+}

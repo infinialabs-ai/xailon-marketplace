@@ -1,0 +1,20 @@
+name: apify-mcp
+kind: mcp
+title: Apify
+summary: Extract data from social media, search engines, maps, and e-commerce sites using Apify's
+  ready-made scrapers and actors via MCP.
+category: web
+tags:
+  - mcp
+  - web-data
+source: ./plugins/apify-mcp
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/web-data/apify.json
+rank: 183
+featured: false
+env:
+  APIFY_TOKEN: Apify Token for apify.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

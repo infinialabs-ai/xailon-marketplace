@@ -1,0 +1,21 @@
+name: content-research-writer
+kind: skill
+title: Content Research Writer
+summary: Assists in writing high-quality content by conducting research, adding citations, improving
+  hooks, iterating on outlines, and providing real-time feedback…
+category: marketing
+tags:
+  - business-marketing
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/business-marketing/content-research-writer
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/business-marketing/content-research-writer
+rank: 183
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,17 @@
+name: recipe-reschedule-meeting
+kind: plugin
+title: /recipe-reschedule-meeting
+summary: Move a Google Calendar event to a new time and automatically notify all attendees.
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/recipe-reschedule-meeting
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/recipes/recipe-reschedule-meeting.md
+rank: 590
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

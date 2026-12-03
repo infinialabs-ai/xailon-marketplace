@@ -1,0 +1,5 @@
+{
+  "name": "human-approval-loop",
+  "version": "1.0.0",
+  "description": "Runs the task, then pauses and sends you approve / revise / skip before anything ships — human review as a first-class queue where the stop condition is"
+}

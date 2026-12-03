@@ -1,0 +1,17 @@
+name: recipe-share-doc-and-notify
+kind: plugin
+title: /recipe-share-doc-and-notify
+summary: Share a Google Docs document with edit access and email collaborators the link.
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/recipe-share-doc-and-notify
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/recipes/recipe-share-doc-and-notify.md
+rank: 599
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

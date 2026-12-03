@@ -1,0 +1,18 @@
+name: supabase-schema-architect
+kind: plugin
+title: Supabase Schema Architect
+summary: MUST BE USED for database work in a Supabase project (a supabase/ folder,
+  @supabase/supabase-js, or the user says Supabase), including small changes and…
+category: data
+tags:
+  - agent
+  - database
+source: ./plugins/supabase-schema-architect
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/database/supabase-schema-architect.md
+rank: 100
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

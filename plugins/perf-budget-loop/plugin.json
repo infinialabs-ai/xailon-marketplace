@@ -1,0 +1,5 @@
+{
+  "name": "perf-budget-loop",
+  "version": "1.0.0",
+  "description": "Profiles and optimizes the app pass after pass until it consistently meets a defined performance budget"
+}

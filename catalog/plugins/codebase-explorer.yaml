@@ -1,0 +1,17 @@
+name: codebase-explorer
+kind: plugin
+title: Codebase Explorer
+summary: Deep-dive analysis of unfamiliar codebases.
+category: dev-tools
+tags:
+  - agent
+  - development-tools
+source: ./plugins/codebase-explorer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/development-tools/codebase-explorer.md
+rank: 142
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

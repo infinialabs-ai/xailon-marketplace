@@ -1,0 +1,20 @@
+name: launchdarkly
+kind: mcp
+title: Launchdarkly
+summary: Official LaunchDarkly MCP Server for feature flag management and experimentation.
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/launchdarkly
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/launchdarkly.json
+rank: 100
+featured: false
+env:
+  LAUNCHDARKLY_API_KEY: "Value passed as --api-key to launchdarkly (upstream example:
+    api-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx)."
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

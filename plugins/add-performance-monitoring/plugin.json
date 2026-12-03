@@ -1,0 +1,5 @@
+{
+  "name": "add-performance-monitoring",
+  "version": "1.0.0",
+  "description": "Setup comprehensive application performance monitoring with metrics, alerting, and observability"
+}

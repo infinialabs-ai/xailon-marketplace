@@ -1,0 +1,17 @@
+name: nextjs-api-tester
+kind: plugin
+title: /nextjs-api-tester
+summary: Test and validate Next.js API routes with comprehensive test scenarios
+category: web
+tags:
+  - command
+  - nextjs-vercel
+source: ./plugins/nextjs-api-tester
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/nextjs-vercel/nextjs-api-tester.md
+rank: 611
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

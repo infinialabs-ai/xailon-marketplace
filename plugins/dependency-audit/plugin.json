@@ -1,0 +1,5 @@
+{
+  "name": "dependency-audit",
+  "version": "1.0.0",
+  "description": "Audit dependencies for security vulnerabilities, license compliance, and update recommendations"
+}

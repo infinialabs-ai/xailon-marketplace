@@ -1,0 +1,5 @@
+{
+  "name": "recipe-create-classroom-course",
+  "version": "1.0.0",
+  "description": "Create a Google Classroom course and invite students"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "cross-reference-manager",
+  "version": "1.0.0",
+  "description": "Manage cross-platform reference links between GitHub and Linear with integrity checking"
+}

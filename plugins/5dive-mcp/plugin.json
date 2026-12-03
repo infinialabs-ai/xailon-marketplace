@@ -1,0 +1,5 @@
+{
+  "name": "5dive-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (stdio) server for 5dive. Exposes the 5dive agent-fleet CLI (tasks, agents, digest) as MCP tools"
+}

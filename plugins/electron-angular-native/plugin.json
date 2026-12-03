@@ -1,0 +1,5 @@
+{
+  "name": "electron-angular-native",
+  "version": "1.0.0",
+  "description": "Code Review Mode tailored for Electron app with Node.js backend (main), Angular frontend (render), and native integration layer (e.g., AppleScript, shell"
+}

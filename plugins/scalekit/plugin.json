@@ -1,0 +1,5 @@
+{
+  "name": "scalekit",
+  "version": "1.0.0",
+  "description": "Hosted Scalekit MCP server for managing auth for AI agents and MCP servers: environments, organizations, users, OIDC connections, roles, scopes, and MCP"
+}

@@ -1,0 +1,19 @@
+name: test-runner-hook
+kind: plugin
+title: Test Runner
+summary: Automatically run relevant tests after code changes. Detects test files and runs
+  appropriate test commands based on file extensions and project structure.
+category: testing
+tags:
+  - hook
+  - testing
+  - posttooluse
+source: ./plugins/test-runner-hook
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/testing/test-runner.json
+rank: 840
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

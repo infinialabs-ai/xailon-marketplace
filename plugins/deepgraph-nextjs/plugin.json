@@ -1,0 +1,5 @@
+{
+  "name": "deepgraph-nextjs",
+  "version": "1.0.0",
+  "description": "Deep code analysis and visualization for Next.js projects. Understand component relationships, dependencies, and architecture patterns"
+}

@@ -239,6 +239,9 @@ main { padding-bottom: 24px; }
 .stamp--runs { color: var(--accent-deep); background: var(--lavender); }
 .stamp--safe { color: var(--safe); background: var(--safe-soft); }
 .stamp--plain { color: var(--body); background: var(--bg-cream); }
+.stamp--scan { color: var(--safe); background: var(--safe-soft); border: 1px solid currentColor; }
+.stamp--flag { color: var(--accent-deep); background: var(--bg-cream); border: 1px dashed currentColor; }
+.row__kind { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
 
 /* Controls */
 
@@ -725,3 +728,27 @@ pre.snippet {
   .system > summary { grid-template-columns: minmax(0, 1fr) auto; }
   .system__pkgs { grid-column: 1 / -1; justify-content: flex-start; }
 }
+
+/* SkillSpector risk notice */
+.stamp--danger { color: #fff; background: #b42318; }
+.risk { border: 1px solid var(--accent-deep); border-radius: 12px; padding: 16px 18px; background: var(--bg-cream); }
+.risk--high { border-color: #b42318; border-width: 2px; }
+.risk--high h3 { color: #b42318; }
+.risk h4 { margin: 16px 0 6px; font-size: 0.95em; }
+.risk__lead { margin-top: 6px; }
+.risk__intent { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; margin: 12px 0 0; }
+.risk__intent dt { font-weight: 600; }
+.risk__intent dd { margin: 0; }
+.risk__families, .risk__checklist { margin: 0; padding-left: 18px; display: grid; gap: 8px; }
+.risk__findings { margin: 6px 0 0; padding-left: 16px; display: grid; gap: 4px; font-size: 0.92em; overflow-wrap: anywhere; }
+.risk__risk { margin: 4px 0 0; }
+.risk__risk span { font-weight: 600; }
+.risk__ack { display: flex; gap: 8px; align-items: flex-start; margin-top: 14px; font-weight: 600; cursor: pointer; }
+.sev { font-size: 0.75em; font-weight: 700; padding: 1px 6px; border-radius: 4px; background: var(--bg-cream); border: 1px solid currentColor; }
+.sev--critical, .sev--high { color: #b42318; }
+.sev--medium { color: #b54708; }
+.sev--low, .sev--info { color: var(--body); }
+.install--gated .steps { display: none; }
+.install__gate { color: var(--body); font-style: italic; }
+.install--gated .install__gate { display: block; }
+[data-install]:not(.install--gated) .install__gate { display: none; }

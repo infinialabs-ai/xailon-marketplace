@@ -1,0 +1,21 @@
+name: five-whys
+kind: skill
+title: Five Whys
+summary: 'Use for the 5 Whys, or when the user wants the root cause of a failure: "why did this
+  happen?", "this keeps breaking", "write the postmortem", "find the…'
+category: productivity
+tags:
+  - productivity
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/productivity/five-whys
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/productivity/five-whys
+rank: 620
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

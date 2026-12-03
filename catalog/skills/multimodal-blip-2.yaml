@@ -1,0 +1,20 @@
+name: multimodal-blip-2
+kind: skill
+title: Multimodal Blip 2
+summary: Vision-language pre-training framework bridging frozen image encoders and LLMs.
+category: ai
+tags:
+  - ai-research
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/multimodal-blip-2
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/multimodal-blip-2
+rank: 115
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

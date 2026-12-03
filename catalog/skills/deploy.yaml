@@ -1,0 +1,20 @@
+name: deploy
+kind: skill
+title: Railway Deploy
+summary: Deploy code to Railway using "railway up".
+category: infra
+tags:
+  - railway
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/railway/deploy
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/railway/deploy
+rank: 663
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

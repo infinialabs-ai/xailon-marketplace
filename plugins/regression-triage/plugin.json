@@ -1,0 +1,5 @@
+{
+  "name": "regression-triage",
+  "version": "1.0.0",
+  "description": "Triage a regression by comparing the failing path against the last known good commit"
+}

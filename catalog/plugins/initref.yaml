@@ -1,0 +1,17 @@
+name: initref
+kind: plugin
+title: /initref
+summary: Build reference docs in /ref summarizing the implementation details of this project
+category: dev-tools
+tags:
+  - command
+  - utilities
+source: ./plugins/initref
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/utilities/initref.md
+rank: 774
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

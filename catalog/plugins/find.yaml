@@ -1,0 +1,17 @@
+name: find
+kind: plugin
+title: /find
+summary: Search and locate tasks across all orchestrations using various criteria.
+category: operations
+tags:
+  - command
+  - orchestration
+source: ./plugins/find
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/orchestration/find.md
+rank: 626
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

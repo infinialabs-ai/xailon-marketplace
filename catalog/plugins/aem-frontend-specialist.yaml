@@ -1,0 +1,18 @@
+name: aem-frontend-specialist
+kind: plugin
+title: Aem Frontend Specialist
+summary: Expert assistant for developing AEM components using HTL, Tailwind CSS, and Figma-to-code
+  workflows with design system integration
+category: web
+tags:
+  - agent
+  - web-tools
+source: ./plugins/aem-frontend-specialist
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/web-tools/aem-frontend-specialist.md
+rank: 416
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,21 @@
+name: doc-chaser-lite
+kind: skill
+title: Doc Chaser Lite
+summary: Free lite skill — drafts one friendly (level-1) client document-request email for a single
+  tax client from a short brief plus the practice profile.
+category: productivity
+tags:
+  - productivity
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/productivity/doc-chaser-lite
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/productivity/doc-chaser-lite
+rank: 615
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

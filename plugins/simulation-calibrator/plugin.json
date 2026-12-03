@@ -1,0 +1,5 @@
+{
+  "name": "simulation-calibrator",
+  "version": "1.0.0",
+  "description": "Calibrate simulation accuracy with systematic validation, bias detection, and continuous improvement"
+}

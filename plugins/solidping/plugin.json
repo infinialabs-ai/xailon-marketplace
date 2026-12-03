@@ -1,0 +1,5 @@
+{
+  "name": "solidping",
+  "version": "1.0.0",
+  "description": "SolidPing uptime monitoring: list and create checks across 40+ check types (HTTP, DNS, TCP, SSL, databases, queues, heartbeats), read results and incidents"
+}

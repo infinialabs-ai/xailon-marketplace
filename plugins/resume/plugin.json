@@ -1,0 +1,5 @@
+{
+  "name": "resume",
+  "version": "1.0.0",
+  "description": "Resume work on existing task orchestrations after session loss or context switch"
+}

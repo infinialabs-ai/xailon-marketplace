@@ -1,0 +1,18 @@
+name: test-runner
+kind: plugin
+title: Test Runner
+summary: Executes a project's test suite, analyzes failures, and diagnoses root causes with concrete
+  fix recommendations.
+category: dev-tools
+tags:
+  - agent
+  - development-team
+source: ./plugins/test-runner
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/development-team/test-runner.md
+rank: 131
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

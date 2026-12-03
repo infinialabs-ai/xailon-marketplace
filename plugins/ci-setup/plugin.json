@@ -1,0 +1,5 @@
+{
+  "name": "ci-setup",
+  "version": "1.0.0",
+  "description": "Setup comprehensive CI/CD pipeline with automated testing, building, and deployment"
+}

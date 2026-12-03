@@ -1,0 +1,18 @@
+name: slack-expert
+kind: plugin
+title: Slack Expert
+summary: Use this agent when developing Slack applications, implementing Slack API integrations, or
+  reviewing Slack bot code for security and best practices.
+category: dev-tools
+tags:
+  - agent
+  - development-tools
+source: ./plugins/slack-expert
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/development-tools/slack-expert.md
+rank: 162
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

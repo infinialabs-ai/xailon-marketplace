@@ -1,0 +1,18 @@
+name: plan-gate
+kind: plugin
+title: Plan Gate
+summary: Planning gate that warns when editing production code without an approved specification.
+category: testing
+tags:
+  - hook
+  - quality-gates
+  - pretooluse
+source: ./plugins/plan-gate
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/quality-gates/plan-gate.json
+rank: 828
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

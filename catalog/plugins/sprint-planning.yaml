@@ -1,0 +1,17 @@
+name: sprint-planning
+kind: plugin
+title: /sprint-planning
+summary: Plan and organize sprint workflows with Linear integration and capacity analysis
+category: team
+tags:
+  - command
+  - team
+source: ./plugins/sprint-planning
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/team/sprint-planning.md
+rank: 736
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

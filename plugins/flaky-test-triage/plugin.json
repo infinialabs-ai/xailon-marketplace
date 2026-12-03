@@ -1,0 +1,5 @@
+{
+  "name": "flaky-test-triage",
+  "version": "1.0.0",
+  "description": "Detect, isolate, and remediate non-deterministic or flaky tests through stress-repetition and root-cause analysis"
+}

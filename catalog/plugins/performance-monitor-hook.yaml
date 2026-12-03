@@ -1,0 +1,20 @@
+name: performance-monitor-hook
+kind: plugin
+title: Performance Monitor
+summary: Monitor system performance during Claude Code operations. Tracks CPU, memory usage, and
+  execution time for performance optimization.
+category: observability
+tags:
+  - hook
+  - performance
+  - pretooluse
+  - posttooluse
+source: ./plugins/performance-monitor-hook
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/performance/performance-monitor.json
+rank: 819
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

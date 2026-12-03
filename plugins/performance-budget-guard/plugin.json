@@ -1,0 +1,5 @@
+{
+  "name": "performance-budget-guard",
+  "version": "1.0.0",
+  "description": "Monitor bundle size and Core Web Vitals metrics during development, blocking deployments that exceed performance budgets with detailed reports"
+}

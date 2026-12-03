@@ -1,0 +1,17 @@
+name: recipe-post-mortem-setup
+kind: plugin
+title: /recipe-post-mortem-setup
+summary: Create a Google Docs post-mortem, schedule a Google Calendar review, and notify via Chat.
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/recipe-post-mortem-setup
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/recipes/recipe-post-mortem-setup.md
+rank: 589
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

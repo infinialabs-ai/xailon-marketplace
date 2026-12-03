@@ -1,0 +1,5 @@
+{
+  "name": "github-issues-command",
+  "version": "1.0.0",
+  "description": "Create, update, and manage GitHub issues using MCP tools"
+}

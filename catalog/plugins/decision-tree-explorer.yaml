@@ -1,0 +1,18 @@
+name: decision-tree-explorer
+kind: plugin
+title: /decision-tree-explorer
+summary: Explore complex decision branches with probability analysis, expected value calculation,
+  and optimization
+category: business
+tags:
+  - command
+  - simulation
+source: ./plugins/decision-tree-explorer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/simulation/decision-tree-explorer.md
+rank: 689
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

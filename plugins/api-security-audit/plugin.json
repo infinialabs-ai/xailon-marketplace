@@ -1,0 +1,5 @@
+{
+  "name": "api-security-audit",
+  "version": "1.0.0",
+  "description": "Use for any security review of an API's code: before launch, after adding endpoints or auth, or when asked whether an API is safe"
+}

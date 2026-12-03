@@ -1,0 +1,18 @@
+name: microservices-architect
+kind: plugin
+title: Microservices Architect
+summary: Use when designing distributed system architecture, decomposing monolithic applications
+  into independent microservices, or establishing communication…
+category: infra
+tags:
+  - agent
+  - devops-infrastructure
+source: ./plugins/microservices-architect
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/devops-infrastructure/microservices-architect.md
+rank: 191
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,22 @@
+name: sofya
+kind: mcp
+title: Sofya
+summary: "Sofya remote MCP server for web access: search the web and get page content with each
+  result, fetch any URL or document (PDF, DOCX and more) as clean…"
+category: web
+tags:
+  - mcp
+  - web-data
+source: ./plugins/sofya
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/web-data/sofya.json
+rank: 198
+featured: false
+env:
+  SOFYA_API_KEY: Sent in the Authorization header to sofya.
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,21 @@
+name: circleci
+kind: mcp
+title: Circleci
+summary: Integrate CircleCI build and deployment pipeline management with your Claude Code workflow.
+  Monitor builds, trigger deployments, and access project insights.
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/circleci
+license: Apache-2.0
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/circleci.json
+rank: 83
+featured: false
+env:
+  CIRCLECI_TOKEN: Circleci Token for circleci-mcp-server.
+  CIRCLECI_BASE_URL: "Circleci Base URL for circleci-mcp-server. Upstream example: https://circleci.com."
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

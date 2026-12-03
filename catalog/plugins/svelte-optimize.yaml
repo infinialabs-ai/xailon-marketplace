@@ -1,0 +1,18 @@
+name: svelte-optimize
+kind: plugin
+title: /svelte-optimize
+summary: Optimize Svelte/SvelteKit applications for performance, including bundle size reduction,
+  rendering optimization, and loading performance.
+category: web
+tags:
+  - command
+  - svelte
+source: ./plugins/svelte-optimize
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/svelte/svelte-optimize.md
+rank: 701
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,21 @@
+name: tdd-gate
+kind: plugin
+title: TDD Gate
+summary: Enforces the red-green cycle of the test-driven-development skill.
+category: testing
+tags:
+  - hook
+  - quality-gates
+  - pretooluse
+  - posttooluse
+  - posttoolusefailure
+  - stop
+source: ./plugins/tdd-gate
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/quality-gates/tdd-gate.json
+rank: 830
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gizmoanalytics-mcp": {
+      "type": "http",
+      "url": "https://gizmoanalytics.io/mcp"
+    }
+  }
+}

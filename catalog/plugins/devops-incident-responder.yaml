@@ -1,0 +1,18 @@
+name: devops-incident-responder
+kind: plugin
+title: DEVOPS Incident Responder
+summary: Use when actively responding to production incidents, diagnosing critical service failures,
+  or conducting incident postmortems to implement permanent fixes…
+category: infra
+tags:
+  - agent
+  - devops-infrastructure
+source: ./plugins/devops-incident-responder
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/devops-infrastructure/devops-incident-responder.md
+rank: 185
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

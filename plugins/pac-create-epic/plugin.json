@@ -1,0 +1,5 @@
+{
+  "name": "pac-create-epic",
+  "version": "1.0.0",
+  "description": "Create new PAC epic following Product as Code specification"
+}

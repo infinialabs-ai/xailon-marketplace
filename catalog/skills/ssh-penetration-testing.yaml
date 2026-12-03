@@ -1,0 +1,21 @@
+name: ssh-penetration-testing
+kind: skill
+title: SSH Penetration Testing
+summary: This skill should be used when the user asks to "pentest SSH services", "enumerate SSH
+  configurations", "brute force SSH credentials", "exploit SSH…
+category: security
+tags:
+  - security
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/security/ssh-penetration-testing
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/security/ssh-penetration-testing
+rank: 843
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

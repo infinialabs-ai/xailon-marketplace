@@ -1,0 +1,17 @@
+name: test-changelog-automation
+kind: plugin
+title: /test-changelog-automation
+summary: Automate changelog testing workflow with CI integration and validation
+category: testing
+tags:
+  - command
+  - testing
+source: ./plugins/test-changelog-automation
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/testing/test-changelog-automation.md
+rank: 752
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

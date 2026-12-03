@@ -1,0 +1,5 @@
+{
+  "name": "testingbot",
+  "version": "1.0.0",
+  "description": "Official TestingBot MCP server: drive real browsers and iOS/Android devices, run Selenium, Playwright, Appium and Maestro tests, take cross-browser"
+}

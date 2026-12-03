@@ -1,0 +1,5 @@
+{
+  "name": "publisher-devto",
+  "version": "1.0.0",
+  "description": "Generate Dev.to RSS feed from all blog posts for automatic syndication"
+}

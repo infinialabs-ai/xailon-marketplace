@@ -1,0 +1,18 @@
+name: accessibility-tester-agent
+kind: plugin
+title: Accessibility Tester
+summary: "Use this agent when you need comprehensive accessibility testing, WCAG compliance
+  verification, or assessment of assistive technology support. Specifically:"
+category: dev-tools
+tags:
+  - agent
+  - development-tools
+source: ./plugins/accessibility-tester-agent
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/development-tools/accessibility-tester.md
+rank: 134
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

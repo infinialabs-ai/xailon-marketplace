@@ -1,0 +1,18 @@
+name: agro-gps
+kind: mcp
+title: Agro Gps
+summary: "Agro GPS MCP server: the official plant protection product registers of 30 European
+  countries, free and without a key."
+category: data
+tags:
+  - mcp
+  - agriculture
+source: ./plugins/agro-gps
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/agriculture/agro-gps.json
+rank: 57
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,21 @@
+name: shopify-apps
+kind: skill
+title: Shopify Apps
+summary: Expert patterns for Shopify app development including Remix/React Router apps, embedded
+  apps with App Bridge, webhook handling, GraphQL Admin API, Polaris…
+category: web
+tags:
+  - web-development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/web-development/shopify-apps
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/web-development/shopify-apps
+rank: 906
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

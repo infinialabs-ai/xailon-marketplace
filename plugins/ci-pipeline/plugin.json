@@ -1,0 +1,5 @@
+{
+  "name": "ci-pipeline",
+  "version": "1.0.0",
+  "description": "Manage and automate CI/CD pipeline configuration with GitHub Actions, multi-environment support, and deployment strategies"
+}

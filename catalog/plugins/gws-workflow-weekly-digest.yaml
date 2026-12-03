@@ -1,0 +1,17 @@
+name: gws-workflow-weekly-digest
+kind: plugin
+title: /gws-workflow-weekly-digest
+summary: "Google Workflow: Weekly summary: this week's meetings + unread email count."
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/gws-workflow-weekly-digest
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/gws-workflow-weekly-digest.md
+rank: 544
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

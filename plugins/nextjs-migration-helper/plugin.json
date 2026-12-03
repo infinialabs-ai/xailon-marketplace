@@ -1,0 +1,5 @@
+{
+  "name": "nextjs-migration-helper",
+  "version": "1.0.0",
+  "description": "Comprehensive Next.js migration assistant for Pages Router to App Router, JavaScript to TypeScript, and modern patterns"
+}

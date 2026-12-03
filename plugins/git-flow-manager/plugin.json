@@ -1,0 +1,5 @@
+{
+  "name": "git-flow-manager",
+  "version": "1.0.0",
+  "description": "Git Flow workflow manager. Use PROACTIVELY for Git Flow operations including branch creation, merging, validation, release management, and pull request"
+}

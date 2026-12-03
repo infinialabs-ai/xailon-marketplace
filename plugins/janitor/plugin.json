@@ -1,0 +1,5 @@
+{
+  "name": "janitor",
+  "version": "1.0.0",
+  "description": "Perform janitorial tasks on any codebase including cleanup, simplification, and tech debt remediation"
+}

@@ -1,0 +1,17 @@
+name: screenshot-ui-analyzer
+kind: plugin
+title: Screenshot UI Analyzer
+summary: Analyzes visual components, layout structure, and design patterns from UI screenshots
+category: design
+tags:
+  - agent
+  - ui-analysis
+source: ./plugins/screenshot-ui-analyzer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/ui-analysis/screenshot-ui-analyzer.md
+rank: 414
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

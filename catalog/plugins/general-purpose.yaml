@@ -1,0 +1,17 @@
+name: general-purpose
+kind: plugin
+title: General Purpose
+summary: Default agent for handling complex, multi-step tasks with automatic delegation capabilities
+category: dev-tools
+tags:
+  - agent
+  - development-tools
+source: ./plugins/general-purpose
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/development-tools/general-purpose.md
+rank: 151
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

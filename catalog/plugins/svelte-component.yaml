@@ -1,0 +1,17 @@
+name: svelte-component
+kind: plugin
+title: /svelte-component
+summary: Create new Svelte components with best practices, TypeScript support, and testing
+category: web
+tags:
+  - command
+  - svelte
+source: ./plugins/svelte-component
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/svelte/svelte-component.md
+rank: 698
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,5 @@
+{
+  "name": "workflow-orchestrator-command",
+  "version": "1.0.0",
+  "description": "Orchestrate complex automation workflows with task dependencies, scheduling, and cross-platform execution"
+}

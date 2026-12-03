@@ -1,0 +1,18 @@
+name: payment-integration
+kind: plugin
+title: Payment Integration
+summary: Use this agent when implementing payment systems, integrating payment gateways, or handling
+  financial transactions that require PCI compliance, fraud…
+category: finance
+tags:
+  - agent
+  - finance
+source: ./plugins/payment-integration
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/finance/payment-integration.md
+rank: 282
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

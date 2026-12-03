@@ -1,0 +1,5 @@
+{
+  "name": "release",
+  "version": "1.0.0",
+  "description": "Create a new Git Flow release branch from develop with version bumping and changelog generation"
+}

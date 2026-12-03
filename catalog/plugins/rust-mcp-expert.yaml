@@ -1,0 +1,17 @@
+name: rust-mcp-expert
+kind: plugin
+title: Rust MCP Expert
+summary: Expert assistant for Rust MCP server development using the rmcp SDK with tokio async runtime
+category: dev-tools
+tags:
+  - agent
+  - programming-languages
+source: ./plugins/rust-mcp-expert
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/programming-languages/rust-mcp-expert.md
+rank: 372
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

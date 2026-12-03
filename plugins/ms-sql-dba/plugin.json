@@ -1,0 +1,5 @@
+{
+  "name": "ms-sql-dba",
+  "version": "1.0.0",
+  "description": "Work with Microsoft SQL Server databases using the MS SQL extension"
+}

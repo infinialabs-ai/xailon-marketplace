@@ -1,0 +1,5 @@
+{
+  "name": "discord-notifications",
+  "version": "1.0.0",
+  "description": "Send Discord notifications when Claude Code finishes working"
+}

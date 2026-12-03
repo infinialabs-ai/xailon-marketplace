@@ -1,0 +1,5 @@
+{
+  "name": "deepgraph-vue",
+  "version": "1.0.0",
+  "description": "Analyze Vue.js applications including component composition, reactive data flow, and template-script relationships"
+}

@@ -1,0 +1,21 @@
+name: developer-growth-analysis
+kind: skill
+title: Developer Growth Analysis
+summary: Analyzes your recent Claude Code chat history to identify coding patterns, development
+  gaps, and areas for improvement, curates relevant learning resources…
+category: dev-tools
+tags:
+  - development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/developer-growth-analysis
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/developer-growth-analysis
+rank: 365
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

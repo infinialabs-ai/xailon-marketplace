@@ -1,0 +1,5 @@
+{
+  "name": "change-tracker",
+  "version": "1.0.0",
+  "description": "Track file changes in a simple log. Records which files were modified and when for easy tracking of Claude Code activity"
+}

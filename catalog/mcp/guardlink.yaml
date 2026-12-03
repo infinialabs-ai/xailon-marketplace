@@ -1,0 +1,18 @@
+name: guardlink
+kind: mcp
+title: Guardlink
+summary: GuardLink threat modeling as code (MIT). Security annotations in source comments, in its
+  own annotation language (GAL), make up the threat model, so it…
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/guardlink
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/guardlink.json
+rank: 93
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

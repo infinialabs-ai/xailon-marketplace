@@ -1,0 +1,5 @@
+{
+  "name": "deepgraph-react",
+  "version": "1.0.0",
+  "description": "Analyze React component hierarchies, state flows, and dependencies. Visualize your React application architecture"
+}

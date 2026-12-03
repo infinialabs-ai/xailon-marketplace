@@ -1,0 +1,25 @@
+name: k6-load-testing
+kind: skill
+title: K6 Load Testing
+summary: Comprehensive k6 load testing skill for API, browser, and scalability testing. Write
+  realistic load scenarios, analyze results, and integrate with CI/CD.
+category: dev-tools
+tags:
+  - k6
+  - load-testing
+  - performance
+  - api-testing
+  - ci-cd
+  - development
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/k6-load-testing
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/k6-load-testing
+rank: 417
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

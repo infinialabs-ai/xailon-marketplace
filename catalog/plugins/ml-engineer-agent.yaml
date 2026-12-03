@@ -1,0 +1,18 @@
+name: ml-engineer-agent
+kind: plugin
+title: ML Engineer
+summary: Use this agent when building production ML systems end-to-end - training pipelines, initial
+  model serving/deployment, and automated retraining - covering…
+category: ai
+tags:
+  - agent
+  - data-ai
+source: ./plugins/ml-engineer-agent
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/data-ai/ml-engineer.md
+rank: 65
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

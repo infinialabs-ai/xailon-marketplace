@@ -1,0 +1,17 @@
+name: recipe-find-free-time
+kind: plugin
+title: /recipe-find-free-time
+summary: Query Google Calendar free/busy status for multiple users to find a meeting slot.
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/recipe-find-free-time
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/recipes/recipe-find-free-time.md
+rank: 581
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

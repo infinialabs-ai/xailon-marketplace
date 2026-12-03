@@ -1,0 +1,5 @@
+{
+  "name": "production-error-sweep-loop",
+  "version": "1.0.0",
+  "description": "Triages production errors, finds the root cause, ships a verified fix, and repeats until the error budget is clean"
+}

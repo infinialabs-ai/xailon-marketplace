@@ -1,0 +1,5 @@
+{
+  "name": "svelte-migrate",
+  "version": "1.0.0",
+  "description": "Migrate Svelte/SvelteKit projects between versions, adopt new features like runes, and handle breaking changes"
+}

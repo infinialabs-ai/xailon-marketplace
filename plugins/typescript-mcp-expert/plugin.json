@@ -1,0 +1,5 @@
+{
+  "name": "typescript-mcp-expert",
+  "version": "1.0.0",
+  "description": "Expert assistant for developing Model Context Protocol (MCP) servers in TypeScript"
+}

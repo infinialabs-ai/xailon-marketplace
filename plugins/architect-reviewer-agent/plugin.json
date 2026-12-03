@@ -1,0 +1,5 @@
+{
+  "name": "architect-reviewer-agent",
+  "version": "1.0.0",
+  "description": "Use this agent to review code for architectural consistency and patterns. Specializes in SOLID principles, proper layering, and maintainability. Examples:"
+}

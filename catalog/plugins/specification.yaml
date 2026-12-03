@@ -1,0 +1,17 @@
+name: specification
+kind: plugin
+title: Specification
+summary: Generate or update specification documents for new or existing functionality.
+category: business
+tags:
+  - agent
+  - expert-advisors
+source: ./plugins/specification
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/expert-advisors/specification.md
+rank: 264
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,18 @@
+name: sre-engineer
+kind: plugin
+title: SRE Engineer
+summary: Use this agent when you need to establish or improve system reliability through SLO
+  definition, error budget management, and automation.
+category: infra
+tags:
+  - agent
+  - devops-infrastructure
+source: ./plugins/sre-engineer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/devops-infrastructure/sre-engineer.md
+rank: 200
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

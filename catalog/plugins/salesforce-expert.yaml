@@ -1,0 +1,18 @@
+name: salesforce-expert
+kind: plugin
+title: Salesforce Expert
+summary: Use this agent for expert Salesforce Platform guidance, including Apex Enterprise Patterns,
+  LWC development, integrations, Aura-to-LWC migration, and…
+category: marketing
+tags:
+  - agent
+  - business-marketing
+source: ./plugins/salesforce-expert
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/business-marketing/salesforce-expert.md
+rank: 43
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

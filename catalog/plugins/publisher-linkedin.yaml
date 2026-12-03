@@ -1,0 +1,17 @@
+name: publisher-linkedin
+kind: plugin
+title: /publisher-linkedin
+summary: Generate LinkedIn posts from blog content with automatic media attachment via LinkedIn API
+category: marketing
+tags:
+  - command
+  - marketing
+source: ./plugins/publisher-linkedin
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/marketing/publisher-linkedin.md
+rank: 608
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

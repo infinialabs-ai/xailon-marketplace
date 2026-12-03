@@ -1,0 +1,5 @@
+{
+  "name": "containerize-application",
+  "version": "1.0.0",
+  "description": "Containerize application with optimized Docker configuration, security, and multi-stage builds"
+}

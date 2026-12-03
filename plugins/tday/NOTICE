@@ -1,0 +1,7 @@
+tday: a Xailon MCP server plugin from the Xailon Marketplace.
+
+Derived from "cli-tool/components/mcps/devtools/tday.json" in davila7/claude-code-templates
+(https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/tday.json),
+licensed under the MIT License (see LICENSE).
+
+Changes: the server definition was repackaged as a Xailon plugin with every package pinned to an exact version, placeholder values replaced by ${VAR}s the user supplies, and fields only Claude Code reads were dropped. The server itself is a third-party package or endpoint, under its own terms.

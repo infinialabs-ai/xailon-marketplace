@@ -1,0 +1,18 @@
+name: product-manager-agent
+kind: plugin
+title: Product Manager
+summary: Use this agent when you need to make product strategy decisions, prioritize features, or
+  define roadmap plans based on user needs and business goals.
+category: marketing
+tags:
+  - agent
+  - business-marketing
+source: ./plugins/product-manager-agent
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/business-marketing/product-manager.md
+rank: 38
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

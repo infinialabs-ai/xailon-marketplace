@@ -1,0 +1,5 @@
+{
+  "name": "api-designer-agent",
+  "version": "1.0.0",
+  "description": "Use this agent when designing new APIs, creating API specifications, or refactoring existing API architecture for scalability and developer experience"
+}

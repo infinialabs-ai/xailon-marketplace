@@ -1,0 +1,5 @@
+{
+  "name": "nuget-manager",
+  "version": "1.0.0",
+  "description": "Manage NuGet packages in .NET projects/solutions"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "add-changelog",
+  "version": "1.0.0",
+  "description": "Generate and maintain project changelog with Keep a Changelog format"
+}

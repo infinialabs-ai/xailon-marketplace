@@ -1,0 +1,17 @@
+name: nextjs-scaffold
+kind: plugin
+title: /nextjs-scaffold
+summary: Create a new Next.js application with best practices and optimal configuration
+category: web
+tags:
+  - command
+  - nextjs-vercel
+source: ./plugins/nextjs-scaffold
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/nextjs-vercel/nextjs-scaffold.md
+rank: 617
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,25 @@
+name: workorai
+kind: skill
+title: Workorai
+summary: "WorkorAI talent marketplace skill: candidate job search and employer hiring with white-box
+  match explanations via the WorkorAI MCP server…"
+category: personal
+tags:
+  - workorai
+  - job-search
+  - hiring
+  - recruiting
+  - talent-marketplace
+  - mcp
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/career/workorai
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/career/workorai
+rank: 239
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,5 @@
+{
+  "name": "doordash-profile",
+  "version": "1.0.0",
+  "description": "Manage the dietary profile (allergens with severity tiers, diets, dislikes) used by doordash-allergy-shield to vet DoorDash carts"
+}

@@ -1,0 +1,18 @@
+name: project-manager
+kind: plugin
+title: Project Manager
+summary: Use this agent when you need to establish project plans, track execution progress, manage
+  risks, control budget/schedule, and coordinate stakeholders across…
+category: marketing
+tags:
+  - agent
+  - business-marketing
+source: ./plugins/project-manager
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/business-marketing/project-manager.md
+rank: 40
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

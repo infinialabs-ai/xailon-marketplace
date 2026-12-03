@@ -1,0 +1,5 @@
+{
+  "name": "constraint-modeler",
+  "version": "1.0.0",
+  "description": "Model system constraints with validation, dependency mapping, and optimization strategies"
+}

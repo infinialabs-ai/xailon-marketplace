@@ -1,0 +1,21 @@
+name: screenshot
+kind: skill
+title: Screenshot
+summary: Use when the user explicitly asks for a desktop or system screenshot (full screen, specific
+  app or window, or a pixel region), or when tool-specific capture…
+category: content
+tags:
+  - media
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/media/screenshot
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: Apache-2.0
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/media/screenshot
+rank: 583
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

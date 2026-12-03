@@ -1,0 +1,17 @@
+name: bulk-import-issues
+kind: plugin
+title: /bulk-import-issues
+summary: Bulk import GitHub issues to Linear with comprehensive progress tracking and error handling
+category: operations
+tags:
+  - command
+  - sync
+source: ./plugins/bulk-import-issues
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/sync/bulk-import-issues.md
+rank: 714
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

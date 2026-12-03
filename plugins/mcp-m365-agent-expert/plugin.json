@@ -1,0 +1,5 @@
+{
+  "name": "mcp-m365-agent-expert",
+  "version": "1.0.0",
+  "description": "Expert assistant for building MCP-based declarative agents for Microsoft 365 Copilot with Model Context Protocol integration"
+}

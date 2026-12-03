@@ -1,0 +1,5 @@
+{
+  "name": "research-orchestrator",
+  "version": "1.0.0",
+  "description": "Use this agent when you need to coordinate a comprehensive research project that requires multiple specialized agents working in sequence"
+}

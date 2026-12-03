@@ -1,0 +1,21 @@
+name: supply-chain-guard
+kind: skill
+title: Supply Chain Guard
+summary: Detect and remediate software supply chain attacks in npm, PyPI, crates.io, GitHub Actions,
+  and CI/CD pipelines by scanning for known compromised packages…
+category: security
+tags:
+  - security
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/security/supply-chain-guard
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/security/supply-chain-guard
+rank: 844
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

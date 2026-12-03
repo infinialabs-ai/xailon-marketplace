@@ -1,0 +1,17 @@
+name: recipe-create-meet-space
+kind: plugin
+title: /recipe-create-meet-space
+summary: Create a Google Meet meeting space and share the join link.
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/recipe-create-meet-space
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/recipes/recipe-create-meet-space.md
+rank: 573
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

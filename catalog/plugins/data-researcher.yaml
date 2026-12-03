@@ -1,0 +1,18 @@
+name: data-researcher
+kind: plugin
+title: Data Researcher
+summary: Use this agent when you need to discover, collect, and validate data from multiple sources
+  to fuel analysis and decision-making.
+category: research
+tags:
+  - agent
+  - deep-research-team
+source: ./plugins/data-researcher
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/deep-research-team/data-researcher.md
+rank: 104
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

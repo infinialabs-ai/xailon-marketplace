@@ -1,0 +1,20 @@
+name: firecrawl
+kind: mcp
+title: Firecrawl
+summary: A Model Context Protocol (MCP) server implementation that integrates with Firecrawl for web
+  scraping capabilities.
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/firecrawl
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/firecrawl.json
+rank: 90
+featured: false
+env:
+  FIRECRAWL_API_KEY: Firecrawl API Key for firecrawl-mcp.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

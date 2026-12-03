@@ -1,0 +1,17 @@
+name: hlbpa
+kind: plugin
+title: Hlbpa
+summary: Your perfect AI chat mode for high-level architectural documentation and review.
+category: ai
+tags:
+  - agent
+  - data-ai
+source: ./plugins/hlbpa
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/data-ai/hlbpa.md
+rank: 62
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

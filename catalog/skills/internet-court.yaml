@@ -1,0 +1,21 @@
+name: internet-court
+kind: skill
+title: Internet Court
+summary: The trust layer for agent-to-agent commerce — natural-language mandates, delegated
+  permissions (ERC-7710), x402 payments, escrow, and dispute resolution as…
+category: dev-tools
+tags:
+  - development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/internet-court
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/internet-court
+rank: 410
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

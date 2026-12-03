@@ -1,0 +1,18 @@
+name: llm-architect
+kind: plugin
+title: LLM Architect
+summary: Use when designing LLM systems for production, implementing fine-tuning or RAG
+  architectures, optimizing inference serving infrastructure, or managing…
+category: ai
+tags:
+  - agent
+  - ai-specialists
+source: ./plugins/llm-architect
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/ai-specialists/llm-architect.md
+rank: 12
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

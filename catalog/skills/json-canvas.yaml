@@ -1,0 +1,20 @@
+name: json-canvas
+kind: skill
+title: JSON Canvas
+summary: Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections.
+category: docs
+tags:
+  - document-processing
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/document-processing/json-canvas
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/document-processing/json-canvas
+rank: 532
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

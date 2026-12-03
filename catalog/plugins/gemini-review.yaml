@@ -1,0 +1,17 @@
+name: gemini-review
+kind: plugin
+title: /gemini-review
+summary: Transform Gemini Code Assist PR reviews into prioritized TodoLists with automated execution
+category: dev-tools
+tags:
+  - command
+  - git-workflow
+source: ./plugins/gemini-review
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/git-workflow/gemini-review.md
+rank: 491
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

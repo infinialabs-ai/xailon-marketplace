@@ -1,0 +1,5 @@
+{
+  "name": "diffblue-cover",
+  "version": "1.0.0",
+  "description": "Expert agent for creating unit tests for java applications using Diffblue Cover"
+}

@@ -1,0 +1,21 @@
+name: motion-canvas
+kind: skill
+title: Motion Canvas
+summary: Complete production-ready guide for Motion Canvas with ESM/CommonJS workarounds, full setup
+  templates, and troubleshooting for programmatic video creation…
+category: content
+tags:
+  - video
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/video/motion-canvas
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/video/motion-canvas
+rank: 875
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

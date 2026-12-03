@@ -1,0 +1,5 @@
+{
+  "name": "doordash-audit-log",
+  "version": "1.0.0",
+  "description": "Append-only audit log of every DoorDash CLI (dd-cli) invocation made through Claude Code"
+}

@@ -1,0 +1,21 @@
+name: nestjs-expert
+kind: skill
+title: Nestjs Expert
+summary: Nest.js framework expert specializing in module architecture, dependency injection,
+  middleware, guards, interceptors, testing with Jest/Supertest…
+category: dev-tools
+tags:
+  - development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/nestjs-expert
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/nestjs-expert
+rank: 433
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

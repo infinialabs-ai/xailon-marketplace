@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sicex": {
+      "type": "http",
+      "url": "https://api.sicex.com/mcp"
+    }
+  }
+}

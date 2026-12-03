@@ -1,0 +1,5 @@
+{
+  "name": "slack-notifications",
+  "version": "1.0.0",
+  "description": "Send Slack notifications when Claude Code finishes working"
+}

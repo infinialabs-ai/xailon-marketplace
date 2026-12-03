@@ -1,0 +1,18 @@
+name: setup-kubernetes-deployment
+kind: plugin
+title: /setup-kubernetes-deployment
+summary: Configure comprehensive Kubernetes deployment with manifests, security, scaling, and
+  production best practices
+category: infra
+tags:
+  - command
+  - deployment
+source: ./plugins/setup-kubernetes-deployment
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/deployment/setup-kubernetes-deployment.md
+rank: 458
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

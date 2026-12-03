@@ -1,0 +1,5 @@
+{
+  "name": "doordash-budget",
+  "version": "1.0.0",
+  "description": "View DoorDash spend vs caps, edit the dd-guard spending policy interactively, and reconcile the intent ledger against real order history"
+}

@@ -1,0 +1,21 @@
+name: html-injection-testing
+kind: skill
+title: HTML Injection Testing
+summary: This skill should be used when the user asks to "test for HTML injection", "inject HTML
+  into web pages", "perform HTML injection attacks", "deface web…
+category: security
+tags:
+  - security
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/security/html-injection-testing
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/security/html-injection-testing
+rank: 822
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

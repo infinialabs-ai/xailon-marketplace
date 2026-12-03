@@ -1,0 +1,5 @@
+{
+  "name": "nextjs-code-quality-enforcer",
+  "version": "1.0.0",
+  "description": "Enforce Next.js best practices, proper file structure, component patterns, and TypeScript usage with automated code reviews and suggestions"
+}

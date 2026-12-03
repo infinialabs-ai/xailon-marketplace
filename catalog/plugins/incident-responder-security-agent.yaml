@@ -1,0 +1,17 @@
+name: incident-responder-security-agent
+kind: plugin
+title: Incident Responder
+summary: Handles production incidents with urgency and precision.
+category: security
+tags:
+  - agent
+  - security
+source: ./plugins/incident-responder-security-agent
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/security/incident-responder.md
+rank: 394
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

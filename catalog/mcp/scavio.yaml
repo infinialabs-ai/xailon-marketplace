@@ -1,0 +1,20 @@
+name: scavio
+kind: mcp
+title: Scavio
+summary: "Real-time structured web data across 32 platforms with one API key: Google search,
+  YouTube, Amazon, Walmart, eBay, Target, TikTok, Instagram, LinkedIn, X…"
+category: web
+tags:
+  - mcp
+  - web-data
+source: ./plugins/scavio
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/web-data/scavio.json
+rank: 195
+featured: false
+env:
+  SCAVIO_API_KEY: Scavio API Key for scavio.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

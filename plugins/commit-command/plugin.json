@@ -1,0 +1,5 @@
+{
+  "name": "commit-command",
+  "version": "1.0.0",
+  "description": "Create well-formatted commits with conventional commit format and emoji"
+}

@@ -1,0 +1,19 @@
+name: nightly-changelog-loop
+kind: skill
+title: Nightly Changelog Loop
+summary: Updates the changelog every night with user-relevant changes and notifies the team when it ships.
+category: operations
+tags:
+  - loop
+  - operations
+  - changelog
+  - release-notes
+source: ./plugins/nightly-changelog-loop
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/loops/operations/nightly-changelog-loop.md
+rank: 955
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

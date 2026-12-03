@@ -1,0 +1,5 @@
+{
+  "name": "episode-orchestrator",
+  "version": "1.0.0",
+  "description": "Episode workflow orchestrator. Use PROACTIVELY for managing episode-based workflows that coordinate multiple specialized agents in sequence, with payload"
+}

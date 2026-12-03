@@ -1,0 +1,5 @@
+{
+  "name": "setup-automated-releases",
+  "version": "1.0.0",
+  "description": "Setup automated release workflows with semantic versioning, conventional commits, and comprehensive automation"
+}

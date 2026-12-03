@@ -1,0 +1,5 @@
+{
+  "name": "setup-monorepo",
+  "version": "1.0.0",
+  "description": "Configure monorepo project structure with comprehensive workspace management and build orchestration"
+}

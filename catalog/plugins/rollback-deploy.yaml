@@ -1,0 +1,17 @@
+name: rollback-deploy
+kind: plugin
+title: /rollback-deploy
+summary: Rollback deployment to previous version with safety checks, database considerations, and monitoring
+category: infra
+tags:
+  - command
+  - deployment
+source: ./plugins/rollback-deploy
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/deployment/rollback-deploy.md
+rank: 456
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

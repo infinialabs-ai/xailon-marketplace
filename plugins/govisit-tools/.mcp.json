@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "govisit-tools": {
+      "type": "http",
+      "url": "https://govisit.ai/mcp"
+    }
+  }
+}

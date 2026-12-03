@@ -1,0 +1,5 @@
+{
+  "name": "alpaca-trading",
+  "version": "1.0.0",
+  "description": "Trading platform MCP server enabling stock, ETF, crypto, and options trading via Alpaca's API. Supports market data, portfolio management, and order execution"
+}

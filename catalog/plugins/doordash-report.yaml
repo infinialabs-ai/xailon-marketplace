@@ -1,0 +1,18 @@
+name: doordash-report
+kind: plugin
+title: /doordash-report
+summary: Spend and activity report for agent-driven DoorDash ordering - reconciles the audit log
+  against real order history and renders totals, per-restaurant…
+category: dev-tools
+tags:
+  - command
+  - doordash
+source: ./plugins/doordash-report
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/doordash/doordash-report.md
+rank: 474
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

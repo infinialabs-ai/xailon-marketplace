@@ -1,0 +1,18 @@
+name: flaky-test-triage
+kind: plugin
+title: /flaky-test-triage
+summary: Detect, isolate, and remediate non-deterministic or flaky tests through stress-repetition
+  and root-cause analysis
+category: testing
+tags:
+  - command
+  - testing
+source: ./plugins/flaky-test-triage
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/testing/flaky-test-triage.md
+rank: 744
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

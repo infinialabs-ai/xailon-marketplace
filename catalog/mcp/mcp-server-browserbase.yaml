@@ -1,0 +1,21 @@
+name: mcp-server-browserbase
+kind: mcp
+title: MCP Server Browserbase
+summary: This server provides cloud browser automation capabilities using Browserbase and Stagehand.
+category: browser
+tags:
+  - mcp
+  - browser_automation
+source: ./plugins/mcp-server-browserbase
+license: Apache-2.0
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/browser_automation/mcp-server-browserbase.json
+rank: 61
+featured: false
+env:
+  BROWSERBASE_API_KEY: Browserbase API Key for browserbase.
+  BROWSERBASE_PROJECT_ID: Browserbase Project ID for browserbase.
+  GEMINI_API_KEY: Gemini API Key for browserbase.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

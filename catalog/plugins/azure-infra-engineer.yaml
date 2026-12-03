@@ -1,0 +1,18 @@
+name: azure-infra-engineer
+kind: plugin
+title: Azure Infra Engineer
+summary: Use when designing, deploying, or managing Azure infrastructure with focus on network
+  architecture, Entra ID integration, PowerShell automation, and Bicep IaC.
+category: infra
+tags:
+  - agent
+  - devops-infrastructure
+source: ./plugins/azure-infra-engineer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/devops-infrastructure/azure-infra-engineer.md
+rank: 173
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

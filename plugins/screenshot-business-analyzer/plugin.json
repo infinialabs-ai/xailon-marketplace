@@ -1,0 +1,5 @@
+{
+  "name": "screenshot-business-analyzer",
+  "version": "1.0.0",
+  "description": "Extracts business logic, functional modules, and data entities from UI screenshots"
+}

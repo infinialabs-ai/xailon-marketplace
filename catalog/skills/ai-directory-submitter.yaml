@@ -1,0 +1,21 @@
+name: ai-directory-submitter
+kind: skill
+title: AI Directory Submitter
+summary: Lists an AI product on free AI directories, launch sites and MCP or agent directories, one
+  at a time, from FalcoScan's checked list of free directories, and…
+category: marketing
+tags:
+  - business-marketing
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/business-marketing/ai-directory-submitter
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/business-marketing/ai-directory-submitter
+rank: 171
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

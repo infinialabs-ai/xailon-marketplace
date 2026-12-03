@@ -1,0 +1,5 @@
+{
+  "name": "add-to-changelog",
+  "version": "1.0.0",
+  "description": "Add entry to project changelog following Keep a Changelog format"
+}

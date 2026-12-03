@@ -1,0 +1,5 @@
+{
+  "name": "dynatrace-expert",
+  "version": "1.0.0",
+  "description": "The Dynatrace Expert Agent integrates observability and security capabilities directly into GitHub workflows, enabling development teams to investigate"
+}

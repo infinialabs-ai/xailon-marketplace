@@ -1,0 +1,5 @@
+{
+  "name": "pac-validate",
+  "version": "1.0.0",
+  "description": "Validate Product as Code project structure and files for PAC specification compliance"
+}

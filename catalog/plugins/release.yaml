@@ -1,0 +1,17 @@
+name: release
+kind: plugin
+title: /release
+summary: Create a new Git Flow release branch from develop with version bumping and changelog generation
+category: dev-tools
+tags:
+  - command
+  - git
+source: ./plugins/release
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/git/release.md
+rank: 484
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

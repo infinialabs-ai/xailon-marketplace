@@ -1,0 +1,5 @@
+{
+  "name": "generate-tests",
+  "version": "1.0.0",
+  "description": "Generate a complete test file for a specified source file or component"
+}

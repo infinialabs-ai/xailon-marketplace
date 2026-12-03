@@ -1,0 +1,5 @@
+{
+  "name": "dynatrace",
+  "version": "1.0.0",
+  "description": "Manage and interact with the Dynatrace Platform for real-time observability and monitoring"
+}

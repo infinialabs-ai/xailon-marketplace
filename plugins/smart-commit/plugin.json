@@ -1,0 +1,5 @@
+{
+  "name": "smart-commit",
+  "version": "1.0.0",
+  "description": "Intelligent git commit creation with automatic message generation and validation. Creates meaningful commits based on file changes"
+}

@@ -1,0 +1,21 @@
+name: api-fuzzing-bug-bounty
+kind: skill
+title: API Fuzzing Bug Bounty
+summary: This skill should be used when the user asks to "test API security", "fuzz APIs", "find
+  IDOR vulnerabilities", "test REST API", "test GraphQL", "API…
+category: security
+tags:
+  - security
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/security/api-fuzzing-bug-bounty
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/security/api-fuzzing-bug-bounty
+rank: 810
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

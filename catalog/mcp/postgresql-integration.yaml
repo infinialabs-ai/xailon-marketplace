@@ -1,0 +1,19 @@
+name: postgresql-integration
+kind: mcp
+title: Postgresql Integration
+summary: Read-only SQL queries and table schemas for a PostgreSQL database.
+category: data
+tags:
+  - mcp
+  - database
+source: ./plugins/postgresql-integration
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/database/postgresql-integration.json
+rank: 69
+featured: false
+env:
+  POSTGRES_CONNECTION_STRING: Passed on the postgresql command line.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

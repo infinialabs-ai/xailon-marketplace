@@ -1,0 +1,18 @@
+name: performance-audit
+kind: plugin
+title: /performance-audit
+summary: Comprehensive performance audit with metrics, bottleneck identification, and optimization
+  recommendations
+category: observability
+tags:
+  - command
+  - performance
+source: ./plugins/performance-audit
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/performance/performance-audit.md
+rank: 643
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

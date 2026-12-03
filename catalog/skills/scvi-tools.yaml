@@ -1,0 +1,21 @@
+name: scvi-tools
+kind: skill
+title: Scvi Tools
+summary: This skill should be used when working with single-cell omics data analysis using
+  scvi-tools, including scRNA-seq, scATAC-seq, CITE-seq, spatial…
+category: research
+tags:
+  - scientific
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/scientific/scvi-tools
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/scvi-tools
+rank: 789
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

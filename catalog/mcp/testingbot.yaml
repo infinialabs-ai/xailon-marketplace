@@ -1,0 +1,18 @@
+name: testingbot
+kind: mcp
+title: Testingbot
+summary: "Official TestingBot MCP server: drive real browsers and iOS/Android devices, run Selenium,
+  Playwright, Appium and Maestro tests, take cross-browser…"
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/testingbot
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/testingbot.json
+rank: 120
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

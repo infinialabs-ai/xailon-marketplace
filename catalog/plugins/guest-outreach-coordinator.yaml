@@ -1,0 +1,17 @@
+name: guest-outreach-coordinator
+kind: plugin
+title: Guest Outreach Coordinator
+summary: Podcast guest outreach and coordination specialist.
+category: content
+tags:
+  - agent
+  - podcast-creator-team
+source: ./plugins/guest-outreach-coordinator
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/podcast-creator-team/guest-outreach-coordinator.md
+rank: 326
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

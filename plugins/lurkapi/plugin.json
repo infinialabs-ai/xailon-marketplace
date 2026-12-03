@@ -1,0 +1,5 @@
+{
+  "name": "lurkapi",
+  "version": "1.0.0",
+  "description": "Remote MCP server and API for public social media data: profiles, posts, comments, video transcripts and Meta, Google, TikTok and LinkedIn ad library"
+}

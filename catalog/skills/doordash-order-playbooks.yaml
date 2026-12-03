@@ -1,0 +1,21 @@
+name: doordash-order-playbooks
+kind: skill
+title: Doordash Order Playbooks
+summary: Named, context-bound saved DoorDash orders ("post-gym", "late-night deploy") recalled
+  through the DoorDash CLI (dd-cli) with a mandatory cart-diff before…
+category: dev-tools
+tags:
+  - doordash
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/doordash/doordash-order-playbooks
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/doordash/doordash-order-playbooks
+rank: 541
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

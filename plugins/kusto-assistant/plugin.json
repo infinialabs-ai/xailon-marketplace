@@ -1,0 +1,5 @@
+{
+  "name": "kusto-assistant",
+  "version": "1.0.0",
+  "description": "Expert KQL assistant for live Azure Data Explorer analysis via Azure MCP server"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "elasticsearch-observability",
+  "version": "1.0.0",
+  "description": "Our expert AI assistant for debugging code (O11y), optimizing vector search (RAG), and remediating security threats using live Elastic data"
+}

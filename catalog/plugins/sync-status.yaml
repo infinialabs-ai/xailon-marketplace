@@ -1,0 +1,17 @@
+name: sync-status
+kind: plugin
+title: /sync-status
+summary: Monitor GitHub-Linear sync health status with performance metrics and diagnostics
+category: operations
+tags:
+  - command
+  - sync
+source: ./plugins/sync-status
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/sync/sync-status.md
+rank: 725
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

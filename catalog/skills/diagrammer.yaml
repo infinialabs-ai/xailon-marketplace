@@ -1,0 +1,20 @@
+name: diagrammer
+kind: skill
+title: Diagrammer
+summary: Render clean blueprint-style SVG diagrams from JSON specs.
+category: design
+tags:
+  - creative-design
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/creative-design/diagrammer
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/creative-design/diagrammer
+rank: 247
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

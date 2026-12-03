@@ -1,0 +1,5 @@
+{
+  "name": "pac-configure",
+  "version": "1.0.0",
+  "description": "Initialize Product as Code (PAC) project structure with templates and configuration"
+}

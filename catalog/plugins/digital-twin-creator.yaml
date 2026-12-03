@@ -1,0 +1,18 @@
+name: digital-twin-creator
+kind: plugin
+title: /digital-twin-creator
+summary: Create calibrated digital twins with real-world validation, scenario testing, and decision
+  optimization
+category: business
+tags:
+  - command
+  - simulation
+source: ./plugins/digital-twin-creator
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/simulation/digital-twin-creator.md
+rank: 690
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

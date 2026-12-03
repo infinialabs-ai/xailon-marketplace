@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tote": {
+      "type": "http",
+      "url": "https://tote.machinecommerce.co/mcp"
+    }
+  }
+}

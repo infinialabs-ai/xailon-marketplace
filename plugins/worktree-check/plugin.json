@@ -1,0 +1,5 @@
+{
+  "name": "worktree-check",
+  "version": "1.0.0",
+  "description": "Check current worktree status, branch, and assigned task"
+}

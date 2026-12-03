@@ -1,0 +1,21 @@
+name: perf-budget-loop
+kind: skill
+title: Perf Budget Loop
+summary: Profiles and optimizes the app pass after pass until it consistently meets a defined
+  performance budget.
+category: dev-tools
+tags:
+  - loop
+  - engineering
+  - performance
+  - optimization
+  - profiling
+source: ./plugins/perf-budget-loop
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/loops/engineering/perf-budget-loop.md
+rank: 947
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

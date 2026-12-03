@@ -1,0 +1,5 @@
+{
+  "name": "supabase-backup-manager",
+  "version": "1.0.0",
+  "description": "Manage Supabase database backups with automated scheduling and recovery procedures"
+}

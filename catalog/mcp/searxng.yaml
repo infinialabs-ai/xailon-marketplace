@@ -1,0 +1,20 @@
+name: searxng
+kind: mcp
+title: Searxng
+summary: MCP Server for SearXNG, a privacy-respecting metasearch engine. Perform web searches across
+  multiple search engines without tracking.
+category: web
+tags:
+  - mcp
+  - web
+source: ./plugins/searxng
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/web/searxng.json
+rank: 178
+featured: false
+env:
+  SEARXNG_URL: Searxng URL for searxng.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

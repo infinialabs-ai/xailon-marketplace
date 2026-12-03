@@ -1,0 +1,17 @@
+name: gws-chat
+kind: plugin
+title: /gws-chat
+summary: "Google Chat: Manage Chat spaces and messages."
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/gws-chat
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/gws-chat.md
+rank: 508
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

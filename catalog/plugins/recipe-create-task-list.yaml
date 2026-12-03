@@ -1,0 +1,17 @@
+name: recipe-create-task-list
+kind: plugin
+title: /recipe-create-task-list
+summary: Set up a new Google Tasks list with initial tasks.
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/recipe-create-task-list
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/recipes/recipe-create-task-list.md
+rank: 576
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,21 @@
+name: autonomous-agents
+kind: skill
+title: Autonomous Agents
+summary: Autonomous agents are AI systems that can independently decompose goals, plan actions,
+  execute tools, and self-correct without constant human guidance.
+category: ai
+tags:
+  - ai-research
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/autonomous-agents
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/autonomous-agents
+rank: 48
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

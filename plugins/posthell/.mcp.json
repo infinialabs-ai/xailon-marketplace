@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "posthell": {
+      "type": "http",
+      "url": "https://www.posthell.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${POSTHELL_API_KEY}"
+      }
+    }
+  }
+}

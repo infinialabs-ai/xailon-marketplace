@@ -1,0 +1,20 @@
+name: debug-window
+kind: plugin
+title: Debug Window
+summary: Auto Debug Log Viewer. Opens a live-tailing debug log window when Claude Code starts with
+  --debug or -d flag.
+category: dev-tools
+tags:
+  - hook
+  - development-tools
+  - sessionstart
+  - sessionend
+source: ./plugins/debug-window
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/hooks/development-tools/debug-window.json
+rank: 800
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

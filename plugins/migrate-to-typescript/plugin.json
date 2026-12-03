@@ -1,0 +1,5 @@
+{
+  "name": "migrate-to-typescript",
+  "version": "1.0.0",
+  "description": "Migrate JavaScript project to TypeScript with proper typing and tooling setup"
+}

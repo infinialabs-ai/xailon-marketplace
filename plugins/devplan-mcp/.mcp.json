@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "devplan": {
+      "type": "http",
+      "url": "https://mcp.devplanmcp.store/sse"
+    }
+  }
+}

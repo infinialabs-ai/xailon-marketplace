@@ -1,0 +1,5 @@
+{
+  "name": "apify-integration-expert",
+  "version": "1.0.0",
+  "description": "Expert agent for integrating Apify Actors into codebases"
+}

@@ -1,0 +1,18 @@
+name: sync-pr-to-task
+kind: plugin
+title: /sync-pr-to-task
+summary: Link GitHub pull requests to Linear tasks with automated state synchronization and workflow
+  integration
+category: operations
+tags:
+  - command
+  - sync
+source: ./plugins/sync-pr-to-task
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/sync/sync-pr-to-task.md
+rank: 724
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

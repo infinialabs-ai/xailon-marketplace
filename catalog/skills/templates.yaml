@@ -1,0 +1,20 @@
+name: templates
+kind: skill
+title: Railway Templates
+summary: Search and deploy services from Railway's template marketplace.
+category: infra
+tags:
+  - railway
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/railway/templates
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/railway/templates
+rank: 673
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

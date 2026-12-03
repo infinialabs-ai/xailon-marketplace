@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "zread": {
+      "type": "http",
+      "url": "https://api.z.ai/api/mcp/zread/mcp",
+      "headers": {
+        "Authorization": "Bearer ${ZREAD_API_KEY}"
+      }
+    }
+  }
+}

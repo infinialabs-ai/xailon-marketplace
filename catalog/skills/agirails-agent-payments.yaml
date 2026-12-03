@@ -1,0 +1,20 @@
+name: agirails-agent-payments
+kind: skill
+title: Agirails Agent Payments
+summary: AI agent payment infrastructure — ACTP escrow, x402 instant payments, USDC settlement on Base L2.
+category: dev-tools
+tags:
+  - development
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/development/agirails-agent-payments
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/agirails-agent-payments
+rank: 301
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,20 @@
+name: pathista
+kind: mcp
+title: Pathista
+summary: "Run your own multi-step workflows in Claude Code one step at a time: the agent gets only
+  the current step and the possible next steps, while the position…"
+category: productivity
+tags:
+  - mcp
+  - productivity
+source: ./plugins/pathista
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/productivity/pathista.json
+rank: 165
+featured: false
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

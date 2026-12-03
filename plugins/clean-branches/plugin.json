@@ -1,0 +1,5 @@
+{
+  "name": "clean-branches",
+  "version": "1.0.0",
+  "description": "Clean up merged and stale git branches"
+}

@@ -1,0 +1,17 @@
+name: gws-workflow-email-to-task
+kind: plugin
+title: /gws-workflow-email-to-task
+summary: "Google Workflow: Convert a Gmail message into a Google Tasks entry."
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/gws-workflow-email-to-task
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/gws-workflow-email-to-task.md
+rank: 540
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

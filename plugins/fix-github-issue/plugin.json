@@ -1,0 +1,5 @@
+{
+  "name": "fix-github-issue",
+  "version": "1.0.0",
+  "description": "Analyze and fix a GitHub issue by number, with tests and a commit"
+}

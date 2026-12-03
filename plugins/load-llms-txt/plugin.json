@@ -1,0 +1,5 @@
+{
+  "name": "load-llms-txt",
+  "version": "1.0.0",
+  "description": "Load and process external documentation context from llms.txt files or custom sources"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "smstunnel",
+  "version": "1.0.0",
+  "description": "Send texts (SMS) and sign-in codes from your own Android phone and your own number, check whether they went out, and read replies"
+}

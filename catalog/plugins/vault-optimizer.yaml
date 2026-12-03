@@ -1,0 +1,17 @@
+name: vault-optimizer
+kind: plugin
+title: Vault Optimizer
+summary: Obsidian vault performance optimization specialist.
+category: productivity
+tags:
+  - agent
+  - obsidian-ops-team
+source: ./plugins/vault-optimizer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/obsidian-ops-team/vault-optimizer.md
+rank: 310
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

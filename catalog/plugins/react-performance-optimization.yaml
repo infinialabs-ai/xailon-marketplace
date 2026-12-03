@@ -1,0 +1,17 @@
+name: react-performance-optimization
+kind: plugin
+title: React Performance Optimization
+summary: React performance optimization specialist.
+category: testing
+tags:
+  - agent
+  - performance-testing
+source: ./plugins/react-performance-optimization
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/performance-testing/react-performance-optimization.md
+rank: 320
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

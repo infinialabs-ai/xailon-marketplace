@@ -1,0 +1,5 @@
+{
+  "name": "vue-expert",
+  "version": "1.0.0",
+  "description": "Use this agent when building Vue 3 applications that require Composition API mastery, reactivity optimization, or Nuxt 3 development with enterprise-scale"
+}

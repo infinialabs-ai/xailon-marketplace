@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "archlang": {
+      "type": "http",
+      "url": "https://mcp.archlang.uk/mcp"
+    }
+  }
+}

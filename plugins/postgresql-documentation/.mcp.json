@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "postgres-documentation": {
+      "type": "http",
+      "url": "https://mcp.tigerdata.com/docs"
+    }
+  }
+}

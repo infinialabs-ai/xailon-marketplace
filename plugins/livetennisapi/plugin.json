@@ -1,0 +1,5 @@
+{
+  "name": "livetennisapi",
+  "version": "1.0.0",
+  "description": "Real-time and historical tennis data for LLM agents — live scores, match state (server, break point, retirement/walkover), players, rankings, fixtures"
+}

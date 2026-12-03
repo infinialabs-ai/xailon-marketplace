@@ -1,0 +1,18 @@
+name: gpt-5-beast-mode
+kind: plugin
+title: Gpt 5 Beast Mode
+summary: "Beast Mode 2.0: A powerful autonomous agent tuned specifically for GPT-5 that can solve
+  complex problems by using tools, conducting research, and iterating…"
+category: business
+tags:
+  - agent
+  - expert-advisors
+source: ./plugins/gpt-5-beast-mode
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/expert-advisors/gpt-5-beast-mode.md
+rank: 240
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,5 @@
+{
+  "name": "recipe-triage-security-alerts",
+  "version": "1.0.0",
+  "description": "List and review Google Workspace security alerts from Alert Center"
+}

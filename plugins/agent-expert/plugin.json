@@ -1,0 +1,5 @@
+{
+  "name": "agent-expert",
+  "version": "1.0.0",
+  "description": "Use this agent when creating specialized Claude Code agents for the claude-code-templates components system"
+}

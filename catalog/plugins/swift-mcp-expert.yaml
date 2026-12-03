@@ -1,0 +1,18 @@
+name: swift-mcp-expert
+kind: plugin
+title: Swift MCP Expert
+summary: Expert assistance for building Model Context Protocol servers in Swift using modern
+  concurrency features and the official MCP Swift SDK.
+category: business
+tags:
+  - agent
+  - expert-advisors
+source: ./plugins/swift-mcp-expert
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/expert-advisors/swift-mcp-expert.md
+rank: 265
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,5 @@
+{
+  "name": "svelte-scaffold",
+  "version": "1.0.0",
+  "description": "Scaffold new SvelteKit projects, features, or modules with best practices and optimal project structure"
+}

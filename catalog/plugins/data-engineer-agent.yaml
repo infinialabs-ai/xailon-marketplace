@@ -1,0 +1,18 @@
+name: data-engineer-agent
+kind: plugin
+title: Data Engineer
+summary: Use PROACTIVELY when you need to design, build, or optimize data pipelines, dbt
+  transformation models, ETL/ELT processes, and data infrastructure spanning…
+category: ai
+tags:
+  - agent
+  - data-ai
+source: ./plugins/data-engineer-agent
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/data-ai/data-engineer.md
+rank: 58
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

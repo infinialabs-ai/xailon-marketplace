@@ -1,0 +1,17 @@
+name: add-to-changelog
+kind: plugin
+title: /add-to-changelog
+summary: Add entry to project changelog following Keep a Changelog format
+category: project-management
+tags:
+  - command
+  - project-management
+source: ./plugins/add-to-changelog
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/project-management/add-to-changelog.md
+rank: 647
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

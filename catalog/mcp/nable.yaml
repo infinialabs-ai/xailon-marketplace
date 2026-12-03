@@ -1,0 +1,17 @@
+name: nable
+kind: mcp
+title: Nable
+summary: Local-first FinOps server for cloud and AI spend.
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/nable
+license: Apache-2.0
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/nable.json
+rank: 111
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

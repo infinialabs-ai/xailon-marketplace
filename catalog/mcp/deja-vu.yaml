@@ -1,0 +1,18 @@
+name: deja-vu
+kind: mcp
+title: Deja Vu
+summary: "Searches the session history your coding agents already wrote to disk, including sessions
+  from before it was installed: Claude Code, Codex, Cursor and forty…"
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/deja-vu
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/deja-vu.json
+rank: 85
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

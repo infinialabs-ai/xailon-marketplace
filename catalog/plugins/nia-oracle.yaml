@@ -1,0 +1,17 @@
+name: nia-oracle
+kind: plugin
+title: Nia Oracle
+summary: Expert research agent specialized in leveraging Nia's knowledge tools.
+category: research
+tags:
+  - agent
+  - deep-research-team
+source: ./plugins/nia-oracle
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/deep-research-team/nia-oracle.md
+rank: 107
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

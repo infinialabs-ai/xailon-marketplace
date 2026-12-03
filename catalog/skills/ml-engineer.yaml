@@ -1,0 +1,21 @@
+name: ml-engineer
+kind: skill
+title: ML Engineer
+summary: Build production ML systems with PyTorch 2.x, TensorFlow, and modern ML frameworks.
+  Implements model serving, feature engineering, A/B testing, and monitoring.
+category: ai
+tags:
+  - ai-research
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/ai-research/ml-engineer
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/ml-engineer
+rank: 104
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

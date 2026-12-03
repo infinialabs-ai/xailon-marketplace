@@ -1,0 +1,17 @@
+name: recipe-send-personalized-emails
+kind: plugin
+title: /recipe-send-personalized-emails
+summary: Read recipient data from Google Sheets and send personalized Gmail messages to each row.
+category: productivity
+tags:
+  - command
+  - google-workspace
+source: ./plugins/recipe-send-personalized-emails
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/google-workspace/recipes/recipe-send-personalized-emails.md
+rank: 597
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

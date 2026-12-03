@@ -1,0 +1,17 @@
+name: add-performance-monitoring
+kind: plugin
+title: /add-performance-monitoring
+summary: Setup comprehensive application performance monitoring with metrics, alerting, and observability
+category: observability
+tags:
+  - command
+  - performance
+source: ./plugins/add-performance-monitoring
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/performance/add-performance-monitoring.md
+rank: 636
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

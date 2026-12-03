@@ -1,0 +1,5 @@
+{
+  "name": "deployment-health-monitor",
+  "version": "1.0.0",
+  "description": "Monitor deployment status, error rates, and performance metrics, sending notifications for failed deployments or performance degradation"
+}

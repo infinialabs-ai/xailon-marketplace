@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "memex": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "stifler-memex-mcp@1.0.3",
+        "serve",
+        "--repo",
+        "."
+      ]
+    }
+  }
+}

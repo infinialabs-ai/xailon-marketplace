@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "monday-api-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mondaydotcomorg/monday-api-mcp@3.3.1",
+        "-t",
+        "${MONDAY_API_MCP_T}"
+      ],
+      "env": {
+        "MONDAY_API_MCP_T": "${MONDAY_API_MCP_T}"
+      }
+    }
+  }
+}

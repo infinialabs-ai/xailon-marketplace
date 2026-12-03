@@ -1,0 +1,5 @@
+{
+  "name": "terraform-azure-implement",
+  "version": "1.0.0",
+  "description": "Act as an Azure Terraform Infrastructure as Code coding specialist that creates and reviews Terraform for Azure resources"
+}

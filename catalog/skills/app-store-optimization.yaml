@@ -1,0 +1,21 @@
+name: app-store-optimization
+kind: skill
+title: App Store Optimization
+summary: Complete App Store Optimization (ASO) toolkit for researching, optimizing, and tracking
+  mobile app performance on Apple App Store and Google Play Store
+category: marketing
+tags:
+  - business-marketing
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/business-marketing/app-store-optimization
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/business-marketing/app-store-optimization
+rank: 176
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

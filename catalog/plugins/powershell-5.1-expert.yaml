@@ -1,0 +1,18 @@
+name: powershell-5.1-expert
+kind: plugin
+title: Powershell 5.1 Expert
+summary: Use when automating Windows infrastructure tasks requiring PowerShell 5.1 scripts with RSAT
+  modules for Active Directory, DNS, DHCP, GPO management, or when…
+category: dev-tools
+tags:
+  - agent
+  - programming-languages
+source: ./plugins/powershell-5.1-expert
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/programming-languages/powershell-5.1-expert.md
+rank: 361
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

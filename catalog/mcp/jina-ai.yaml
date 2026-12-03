@@ -1,0 +1,20 @@
+name: jina-ai
+kind: mcp
+title: Jina AI
+summary: Official Jina AI MCP Server for web reading, search, grounding, and fact-checking
+  capabilities powered by Jina AI APIs.
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/jina-ai
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/jina-ai.json
+rank: 97
+featured: false
+env:
+  JINA_API_KEY: Jina API Key for jina-ai.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

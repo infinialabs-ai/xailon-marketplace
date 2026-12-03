@@ -1,0 +1,5 @@
+{
+  "name": "git-status",
+  "version": "1.0.0",
+  "description": "Show detailed git repository status"
+}

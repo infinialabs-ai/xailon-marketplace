@@ -1,0 +1,5 @@
+{
+  "name": "optimize-bundle-size",
+  "version": "1.0.0",
+  "description": "Reduce and optimize bundle sizes through analysis, configuration, and code splitting strategies"
+}

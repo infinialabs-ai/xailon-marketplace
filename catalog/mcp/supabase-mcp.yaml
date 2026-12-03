@@ -1,0 +1,20 @@
+name: supabase-mcp
+kind: mcp
+title: Supabase
+summary: Connect your Claude Code to Supabase using MCP
+category: data
+tags:
+  - mcp
+  - database
+source: ./plugins/supabase-mcp
+license: Apache-2.0
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/database/supabase.json
+rank: 71
+featured: false
+env:
+  SUPABASE_ACCESS_TOKEN: Supabase Access Token for supabase.
+  SUPABASE_PROJECT_REF: "Value passed as --project-ref to supabase (upstream example: <project-ref>)."
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

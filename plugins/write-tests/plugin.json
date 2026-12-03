@@ -1,0 +1,5 @@
+{
+  "name": "write-tests",
+  "version": "1.0.0",
+  "description": "Write comprehensive unit and integration tests with proper mocking and coverage"
+}

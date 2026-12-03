@@ -1,0 +1,5 @@
+{
+  "name": "hotfix",
+  "version": "1.0.0",
+  "description": "Create a new Git Flow hotfix branch from main for emergency production fixes"
+}

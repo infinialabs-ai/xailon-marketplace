@@ -1,0 +1,5 @@
+{
+  "name": "sync-migration-assistant",
+  "version": "1.0.0",
+  "description": "Comprehensive migration assistant for large-scale GitHub-Linear data transitions with validation and rollback"
+}

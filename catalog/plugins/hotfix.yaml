@@ -1,0 +1,17 @@
+name: hotfix
+kind: plugin
+title: /hotfix
+summary: Create a new Git Flow hotfix branch from main for emergency production fixes
+category: dev-tools
+tags:
+  - command
+  - git
+source: ./plugins/hotfix
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/git/hotfix.md
+rank: 483
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

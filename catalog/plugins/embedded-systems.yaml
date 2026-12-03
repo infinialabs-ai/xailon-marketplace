@@ -1,0 +1,18 @@
+name: embedded-systems
+kind: plugin
+title: Embedded Systems
+summary: Use when developing firmware for resource-constrained microcontrollers, implementing
+  RTOS-based applications, or optimizing real-time systems where hardware…
+category: dev-tools
+tags:
+  - agent
+  - programming-languages
+source: ./plugins/embedded-systems
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/programming-languages/embedded-systems.md
+rank: 347
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

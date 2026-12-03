@@ -1,0 +1,5 @@
+{
+  "name": "debug-window",
+  "version": "1.0.0",
+  "description": "Auto Debug Log Viewer. Opens a live-tailing debug log window when Claude Code starts with --debug or -d flag"
+}

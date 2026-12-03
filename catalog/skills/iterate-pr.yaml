@@ -1,0 +1,21 @@
+name: iterate-pr
+kind: skill
+title: Iterate PR
+summary: Iterate on a PR until CI passes. Use when you need to fix CI failures, address review
+  feedback, or continuously push fixes until all checks are green.
+category: observability
+tags:
+  - sentry
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/sentry/iterate-pr
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/sentry/iterate-pr
+rank: 860
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

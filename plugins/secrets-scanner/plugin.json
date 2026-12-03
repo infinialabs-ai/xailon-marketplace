@@ -1,0 +1,5 @@
+{
+  "name": "secrets-scanner",
+  "version": "1.0.0",
+  "description": "Scan codebase for exposed secrets, credentials, and sensitive information"
+}

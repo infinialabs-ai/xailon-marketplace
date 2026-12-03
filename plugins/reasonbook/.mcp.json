@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "reasonbook": {
+      "command": "npx",
+      "args": [
+        "--prefer-offline",
+        "-y",
+        "@aquex/reasonbook@4.12.0"
+      ]
+    }
+  }
+}

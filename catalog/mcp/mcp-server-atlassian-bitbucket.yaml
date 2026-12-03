@@ -1,0 +1,17 @@
+name: mcp-server-atlassian-bitbucket
+kind: mcp
+title: MCP Server Atlassian Bitbucket
+summary: A Node.js/TypeScript Model Context Protocol (MCP) server for Atlassian Bitbucket Cloud.
+category: dev-tools
+tags:
+  - mcp
+  - devtools
+source: ./plugins/mcp-server-atlassian-bitbucket
+license: ISC
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/devtools/mcp-server-atlassian-bitbucket.json
+rank: 103
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

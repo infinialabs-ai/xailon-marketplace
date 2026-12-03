@@ -1,0 +1,18 @@
+name: blueprint-mode
+kind: plugin
+title: Blueprint Mode
+summary: Executes structured workflows (Debug, Express, Main, Loop) with strict correctness and
+  maintainability.
+category: ai
+tags:
+  - agent
+  - data-ai
+source: ./plugins/blueprint-mode
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/data-ai/blueprint-mode.md
+rank: 53
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,18 @@
+name: web-design-reviewer
+kind: plugin
+title: /web-design-reviewer
+summary: This skill enables visual inspection of websites running locally or remotely to identify
+  and fix design issues.
+category: design
+tags:
+  - command
+  - design
+source: ./plugins/web-design-reviewer
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/design/web-design-reviewer.md
+rank: 459
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

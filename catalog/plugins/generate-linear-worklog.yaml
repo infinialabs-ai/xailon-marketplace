@@ -1,0 +1,17 @@
+name: generate-linear-worklog
+kind: plugin
+title: /generate-linear-worklog
+summary: Generate a technical work log comment for a Linear issue from recent git commits
+category: dev-tools
+tags:
+  - command
+  - utilities
+source: ./plugins/generate-linear-worklog
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/utilities/generate-linear-worklog.md
+rank: 772
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

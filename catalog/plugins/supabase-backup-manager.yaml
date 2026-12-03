@@ -1,0 +1,17 @@
+name: supabase-backup-manager
+kind: plugin
+title: /supabase-backup-manager
+summary: Manage Supabase database backups with automated scheduling and recovery procedures
+category: data
+tags:
+  - command
+  - database
+source: ./plugins/supabase-backup-manager
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/database/supabase-backup-manager.md
+rank: 440
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

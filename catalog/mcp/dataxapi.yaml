@@ -1,0 +1,22 @@
+name: dataxapi
+kind: mcp
+title: Dataxapi
+summary: "DataXAPI remote MCP server for public social and market data: posts, comments, creators,
+  ads, products and search trends from Douyin, Xiaohongshu (RedNote)…"
+category: web
+tags:
+  - mcp
+  - web-data
+source: ./plugins/dataxapi
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/web-data/dataxapi.json
+rank: 187
+featured: false
+env:
+  DATAXAPI_API_KEY: Sent in the Authorization header to dataxapi.
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

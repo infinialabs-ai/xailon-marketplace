@@ -1,0 +1,5 @@
+{
+  "name": "searchapi",
+  "version": "1.0.0",
+  "description": "SearchApi MCP Server - Real-time search results as structured data from Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Images, Jobs, Trends)"
+}

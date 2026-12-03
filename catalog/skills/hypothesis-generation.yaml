@@ -1,0 +1,21 @@
+name: hypothesis-generation
+kind: skill
+title: Hypothesis Generation
+summary: Generate testable hypotheses. Formulate from observations, design experiments, explore
+  competing explanations, develop predictions, propose mechanisms, for…
+category: research
+tags:
+  - scientific
+  - skill
+source:
+  url: https://github.com/davila7/claude-code-templates.git
+  path: cli-tool/components/skills/scientific/hypothesis-generation
+  sha: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/hypothesis-generation
+rank: 726
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

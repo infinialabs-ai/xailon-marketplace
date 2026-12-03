@@ -1,0 +1,17 @@
+name: create-pr-command
+kind: plugin
+title: /create-pr
+summary: Create a new branch, commit changes, and submit a pull request.
+category: dev-tools
+tags:
+  - command
+  - git-workflow
+source: ./plugins/create-pr-command
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/git-workflow/create-pr.md
+rank: 487
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

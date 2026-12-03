@@ -1,0 +1,17 @@
+name: refactor-code
+kind: plugin
+title: /refactor-code
+summary: Intelligently refactor and improve code quality
+category: dev-tools
+tags:
+  - command
+  - utilities
+source: ./plugins/refactor-code
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/utilities/refactor-code.md
+rank: 776
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

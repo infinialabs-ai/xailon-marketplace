@@ -1,0 +1,5 @@
+{
+  "name": "svelte-storybook",
+  "version": "1.0.0",
+  "description": "General-purpose Storybook assistance for SvelteKit projects, including setup guidance, best practices, and common tasks"
+}

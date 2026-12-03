@@ -1,0 +1,18 @@
+name: nextjs-migration-helper
+kind: plugin
+title: /nextjs-migration-helper
+summary: Comprehensive Next.js migration assistant for Pages Router to App Router, JavaScript to
+  TypeScript, and modern patterns
+category: web
+tags:
+  - command
+  - nextjs-vercel
+source: ./plugins/nextjs-migration-helper
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/nextjs-vercel/nextjs-migration-helper.md
+rank: 615
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,22 @@
+name: bettoredge-value-finder
+kind: plugin
+title: Bettoredge Value Finder
+summary: Find +EV betting opportunities on BettorEdge prediction markets with edge calculation,
+  Kelly criterion sizing, and bankroll management
+category: finance
+tags:
+  - agent
+  - finance
+  - sports-betting
+  - prediction-markets
+  - value-betting
+  - kelly-criterion
+source: ./plugins/bettoredge-value-finder
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/finance/bettoredge-value-finder.md
+rank: 280
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

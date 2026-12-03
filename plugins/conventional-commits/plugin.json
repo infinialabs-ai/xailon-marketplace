@@ -1,0 +1,5 @@
+{
+  "name": "conventional-commits",
+  "version": "1.0.0",
+  "description": "Enforce conventional commit message format for all git commits"
+}

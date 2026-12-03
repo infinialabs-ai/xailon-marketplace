@@ -1,0 +1,5 @@
+{
+  "name": "octopus-deploy-release-notes-mcp",
+  "version": "1.0.0",
+  "description": "Generates markdown release notes for an Octopus Deploy release by combining Octopus release/build-information data with commit details (message, author"
+}

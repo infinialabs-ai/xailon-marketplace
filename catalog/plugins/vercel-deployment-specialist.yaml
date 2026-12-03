@@ -1,0 +1,17 @@
+name: vercel-deployment-specialist
+kind: plugin
+title: Vercel Deployment Specialist
+summary: Expert in Vercel platform features, edge functions, middleware, and deployment strategies.
+category: infra
+tags:
+  - agent
+  - devops-infrastructure
+source: ./plugins/vercel-deployment-specialist
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/agents/devops-infrastructure/vercel-deployment-specialist.md
+rank: 207
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

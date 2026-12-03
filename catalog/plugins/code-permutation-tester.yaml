@@ -1,0 +1,18 @@
+name: code-permutation-tester
+kind: plugin
+title: /code-permutation-tester
+summary: Test multiple code variations through simulation before implementation with quality gates
+  and performance prediction.
+category: dev-tools
+tags:
+  - command
+  - utilities
+source: ./plugins/code-permutation-tester
+license: MIT
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/commands/utilities/code-permutation-tester.md
+rank: 764
+featured: false
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03

@@ -1,0 +1,5 @@
+{
+  "name": "linear-task-to-issue",
+  "version": "1.0.0",
+  "description": "Convert Linear tasks to GitHub issues with relationship preservation and metadata mapping"
+}

@@ -1,0 +1,21 @@
+name: web-reader
+kind: mcp
+title: Web Reader
+summary: Web Reader MCP Server - Z.AI implementation based on the Model Context Protocol (MCP).
+category: web
+tags:
+  - mcp
+  - web
+source: ./plugins/web-reader
+license: Hosted
+upstream: https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/mcps/web/web-reader.json
+rank: 180
+featured: false
+env:
+  WEB_READER_API_KEY: Credential sent in the Authorization header to web-reader.
+notes: Third-party hosted endpoint listed by claude-code-templates; review the provider's terms
+  before connecting.
+origin: claude-code-templates
+reviewed:
+  by: claude-code-templates-import
+  at: 2026-12-03
